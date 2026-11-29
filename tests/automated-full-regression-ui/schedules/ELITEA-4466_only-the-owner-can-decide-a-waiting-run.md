@@ -30,7 +30,7 @@ requirements: ["EliteaAI/elitea_issues#7304"]
 | # | Action | Expected Result |
 |---|--------|-----------------|
 | 1 | As the project admin, decide the credential-wait run (`approve`). | 403 "Only the schedule owner can approve or reject this run"; still waiting. |
-| 2 | As the editor and as the viewer, the same. | 403 each time. |
+| 2 | As the editor (not the owner) and as the viewer, the same. | Editor 404 (neither owner nor admin, #7410); viewer 403. Still waiting. |
 | 3 | As the owner, decide the sensitive-tool run through the decision route. | 409 "Decide this run in its chat". |
 | 4 | As the owner, reject the credential-wait run. | 200; `failed` "rejected by the owner". |
 
