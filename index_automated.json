@@ -13275,6 +13275,92 @@
       "path": "tests/automated-full-regression-ui/schedules/ELITEA-4493_run-history-and-schedule-run-filters-api.md"
     },
     {
+      "id": "ELITEA-5029",
+      "title": "Schedules — Admin Run Now / Test Run on Another User's Schedule Act as the Admin; Owner Is the Decider (API)",
+      "status": "draft",
+      "execution_type": "manual",
+      "type": "regression",
+      "priority": "critical",
+      "size": "",
+      "module": "schedules",
+      "owner": "",
+      "tags": [
+        "automated:API:regression",
+        "feat:schedules",
+        "feat:roles-permissions",
+        "issue:7410",
+        "r-2.0.9"
+      ],
+      "requirements": [
+        "EliteaAI/elitea_issues#7410"
+      ],
+      "automation_test_id": [],
+      "targets": [],
+      "dependencies": [],
+      "known_issues": [],
+      "path": "tests/automated-full-regression-ui/schedules/ELITEA-5029_admin-run-now-and-test-run-act-as-the-admin-api.md"
+    },
+    {
+      "id": "ELITEA-5030",
+      "title": "Schedules — Only the Owner Decides a Run an Admin Started; Every Resume Action of a Non-Owner Is Refused (API)",
+      "status": "draft",
+      "execution_type": "manual",
+      "type": "regression",
+      "priority": "critical",
+      "size": "",
+      "module": "schedules",
+      "owner": "",
+      "tags": [
+        "automated:API:regression",
+        "feat:schedules",
+        "feat:roles-permissions",
+        "nfr:security",
+        "issue:7410",
+        "issue:7538",
+        "r-2.0.9"
+      ],
+      "requirements": [
+        "EliteaAI/elitea_issues#7410",
+        "EliteaAI/elitea_issues#7538"
+      ],
+      "automation_test_id": [],
+      "targets": [],
+      "dependencies": [],
+      "known_issues": [],
+      "path": "tests/automated-full-regression-ui/schedules/ELITEA-5030_only-the-owner-decides-a-run-an-admin-started-api.md"
+    },
+    {
+      "id": "ELITEA-5031",
+      "title": "Schedules — Editor Sees Only Own Schedules; Export, Import, Change Owner and Settings Are Admin-Only (API)",
+      "status": "draft",
+      "execution_type": "manual",
+      "type": "regression",
+      "priority": "high",
+      "size": "",
+      "module": "schedules",
+      "owner": "",
+      "tags": [
+        "automated:API:regression",
+        "feat:schedules",
+        "feat:roles-permissions",
+        "nfr:security",
+        "issue:7789",
+        "issue:7535",
+        "issue:7410",
+        "r-2.0.9"
+      ],
+      "requirements": [
+        "EliteaAI/elitea_issues#7789",
+        "EliteaAI/elitea_issues#7535",
+        "EliteaAI/elitea_issues#7410"
+      ],
+      "automation_test_id": [],
+      "targets": [],
+      "dependencies": [],
+      "known_issues": [],
+      "path": "tests/automated-full-regression-ui/schedules/ELITEA-5031_export-import-and-change-owner-are-admin-only-api.md"
+    },
+    {
       "id": "ELITEA-2242",
       "title": "Settings page loads and displays correct PROJECT and PERSONAL sections",
       "status": "draft",

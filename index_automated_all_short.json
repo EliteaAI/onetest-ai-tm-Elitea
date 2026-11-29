@@ -2841,6 +2841,21 @@
       "path": "tests/automated-full-regression-ui/schedules/ELITEA-4493_run-history-and-schedule-run-filters-api.md"
     },
     {
+      "id": "ELITEA-5029",
+      "priority": "critical",
+      "path": "tests/automated-full-regression-ui/schedules/ELITEA-5029_admin-run-now-and-test-run-act-as-the-admin-api.md"
+    },
+    {
+      "id": "ELITEA-5030",
+      "priority": "critical",
+      "path": "tests/automated-full-regression-ui/schedules/ELITEA-5030_only-the-owner-decides-a-run-an-admin-started-api.md"
+    },
+    {
+      "id": "ELITEA-5031",
+      "priority": "high",
+      "path": "tests/automated-full-regression-ui/schedules/ELITEA-5031_export-import-and-change-owner-are-admin-only-api.md"
+    },
+    {
       "id": "ELITEA-2242",
       "priority": "high",
       "path": "tests/automated-full-regression-ui/settings/ELITEA-2242_settings-page-loads-and-displays-correct-project-and-persona.md"
