@@ -38,7 +38,7 @@ requirements: ["EliteaAI/elitea_issues#7338", "EliteaAI/elitea_issues#7011"]
 | 4 | Wait for the end. | Last run and its status update (also for Failed / Awaiting approval). **Next run is unchanged.** S stays paused. |
 | 5 | Open Run History for AG. | The run's **Trigger type** is **Manual**. |
 | 6 | Open the run's chat. | Named "Manual run: <agent>". |
-| 7 | As the other user (admin, not owner), open S. | **Run Now** is shown disabled with a hint, or refused with "Only the owner of this schedule can run it". |
+| 7 | As the other user (admin, not owner), open S. | Since #7410: **Run Now** is available. The hint says the run uses the admin's own credentials and pauses before sensitive actions. The run acts as the admin; only the owner decides it (see ELITEA-5024). |
 
 ### Part B: Test Run
 

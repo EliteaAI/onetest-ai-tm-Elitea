@@ -42,7 +42,7 @@ requirements: ["EliteaAI/elitea_issues#7011", "EliteaAI/elitea_issues#7338", "El
 | 9 | ⋮ → **Delete** → confirm. | The card disappears; the schedule is gone from the Schedules page. |
 | 10 | **Manage Schedules**. | Opens the Schedules page (filtered to AG if supported). |
 | 11 | **+ Schedule**. | The form opens with Type and entity locked to AG. |
-| 12 | The other user's schedule card. | **Record**: whether it is shown to the tester, and which actions it offers (Run Now is owner-only). |
+| 12 | The other user's schedule card. | **Record**: whether it is shown to the tester, and which actions it offers (since #7410 a project admin also gets Run Now; the run acts as the admin). |
 | 13 | Repeat steps 1–3 and 6 in PL's editor. | Same behaviour. |
 | 14 | Light and dark theme. | Cards and status colours are readable. |
 

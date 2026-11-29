@@ -36,7 +36,7 @@ requirements: ["EliteaAI/elitea_issues#7338", "EliteaAI/elitea_issues#7011"]
 | 4 | Same again while the run is active. | 409 `run_active`, "A run of this schedule is active", `active_run_id`. |
 | 5 | After the run ends, `GET …/S`. | `last_run` and `last_run_status` updated; `next_run` unchanged; `enabled: false`. |
 | 6 | `GET …/S/runs?trigger=manual`. | The run is listed with `trigger: manual`. |
-| 7 | As the other admin, `POST …/S/run` `{"trigger": "manual"}`. | 403 `not_owner` "Only the owner of this schedule can run it". |
+| 7 | As the other admin, `POST …/S/run` `{"trigger": "manual"}`. | Since #7410: 202; the run acts as the admin ("Account: <admin> (admin)") and `decider_id` is S's owner (see ELITEA-5029). |
 | 8 | `POST …/test_run` without `name`. | 400, field `name`, "Field required". |
 | 9 | `POST …/test_run` with a full form for A. | 202 `{run_id, application_id}`. |
 | 10 | `POST …/test_run` again while it is active. | 409 `run_active` "A test run of this schedule is active", `active_run_id`. |
