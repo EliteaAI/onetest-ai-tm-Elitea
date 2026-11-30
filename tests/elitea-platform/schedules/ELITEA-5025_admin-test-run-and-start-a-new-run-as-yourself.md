@@ -32,11 +32,11 @@ requirements: ["EliteaAI/elitea_issues#7410"]
 | # | Action | Expected Result |
 |---|--------|-----------------|
 | 1 | As ADM, open S2 → Runs → ED's waiting run → **Start a new run as yourself**. | Toast "Test run started as you". |
-| 2 | Look at S2's Runs panel. | **Record**: the new run is **not** listed here (it is a Test run with no schedule row). Check whether the UI tells you where it is. |
+| 2 | Look at S2's Runs panel. | **Record**: the new run is **not** listed here (it is a Test run with no schedule row). Check whether the UI tells you where it is (#7799). |
 | 3 | Open the agent's **Run History**, filter **Trigger type = Test**. | ADM's run is listed, marked **Test**. |
 | 4 | Open it. | It **pauses** before create_file even though S2 is "Run without asking" (an admin's run always asks). Log: "Account: <ADM name> (…)". **Record** the label: "(schedule owner)" was seen for the admin's own test run on DEV (should name the admin). |
 | 5 | While it waits, click **Start a new run as yourself** again. | Refused: one active test run per user and agent. The toast names the reason ("A test run … is active"), not a generic "Failed to start the test run". |
-| 6 | As ADM, approve the pauses of the Test run. | ADM decides their own Test run; the tools run once; **Success**. |
+| 6 | As ADM, in Run History, approve the pauses of the Test run. | Authorize / Block are **enabled** for ADM (the starter, `decider_id`); the tools run once; **Success**. (DEV 2026-11-30: disabled, #7798.) |
 | 7 | As ED, look for ADM's Test run (Run History, Trigger type Test). | ED does not see it, or can't open it (API 404 `run_not_found`). |
 | 8 | As ADM, open S2 (form) → **Test Run** without saving. | Same as steps 1–6: a Test run as ADM, nothing saved, S2 unchanged. |
 | 9 | Leave a Test run waiting until the approval window ends. | **Failed** "approval expired". |
