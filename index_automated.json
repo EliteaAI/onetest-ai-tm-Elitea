@@ -10681,6 +10681,86 @@
       "path": "tests/automated-full-regression-ui/per-run-analytics/ELITEA-3629_empty-states-and-edge-cases.md"
     },
     {
+      "id": "ELITEA-5064",
+      "title": "Run History — REST Predict Writes One Private \\\"API run\\\" Row (Sync, Async, Variables, Pipeline, Failed Pipeline) (API)",
+      "status": "draft",
+      "execution_type": "manual",
+      "type": "regression",
+      "priority": "critical",
+      "size": "",
+      "module": "analytics",
+      "owner": "",
+      "tags": [
+        "automated:API:regression",
+        "feat:analytics",
+        "eng:api",
+        "issue:7610",
+        "r-2.0.9"
+      ],
+      "requirements": [
+        "EliteaAI/elitea_issues#7610"
+      ],
+      "automation_test_id": [],
+      "targets": [],
+      "dependencies": [],
+      "known_issues": [],
+      "path": "tests/automated-full-regression-ui/per-run-analytics/ELITEA-5064_rest-predict-run-history-row-api.md"
+    },
+    {
+      "id": "ELITEA-5065",
+      "title": "Run History — MCP tools/call of an Agent or Pipeline Writes One \\\"MCP run\\\" Row; Platform Tools Write None (API)",
+      "status": "draft",
+      "execution_type": "manual",
+      "type": "regression",
+      "priority": "high",
+      "size": "",
+      "module": "analytics",
+      "owner": "",
+      "tags": [
+        "automated:API:regression",
+        "feat:analytics",
+        "feat:mcp",
+        "issue:7610",
+        "r-2.0.9"
+      ],
+      "requirements": [
+        "EliteaAI/elitea_issues#7610"
+      ],
+      "automation_test_id": [],
+      "targets": [],
+      "dependencies": [],
+      "known_issues": [],
+      "path": "tests/automated-full-regression-ui/per-run-analytics/ELITEA-5065_mcp-tools-call-run-history-row-api.md"
+    },
+    {
+      "id": "ELITEA-5066",
+      "title": "Run History — a Paused API Run Is Resumed Only by Its Caller; Another Member's continue_predict Is Refused (API)",
+      "status": "draft",
+      "execution_type": "manual",
+      "type": "regression",
+      "priority": "critical",
+      "size": "",
+      "module": "analytics",
+      "owner": "",
+      "tags": [
+        "automated:API:regression",
+        "feat:analytics",
+        "nfr:security",
+        "issue:7610",
+        "issue:7808",
+        "r-2.0.9"
+      ],
+      "requirements": [
+        "EliteaAI/elitea_issues#7610",
+        "EliteaAI/elitea_issues#7808"
+      ],
+      "automation_test_id": [],
+      "targets": [],
+      "dependencies": [],
+      "known_issues": [],
+      "path": "tests/automated-full-regression-ui/per-run-analytics/ELITEA-5066_api-run-pause-resumed-only-by-the-caller-api.md"
+    },
+    {
       "id": "ELITEA-0850",
       "title": "Pipeline Edit and Delete Operations",
       "status": "ready",
