@@ -29,7 +29,7 @@ requirements: [EliteaAI/elitea_issues#7564, EliteaAI/elitea_issues#7560]
 |---|--------|-----------------|
 | 1 | Paste the section URL in a new tab | The section page opens; the sidebar state follows the design, and the **Explore** icon is highlighted |
 | 2 | Reload the section page | The page reloads; no chat is selected and the sidebar doesn't switch state unexpectedly |
-| 3 | Ctrl/Cmd-click a section in **Explore**, then return to the original tab | The original tab's page and sidebar state are unchanged |
+| 3 | Click **Explore**, point to a section, right-click it and choose **Open link in new tab**, then return to the original tab | The section opens in a new tab; the original tab's page and sidebar state are unchanged |
 | 4 | In the new tab, check the sidebar | The section page is shown and **Explore** is highlighted |
 | 5 | Use the browser Back and Forward buttons between two section pages | The correct page opens each time; no chat is selected |
 

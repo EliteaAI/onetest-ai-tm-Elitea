@@ -23,7 +23,7 @@ requirements: [EliteaAI/elitea_issues#7564, EliteaAI/elitea_issues#7560]
 | Logo | Elitea logo | — |
 | Expand button | Chevron pointing right, on the rail edge | Expands the sidebar |
 | Project | Project avatar | Opens the project selector |
-| New chat | Plus in a circle | "New chat"; creates a chat |
+| New chat | Plus in a circle | "New chat"; always creates a chat, on any page |
 | Artifacts | Document icon | "Artifacts"; opens Artifacts |
 | Explore | Compass icon | Opens the section list |
 | Chats | Chats icon | "Chats"; expands the sidebar |
@@ -41,7 +41,7 @@ requirements: [EliteaAI/elitea_issues#7564, EliteaAI/elitea_issues#7560]
 | 6 | Click the **Explore** icon, then click outside the list | The list opens on click and closes on the outside click |
 | 7 | Open the list again and press **Escape** | The list closes |
 | 8 | Tab to the **Explore** icon, press Enter, move through the list with the arrow keys and press Enter on a section | The section page opens, the list closes and the sidebar stays collapsed |
-| 9 | Click the **New chat** icon | A new chat opens |
+| 9 | On the section page, click the **+** icon in the rail (tooltip "New chat") | A new empty chat opens; no entity of the current section is created and no create page opens |
 | 10 | Switch the theme and repeat steps 1–4 | The rail and the list are readable in dark and light themes |
 
 ## Expected Final State
