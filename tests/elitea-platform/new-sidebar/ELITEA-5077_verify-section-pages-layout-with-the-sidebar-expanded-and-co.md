@@ -1,5 +1,5 @@
 ---
-id: ELITEA-5071
+id: ELITEA-5077
 title: "Verify Agents, Skills and Pipelines page layout with the sidebar expanded and collapsed in both themes"
 priority: high
 type: functional
@@ -9,7 +9,7 @@ execution_type: manual
 tags: [r-2.0.9, eng:design, nfr:ui]
 requirements: [EliteaAI/elitea_issues#7565, EliteaAI/elitea_issues#7560]
 ---
-# ELITEA-5071: Verify Agents, Skills and Pipelines page layout with the sidebar expanded and collapsed in both themes
+# ELITEA-5077: Verify Agents, Skills and Pipelines page layout with the sidebar expanded and collapsed in both themes
 
 ## Preconditions
 

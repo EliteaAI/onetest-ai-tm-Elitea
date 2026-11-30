@@ -1,5 +1,5 @@
 ---
-id: ELITEA-5069
+id: ELITEA-5075
 title: "Verify Discover tab layout: no view switch, catalog groups and catalog filters behind the filter icon"
 priority: high
 type: functional
@@ -9,7 +9,7 @@ execution_type: manual
 tags: [r-2.0.9, eng:design, nfr:ui]
 requirements: [EliteaAI/elitea_issues#7565, EliteaAI/elitea_issues#7560]
 ---
-# ELITEA-5069: Verify Discover tab layout: no view switch, catalog groups and catalog filters behind the filter icon
+# ELITEA-5075: Verify Discover tab layout: no view switch, catalog groups and catalog filters behind the filter icon
 
 ## Preconditions
 

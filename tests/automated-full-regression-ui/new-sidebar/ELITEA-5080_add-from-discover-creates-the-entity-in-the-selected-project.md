@@ -1,5 +1,5 @@
 ---
-id: ELITEA-5074
+id: ELITEA-5080
 title: "+ Add from Discover creates the entity in the selected project"
 priority: critical
 type: regression
@@ -9,7 +9,7 @@ execution_type: manual
 tags: [automated:UI:regression, r-2.0.9, eng:design, nfr:ui]
 requirements: [EliteaAI/elitea_issues#7565, EliteaAI/elitea_issues#7560]
 ---
-# ELITEA-5074: + Add from Discover creates the entity in the selected project
+# ELITEA-5080: + Add from Discover creates the entity in the selected project
 
 ## Preconditions
 
@@ -45,6 +45,6 @@ The new, unpublished agent exists only in the selected project's Team / Yours ta
 
 ## Notes
 
-**Source functional tests:** ELITEA-5068
+**Source functional tests:** ELITEA-5074
 **Regression rationale:** Discover lists only published entities; creating from it must still put the new entity in the selected project.
 **Selected checkpoints:** + Add available on Discover; entity in the Team / Yours tab; entity not shown in Discover.

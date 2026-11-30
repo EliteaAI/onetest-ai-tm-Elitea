@@ -1,5 +1,5 @@
 ---
-id: ELITEA-5067
+id: ELITEA-5073
 title: "Verify Team tab shows entities of all project members and Yours tab shows the private project's entities"
 priority: critical
 type: functional
@@ -9,7 +9,7 @@ execution_type: manual
 tags: [r-2.0.9, eng:design, nfr:ui]
 requirements: [EliteaAI/elitea_issues#7565, EliteaAI/elitea_issues#7560]
 ---
-# ELITEA-5067: Verify Team tab shows entities of all project members and Yours tab shows the private project's entities
+# ELITEA-5073: Verify Team tab shows entities of all project members and Yours tab shows the private project's entities
 
 ## Preconditions
 

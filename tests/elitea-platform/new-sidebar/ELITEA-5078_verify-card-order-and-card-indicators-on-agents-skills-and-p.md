@@ -1,5 +1,5 @@
 ---
-id: ELITEA-5072
+id: ELITEA-5078
 title: "Verify card order and card indicators on Agents, Skills and Pipelines pages"
 priority: high
 type: functional
@@ -9,7 +9,7 @@ execution_type: manual
 tags: [r-2.0.9, eng:design, nfr:ui]
 requirements: [EliteaAI/elitea_issues#7565, EliteaAI/elitea_issues#7560]
 ---
-# ELITEA-5072: Verify card order and card indicators on Agents, Skills and Pipelines pages
+# ELITEA-5078: Verify card order and card indicators on Agents, Skills and Pipelines pages
 
 ## Preconditions
 
