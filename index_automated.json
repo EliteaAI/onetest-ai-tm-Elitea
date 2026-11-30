@@ -10179,6 +10179,58 @@
       "path": "tests/automated-full-regression-ui/new-sidebar/ELITEA-5023_explore-list-visibility-by-permissions.md"
     },
     {
+      "id": "ELITEA-5047",
+      "title": "Sidebar chat history progressive loading without gaps or duplicates",
+      "status": "draft",
+      "execution_type": "manual",
+      "type": "regression",
+      "priority": "critical",
+      "size": "",
+      "module": "new-sidebar",
+      "owner": "",
+      "tags": [
+        "automated:UI:regression",
+        "r-2.0.9",
+        "eng:design",
+        "nfr:ui"
+      ],
+      "requirements": [
+        "EliteaAI/elitea_issues#7563",
+        "EliteaAI/elitea_issues#7560"
+      ],
+      "automation_test_id": [],
+      "targets": [],
+      "dependencies": [],
+      "known_issues": [],
+      "path": "tests/automated-full-regression-ui/new-sidebar/ELITEA-5047_sidebar-chat-history-progressive-loading-without-gaps-or-dupl.md"
+    },
+    {
+      "id": "ELITEA-5048",
+      "title": "Sidebar chat actions rename, move, export and delete from a non-chat page",
+      "status": "draft",
+      "execution_type": "manual",
+      "type": "regression",
+      "priority": "critical",
+      "size": "",
+      "module": "new-sidebar",
+      "owner": "",
+      "tags": [
+        "automated:UI:regression",
+        "r-2.0.9",
+        "eng:design",
+        "nfr:ui"
+      ],
+      "requirements": [
+        "EliteaAI/elitea_issues#7563",
+        "EliteaAI/elitea_issues#7560"
+      ],
+      "automation_test_id": [],
+      "targets": [],
+      "dependencies": [],
+      "known_issues": [],
+      "path": "tests/automated-full-regression-ui/new-sidebar/ELITEA-5048_sidebar-chat-actions-rename-move-export-delete-from-a-non-cha.md"
+    },
+    {
       "id": "ELITEA-4881",
       "title": "Admin Notifications page defaults and Save Discard persistence",
       "status": "draft",
