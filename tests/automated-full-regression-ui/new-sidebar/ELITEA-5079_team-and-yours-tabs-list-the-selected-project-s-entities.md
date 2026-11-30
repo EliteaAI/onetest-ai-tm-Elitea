@@ -1,5 +1,5 @@
 ---
-id: ELITEA-5073
+id: ELITEA-5079
 title: "Team and Yours tabs list the selected project's entities and Pipelines has no tabs"
 priority: critical
 type: regression
@@ -9,7 +9,7 @@ execution_type: manual
 tags: [automated:UI:regression, r-2.0.9, eng:design, nfr:ui]
 requirements: [EliteaAI/elitea_issues#7565, EliteaAI/elitea_issues#7560]
 ---
-# ELITEA-5073: Team and Yours tabs list the selected project's entities and Pipelines has no tabs
+# ELITEA-5079: Team and Yours tabs list the selected project's entities and Pipelines has no tabs
 
 ## Preconditions
 
@@ -49,6 +49,6 @@ Each project shows only its own entities under the tab that matches its type, or
 
 ## Notes
 
-**Source functional tests:** ELITEA-5067
+**Source functional tests:** ELITEA-5073
 **Regression rationale:** The project tab replaces the old "my entities" list; showing only the user's entities hides team work.
 **Selected checkpoints:** Team vs Yours by project type; Team lists all authors; empty state; no tabs on Pipelines; no stale content after project switch.

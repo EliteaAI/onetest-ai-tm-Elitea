@@ -1,5 +1,5 @@
 ---
-id: ELITEA-5068
+id: ELITEA-5074
 title: "Verify + Add from the Discover tab creates the entity in the selected project"
 priority: critical
 type: functional
@@ -9,7 +9,7 @@ execution_type: manual
 tags: [r-2.0.9, eng:design, nfr:ui]
 requirements: [EliteaAI/elitea_issues#7565, EliteaAI/elitea_issues#7560]
 ---
-# ELITEA-5068: Verify + Add from the Discover tab creates the entity in the selected project
+# ELITEA-5074: Verify + Add from the Discover tab creates the entity in the selected project
 
 ## Preconditions
 

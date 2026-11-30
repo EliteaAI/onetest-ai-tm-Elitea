@@ -1,5 +1,5 @@
 ---
-id: ELITEA-5070
+id: ELITEA-5076
 title: "Verify + Add is disabled for a Viewer on Agents, Skills and Pipelines pages"
 priority: high
 type: functional
@@ -9,7 +9,7 @@ execution_type: manual
 tags: [r-2.0.9, eng:design, nfr:ui]
 requirements: [EliteaAI/elitea_issues#7565, EliteaAI/elitea_issues#7560, EliteaAI/elitea_issues#7792]
 ---
-# ELITEA-5070: Verify + Add is disabled for a Viewer on Agents, Skills and Pipelines pages
+# ELITEA-5076: Verify + Add is disabled for a Viewer on Agents, Skills and Pipelines pages
 
 ## Preconditions
 
