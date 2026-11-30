@@ -14,7 +14,7 @@ requirements: [EliteaAI/elitea_issues#7560, EliteaAI/elitea_issues#7569]
 ## Preconditions
 
 - User is logged in to `{{base_url}}`
-- A private project and a team project with toolkits and MCPs of different types (some in folders) and some credentials
+- A private project and a team project with toolkits, MCPs and credentials of different types (some in folders)
 
 ## Test Data
 
@@ -22,7 +22,7 @@ requirements: [EliteaAI/elitea_issues#7560, EliteaAI/elitea_issues#7569]
 |---------|-------------------------------|--------------------|
 | Toolkits & Indexes | Folders, toolkit Types | Search toolkits & indexes |
 | MCPs | Folders, MCP Types (e.g. Local, Remote) | Search MCPs |
-| Credentials | Existing page — no new filters | Existing |
+| Credentials | Folders, credential Types (only types that exist in the project) | Search credentials |
 
 ## Steps
 
@@ -34,7 +34,7 @@ requirements: [EliteaAI/elitea_issues#7560, EliteaAI/elitea_issues#7569]
 | 4 | Select a type, then click the filter icon again | The list shows only that type; the panel hides and the filter stays applied |
 | 5 | Enter a search term, switch to Table view and back | The search and filters are kept |
 | 6 | Repeat steps 1–5 on **MCPs** | Same behaviour with the MCP filters |
-| 7 | Open **Credentials** | The page, list and search work as before; no Folders or Types filters and no new views |
+| 7 | Repeat steps 1–5 on **Credentials** | No tabs; Card view by default; the filter panel is hidden until the icon is clicked and then shows **FOLDERS** and credential **TYPES**; search and filters are kept on view switch |
 | 8 | Click **+ Add** on each of the three pages | A direct button with no dropdown, no Import and no Build with AI; it opens the existing creation flow for that entity |
 | 9 | Switch to the team project and open each page again | Content refreshes for that project; still no tabs |
 
@@ -47,9 +47,9 @@ All creation dialogs are closed and nothing was created.
 **Pass:**
 - No tabs on any of the three pages
 - Folders and Types are hidden until the filter icon is clicked and toggle with it
-- **+ Add** opens the correct creation flow directly; Credentials is unchanged
+- **+ Add** opens the correct creation flow directly on all three pages
 
 **Fail:**
 - Filters are visible on page load or don't toggle
 - Tabs appear, or **+ Add** shows a dropdown or extra options
-- Credentials gets new filters or views
+- Credentials has no Folders or Types filters, or shows types that don't exist in the project
