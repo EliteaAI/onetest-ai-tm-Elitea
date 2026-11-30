@@ -28,7 +28,7 @@ requirements: [EliteaAI/elitea_issues#7560, EliteaAI/elitea_issues#7563]
 
 | # | Action | Expected Result |
 |---|--------|-----------------|
-| 1 | Expand and collapse a folder in **Pinned**, then one in **Recent** | Each folder shows or hides its chats; the group stays expanded |
+| 1 | Click the chevron left of the folder icon on a folder in **Pinned**, then on one in **Recent** | The chevron points right when the folder is collapsed and down when expanded; each folder shows or hides its chats; the group stays expanded. The pinned folder shows a pin icon on its right |
 | 2 | Check the chat order inside an expanded folder | The order is the same as before the change |
 | 3 | Open the action menu of a folder | The existing folder actions are available |
 | 4 | Rename the folder | The new name is shown; the folder stays in its group with its chats |
