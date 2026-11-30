@@ -2866,6 +2866,16 @@
       "path": "tests/automated-full-regression-ui/schedules/ELITEA-5031_export-import-and-change-owner-are-admin-only-api.md"
     },
     {
+      "id": "ELITEA-5035",
+      "priority": "critical",
+      "path": "tests/automated-full-regression-ui/schedules/ELITEA-5035_tool-error-run-status-agent-recover-and-step-limit-api.md"
+    },
+    {
+      "id": "ELITEA-5036",
+      "priority": "high",
+      "path": "tests/automated-full-regression-ui/schedules/ELITEA-5036_pipeline-tool-node-error-run-status-api.md"
+    },
+    {
       "id": "ELITEA-2242",
       "priority": "high",
       "path": "tests/automated-full-regression-ui/settings/ELITEA-2242_settings-page-loads-and-displays-correct-project-and-persona.md"

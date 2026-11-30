@@ -13413,6 +13413,60 @@
       "path": "tests/automated-full-regression-ui/schedules/ELITEA-5031_export-import-and-change-owner-are-admin-only-api.md"
     },
     {
+      "id": "ELITEA-5035",
+      "title": "Agent Runs — Tool Error With Recovery Ends Success, Step Limit Ends Failed, Tool Error Logged at Error Level (API)",
+      "status": "draft",
+      "execution_type": "manual",
+      "type": "regression",
+      "priority": "critical",
+      "size": "",
+      "module": "schedules",
+      "owner": "",
+      "tags": [
+        "automated:API:regression",
+        "feat:schedules",
+        "feat:agents",
+        "issue:7434",
+        "r-2.0.9"
+      ],
+      "requirements": [
+        "EliteaAI/elitea_issues#7434"
+      ],
+      "automation_test_id": [],
+      "targets": [],
+      "dependencies": [],
+      "known_issues": [],
+      "path": "tests/automated-full-regression-ui/schedules/ELITEA-5035_tool-error-run-status-agent-recover-and-step-limit-api.md"
+    },
+    {
+      "id": "ELITEA-5036",
+      "title": "Pipeline Runs — a Failing Toolkit Node as the Last Step Fails the Run; Run Status Follows the Last Reply (API)",
+      "status": "draft",
+      "execution_type": "manual",
+      "type": "regression",
+      "priority": "high",
+      "size": "",
+      "module": "schedules",
+      "owner": "",
+      "tags": [
+        "automated:API:regression",
+        "feat:schedules",
+        "feat:pipelines",
+        "issue:7434",
+        "issue:7303",
+        "r-2.0.9"
+      ],
+      "requirements": [
+        "EliteaAI/elitea_issues#7434",
+        "EliteaAI/elitea_issues#7303"
+      ],
+      "automation_test_id": [],
+      "targets": [],
+      "dependencies": [],
+      "known_issues": [],
+      "path": "tests/automated-full-regression-ui/schedules/ELITEA-5036_pipeline-tool-node-error-run-status-api.md"
+    },
+    {
       "id": "ELITEA-2242",
       "title": "Settings page loads and displays correct PROJECT and PERSONAL sections",
       "status": "draft",
