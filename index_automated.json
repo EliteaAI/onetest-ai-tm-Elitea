@@ -10283,7 +10283,7 @@
       "path": "tests/automated-full-regression-ui/new-sidebar/ELITEA-5056_canceled-navigation-from-explore-keeps-page-and-sidebar-stat.md"
     },
     {
-      "id": "ELITEA-5073",
+      "id": "ELITEA-5079",
       "title": "Team and Yours tabs list the selected project's entities and Pipelines has no tabs",
       "status": "draft",
       "execution_type": "manual",
@@ -10306,10 +10306,10 @@
       "targets": [],
       "dependencies": [],
       "known_issues": [],
-      "path": "tests/automated-full-regression-ui/new-sidebar/ELITEA-5073_team-and-yours-tabs-list-the-selected-project-s-entities.md"
+      "path": "tests/automated-full-regression-ui/new-sidebar/ELITEA-5079_team-and-yours-tabs-list-the-selected-project-s-entities.md"
     },
     {
-      "id": "ELITEA-5074",
+      "id": "ELITEA-5080",
       "title": "+ Add from Discover creates the entity in the selected project",
       "status": "draft",
       "execution_type": "manual",
@@ -10332,7 +10332,7 @@
       "targets": [],
       "dependencies": [],
       "known_issues": [],
-      "path": "tests/automated-full-regression-ui/new-sidebar/ELITEA-5074_add-from-discover-creates-the-entity-in-the-selected-project.md"
+      "path": "tests/automated-full-regression-ui/new-sidebar/ELITEA-5080_add-from-discover-creates-the-entity-in-the-selected-project.md"
     },
     {
       "id": "ELITEA-4881",
