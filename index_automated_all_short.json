@@ -2211,6 +2211,16 @@
       "path": "tests/automated-full-regression-ui/new-sidebar/ELITEA-5056_canceled-navigation-from-explore-keeps-page-and-sidebar-stat.md"
     },
     {
+      "id": "ELITEA-5073",
+      "priority": "critical",
+      "path": "tests/automated-full-regression-ui/new-sidebar/ELITEA-5073_team-and-yours-tabs-list-the-selected-project-s-entities.md"
+    },
+    {
+      "id": "ELITEA-5074",
+      "priority": "critical",
+      "path": "tests/automated-full-regression-ui/new-sidebar/ELITEA-5074_add-from-discover-creates-the-entity-in-the-selected-project.md"
+    },
+    {
       "id": "ELITEA-4881",
       "priority": "critical",
       "path": "tests/automated-full-regression-ui/notifications/ELITEA-4881_admin-notifications-page-defaults-and-save-discard-persisten.md"
