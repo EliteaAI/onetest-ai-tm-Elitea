@@ -36,7 +36,7 @@ requirements: ["EliteaAI/elitea_issues#7610"]
 | 5 | Send `user_input` of 6000 characters. | The stored input in the row is cut to **4000** characters; the answer is complete. |
 | 6 | Send a `user_input` with a token-like secret (e.g. `ghp_…`, 36 characters). | The stored input shows `[REDACTED:credentials]` instead of the secret. |
 | 7 | As **ADM**, run Agent Artifact over the API with a prompt that calls `create_file`. | The API answers "Your organization requires approval before running the sensitive action …"; the row waits with an approval card. |
-| 8 | As **ADM**, open the row and **Approve**. | The tool runs, the answer is written to the row. |
+| 8 | As **ADM**, open the row in Run History. | Status **Awaiting approval** (DEV 2026-11-30: "Success" — #7814). **Authorize** / **Block** are **enabled** for ADM, the caller (DEV 2026-11-30: disabled — #7798). Authorize: the tool runs once, and the answer is written to the row. |
 | 9 | Repeat step 7. As **ED**, send the resume (`continue_predict` with the row's conversation UUID and message id, `hitl_action: approve`). | **403**; the run keeps waiting; the tool does not run. (DEV 2026-11-30: 200 and the tool ran as ADM — **#7808**.) |
 
 ---

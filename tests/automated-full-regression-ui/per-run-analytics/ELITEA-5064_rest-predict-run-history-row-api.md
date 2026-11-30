@@ -36,7 +36,7 @@ Run History list: `GET /api/v2/elitea_core/conversations/prompt_lib/{project}?so
 | 4 | Predict V with `variables` topic / team. | Answer starts "TWO"; row `version_id` = V. |
 | 5 | Predict B with `"async_mode": true`. | 200 `{"message": "Task started", "task_id"}`; the row gets its answer, `is_streaming: false`. |
 | 6 | Predict B with `"return_chat_history": true`. | `chat_history` is a list. |
-| 7 | Predict A asking for `create_file`. | 200, `output_text` "Your organization requires approval …"; row's last group has `meta.hitl_interrupt.tool_name: "create_file"`, not streaming. |
+| 7 | Predict A asking for `create_file`. | 200, `output_text` "Your organization requires approval …"; row's last group has `meta.hitl_interrupt.tool_name: "create_file"`, not streaming; the row's `run_status` is a waiting state, not `success` (DEV 2026-11-30: `success` — #7814). |
 | 8 | Predict PB, PF. | Rows with `source: "pipeline"`; PF's last group `meta.is_error: true`. |
 | 9 | `execution_type=api` / `chat` / `trigger=manual`. | api: only "API run" rows; chat and manual: none of them. `execution_type=bogus` → 400. |
 | 10 | Editor predicts B. | Editor and admin both list the row; the editor lists no admin row. |
