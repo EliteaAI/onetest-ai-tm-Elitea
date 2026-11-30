@@ -2191,6 +2191,16 @@
       "path": "tests/automated-full-regression-ui/new-sidebar/ELITEA-5023_explore-list-visibility-by-permissions.md"
     },
     {
+      "id": "ELITEA-5047",
+      "priority": "critical",
+      "path": "tests/automated-full-regression-ui/new-sidebar/ELITEA-5047_sidebar-chat-history-progressive-loading-without-gaps-or-dupl.md"
+    },
+    {
+      "id": "ELITEA-5048",
+      "priority": "critical",
+      "path": "tests/automated-full-regression-ui/new-sidebar/ELITEA-5048_sidebar-chat-actions-rename-move-export-delete-from-a-non-cha.md"
+    },
+    {
       "id": "ELITEA-4881",
       "priority": "critical",
       "path": "tests/automated-full-regression-ui/notifications/ELITEA-4881_admin-notifications-page-defaults-and-save-discard-persisten.md"
