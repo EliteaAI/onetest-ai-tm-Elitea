@@ -13165,6 +13165,56 @@
       "path": "tests/automated-full-regression-ui/pipelines/ELITEA-4839_pipeline-agent-node-search-finds-disabled-swarm-agent.md"
     },
     {
+      "id": "ELITEA-5071",
+      "title": "Pipeline Run Details - Code Nodes Are Labeled by Node Name With Completed Status",
+      "status": "draft",
+      "execution_type": "manual",
+      "type": "functional",
+      "priority": "critical",
+      "size": "",
+      "module": "pipelines",
+      "owner": "",
+      "tags": [
+        "automated:UI:regression",
+        "feat:pipelines",
+        "feat:pipeline_nodes",
+        "r-2.0.9"
+      ],
+      "requirements": [
+        "EliteaAI/elitea_issues#3513"
+      ],
+      "automation_test_id": [],
+      "targets": [],
+      "dependencies": [],
+      "known_issues": [],
+      "path": "tests/automated-full-regression-ui/pipelines/ELITEA-5071_pipeline-run-details-code-nodes-labeled-by-node-name.md"
+    },
+    {
+      "id": "ELITEA-5072",
+      "title": "Pipeline Run Details - Failed Code Node Is Labeled by Node Name With Error Status",
+      "status": "draft",
+      "execution_type": "manual",
+      "type": "negative",
+      "priority": "high",
+      "size": "",
+      "module": "pipelines",
+      "owner": "",
+      "tags": [
+        "automated:UI:regression",
+        "feat:pipelines",
+        "feat:pipeline_nodes",
+        "r-2.0.9"
+      ],
+      "requirements": [
+        "EliteaAI/elitea_issues#3513"
+      ],
+      "automation_test_id": [],
+      "targets": [],
+      "dependencies": [],
+      "known_issues": [],
+      "path": "tests/automated-full-regression-ui/pipelines/ELITEA-5072_pipeline-run-details-failed-code-node-labeled-by-name-with-error.md"
+    },
+    {
       "id": "ELITEA-4464",
       "title": "Schedules — Missing Credential Is a Notice Under Pause and Ask Me and Blocks Save Under Run Without Asking",
       "status": "draft",
