@@ -10335,6 +10335,58 @@
       "path": "tests/automated-full-regression-ui/new-sidebar/ELITEA-5080_add-from-discover-creates-the-entity-in-the-selected-project.md"
     },
     {
+      "id": "ELITEA-5086",
+      "title": "Toolkits & Indexes, MCPs and Credentials pages list the project's resources, with no tabs and an empty state",
+      "status": "draft",
+      "execution_type": "manual",
+      "type": "regression",
+      "priority": "critical",
+      "size": "",
+      "module": "new-sidebar",
+      "owner": "",
+      "tags": [
+        "automated:UI:regression",
+        "r-2.0.9",
+        "eng:design",
+        "nfr:ui"
+      ],
+      "requirements": [
+        "EliteaAI/elitea_issues#7569",
+        "EliteaAI/elitea_issues#7560"
+      ],
+      "automation_test_id": [],
+      "targets": [],
+      "dependencies": [],
+      "known_issues": [],
+      "path": "tests/automated-full-regression-ui/new-sidebar/ELITEA-5086_toolkits-mcps-and-credentials-pages-list-project-resources.md"
+    },
+    {
+      "id": "ELITEA-5087",
+      "title": "Viewer can add only credentials on Toolkits & Indexes, MCPs and Credentials pages",
+      "status": "draft",
+      "execution_type": "manual",
+      "type": "regression",
+      "priority": "critical",
+      "size": "",
+      "module": "new-sidebar",
+      "owner": "",
+      "tags": [
+        "automated:UI:regression",
+        "r-2.0.9",
+        "eng:design",
+        "nfr:ui"
+      ],
+      "requirements": [
+        "EliteaAI/elitea_issues#7569",
+        "EliteaAI/elitea_issues#7560"
+      ],
+      "automation_test_id": [],
+      "targets": [],
+      "dependencies": [],
+      "known_issues": [],
+      "path": "tests/automated-full-regression-ui/new-sidebar/ELITEA-5087_viewer-can-add-only-credentials-on-toolkits-mcps-and-credent.md"
+    },
+    {
       "id": "ELITEA-4881",
       "title": "Admin Notifications page defaults and Save Discard persistence",
       "status": "draft",
