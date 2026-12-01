@@ -361,6 +361,26 @@
       "path": "tests/automated-full-regression-ui/agents/ELITEA-5014_regression-catalog-pipeline-data-holds-no-secrets-and-fork-uses-published-tree.md"
     },
     {
+      "id": "ELITEA-5160",
+      "priority": "critical",
+      "path": "tests/automated-full-regression-ui/agents/ELITEA-5160_regression-compare-to-public-version-menu-item-visibility.md"
+    },
+    {
+      "id": "ELITEA-5161",
+      "priority": "critical",
+      "path": "tests/automated-full-regression-ui/agents/ELITEA-5161_regression-compare-to-public-version-shows-publisher-change-read-only.md"
+    },
+    {
+      "id": "ELITEA-5162",
+      "priority": "high",
+      "path": "tests/automated-full-regression-ui/agents/ELITEA-5162_regression-compare-to-public-version-nested-sub-agent-change.md"
+    },
+    {
+      "id": "ELITEA-5163",
+      "priority": "critical",
+      "path": "tests/automated-full-regression-ui/agents/ELITEA-5163_regression-compare-versions-sub-agents-step-statuses.md"
+    },
+    {
       "id": "ELITEA-1903",
       "priority": "high",
       "path": "tests/automated-full-regression-ui/agents/build_with_ai/ELITEA-1903_build-with-ai-button-visible-for-admin-and-editor-roles-in-new-agent.md"
