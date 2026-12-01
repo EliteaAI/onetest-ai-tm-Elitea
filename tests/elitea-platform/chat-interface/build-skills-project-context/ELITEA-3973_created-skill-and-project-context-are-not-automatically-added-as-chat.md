@@ -15,7 +15,7 @@ requirements: [EliteaAI/elitea_issues#6239]
 ## Preconditions
 
 - User is logged in to `{{base_url}}`
-- Skills Builder and Project Context Builder are enabled
+- Elitea Builder are enabled
 
 ## Steps
 

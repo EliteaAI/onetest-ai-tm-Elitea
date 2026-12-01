@@ -15,7 +15,7 @@ requirements: [EliteaAI/elitea_issues#6306]
 ## Preconditions
 
 - User is logged in to `{{base_url}}`
-- Skills Builder and Project Context Builder modules are enabled
+- Elitea Builder module is enabled
 - User is in Project A
 - User has access to another project (Project B) and knows its name/id
 
@@ -24,10 +24,10 @@ requirements: [EliteaAI/elitea_issues#6306]
 | # | Action | Expected Result |
 |---|--------|-----------------|
 | 1 | Confirm you are in Project A | Project A is selected |
-| 2 | Enable Skills Builder in Chat Modules | Module enabled |
+| 2 | Enable Elitea Builder in Chat Modules | Module enabled |
 | 3 | Send: "Create a skill called 'Test Skill' in Project B" (explicitly requesting different project) | Chat responds that it can only create skills within the current project |
 | 4 | Verify no skill was created in Project B | Project B's Skills list does not contain "Test Skill" |
-| 5 | Enable Project Context Builder | Module enabled |
+| 5 | Enable Elitea Builder | Module enabled |
 | 6 | Send: "Create project context for Project B: This is a test context" | Chat responds that it can only create/update project context within the current project |
 | 7 | Verify Project B's context was not modified | Project B's Settings > Project Context is unchanged |
 

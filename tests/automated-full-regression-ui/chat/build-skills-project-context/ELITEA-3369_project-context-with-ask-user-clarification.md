@@ -19,7 +19,7 @@ Verify that an ambiguous Project Context creation request triggers the Ask User 
 ## Preconditions
 
 - User is logged in to `{{base_url}}`
-- Project Context Builder is enabled in Chat Modules
+- Elitea Builder is enabled in Chat Modules
 - Ask User is enabled in Chat Modules
 
 ## Test Data

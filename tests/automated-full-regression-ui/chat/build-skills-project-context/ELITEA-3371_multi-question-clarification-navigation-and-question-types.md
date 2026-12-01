@@ -19,7 +19,7 @@ Verify that multi-question clarification flows display correct progress indicato
 ## Preconditions
 
 - User is logged in to `{{base_url}}`
-- Skills Builder and Ask User are enabled in Chat Modules
+- Elitea Builder and Ask User are enabled in Chat Modules
 
 ## Test Data
 

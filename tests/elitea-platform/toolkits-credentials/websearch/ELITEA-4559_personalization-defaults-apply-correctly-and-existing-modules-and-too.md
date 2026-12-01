@@ -20,7 +20,7 @@ requirements: [EliteaAI/elitea_issues#6982]
 | Field | Value |
 |-------|-------|
 | URL | `{{base_url}}/app/settings/project-general` |
-| Default Modules rows to re-check | Image Creation, Data Analysis, Agent & Pipeline Builder, Skill Builder, Project Context Builder, Ask User, Planner, Python Sandbox, Swarm Mode, Smart Tools Selection |
+| Default Modules rows to re-check | Image Creation, Data Analysis, Elitea Builder, Ask User, Planner, Python Sandbox, Swarm Mode, Smart Tools Selection |
 
 ## Steps
 

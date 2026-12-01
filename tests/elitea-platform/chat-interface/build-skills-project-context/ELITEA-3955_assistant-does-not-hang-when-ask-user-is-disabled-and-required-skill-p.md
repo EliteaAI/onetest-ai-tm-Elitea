@@ -20,8 +20,8 @@ requirements: [EliteaAI/elitea_issues#6239]
 
 | # | Action | Expected Result |
 |---|--------|-----------------|
-| 1 | Enable Skills Builder, disable Ask User, and send an ambiguous request: "Create a skill for onboarding" | The conversation does not hang or show a stuck loading state; the assistant either asks for missing details in a normal chat message or explains it cannot safely proceed |
-| 2 | Enable Project Context Builder, disable Ask User, and send an ambiguous request: "Create project context for this" | Same behavior as the previous step: no hang, and either an in-line request for details or a clear explanation is shown |
+| 1 | Enable Elitea Builder, disable Ask User, and send an ambiguous request: "Create a skill for onboarding" | The conversation does not hang or show a stuck loading state; the assistant either asks for missing details in a normal chat message or explains it cannot safely proceed |
+| 2 | Enable Elitea Builder, disable Ask User, and send an ambiguous request: "Create project context for this" | Same behavior as the previous step: no hang, and either an in-line request for details or a clear explanation is shown |
 
 ## Expected Final State
 

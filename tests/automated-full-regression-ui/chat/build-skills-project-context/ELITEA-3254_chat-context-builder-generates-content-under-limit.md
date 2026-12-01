@@ -1,6 +1,6 @@
 ---
 id: ELITEA-3254
-title: "Chat: Project Context Builder tool generates content ≤2500 characters"
+title: "Chat: Elitea Builder tool generates content ≤2500 characters"
 priority: critical
 type: functional
 module: chat
@@ -13,18 +13,18 @@ tags: [automated:UI:regression, feat:project-setup, feat:chat, project-context-b
 requirements: [EliteaAI/elitea_issues#6344]
 ---
 
-# ELITEA-3254: Chat: Project Context Builder tool generates content ≤2500 characters
+# ELITEA-3254: Chat: Elitea Builder tool generates content ≤2500 characters
 
 **Module:** chat · **Priority:** critical · **Type:** functional
 
-**Objective:** Verify that content generated via the Chat Project Context Builder tool does not exceed 2500 characters.
+**Objective:** Verify that content generated via the Chat Elitea Builder tool does not exceed 2500 characters.
 
 ---
 
 ## Preconditions
 
 - User is logged in with Editor or Admin role
-- Chat with Project Context Builder module is enabled
+- Chat with Elitea Builder module is enabled
 - Project exists with various assets (agents, pipelines, skills)
 
 ---
@@ -43,7 +43,7 @@ requirements: [EliteaAI/elitea_issues#6344]
 | # | Action | Expected Result |
 |---|--------|-----------------|
 | 1 | Open Chat in a project with multiple components | Chat loads successfully |
-| 2 | Ensure Project Context Builder is enabled in settings | Module is active |
+| 2 | Ensure Elitea Builder is enabled in settings | Module is active |
 | 3 | Ask the AI to generate/create project context via chat | AI invokes generate_project_context_draft tool |
 | 4 | Wait for generation to complete | AI produces project context |
 | 5 | Verify the generated content length | Content is ≤2500 characters |
@@ -53,7 +53,7 @@ requirements: [EliteaAI/elitea_issues#6344]
 
 ## Expected Final State
 
-Content generated via the Chat Project Context Builder tool does not exceed 2500 characters.
+Content generated via the Chat Elitea Builder tool does not exceed 2500 characters.
 
 ---
 

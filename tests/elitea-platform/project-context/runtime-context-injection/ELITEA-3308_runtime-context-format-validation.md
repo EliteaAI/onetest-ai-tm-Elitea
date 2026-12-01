@@ -30,17 +30,17 @@ requirements: [EliteaAI/elitea_issues#6306]
 
 | # | Action | Expected Result |
 |---|--------|-----------------|
-| 1 | Enable Skills Builder and Project Context Builder | Both modules enabled |
+| 1 | Enable Elitea Builder | Module enabled |
 | 2 | Enable debug/verbose logging or use network inspection to capture tool initialization | Debug mode active |
-| 3 | Trigger Project Context Builder by sending a context creation request | Tool is initialized |
+| 3 | Trigger Elitea Builder by sending a project context creation request | Tool is initialized |
 | 4 | Inspect the runtime_context passed to the tool | Format matches: `<runtime_context>\n  <user_id>X</user_id>\n  <project_id>Y</project_id>\n</runtime_context>` |
 | 5 | Verify user_id value matches the current logged-in user | user_id is correct |
 | 6 | Verify project_id value matches the current project | project_id is correct |
-| 7 | Repeat for Skill Builder | Same format and correct values observed |
+| 7 | Repeat with a skill creation request | Same format and correct values observed |
 
 ## Expected Final State
 
-The runtime_context injected into Project Context Builder and Skill Builder follows the exact documented format with accurate user_id and project_id values.
+The runtime_context injected into Elitea Builder follows the exact documented format with accurate user_id and project_id values.
 
 ## Pass/Fail Criteria
 

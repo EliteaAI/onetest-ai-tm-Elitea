@@ -1,6 +1,6 @@
 ---
 id: ELITEA-3312
-title: "Pipeline Builder continues to receive context as before with no regression"
+title: "Elitea Builder (pipeline creation) continues to receive context as before with no regression"
 priority: high
 type: regression
 module: pipelines
@@ -10,19 +10,19 @@ tags: [feat:context-management, feat:toolkits, story:6306, r-2.0.6, pipeline-bui
 requirements: [EliteaAI/elitea_issues#6306]
 ---
 
-# ELITEA-3312: Pipeline Builder continues to receive context as before with no regression
+# ELITEA-3312: Elitea Builder (pipeline creation) continues to receive context as before with no regression
 
 ## Preconditions
 
 - User is logged in to `{{base_url}}`
-- Agent & Pipeline Builder module is enabled
+- Elitea Builder module is enabled
 - User has successfully created pipelines via chat before (baseline behavior known)
 
 ## Steps
 
 | # | Action | Expected Result |
 |---|--------|-----------------|
-| 1 | Enable Agent & Pipeline Builder in Chat Modules | Module is enabled |
+| 1 | Enable Elitea Builder in Chat Modules | Module is enabled |
 | 2 | Send: "Create a pipeline called 'Text Summarizer' that takes text input and produces a summary using an LLM" | Assistant proceeds with pipeline creation |
 | 3 | If clarifying questions are asked (Ask User flow), answer them | Flow continues as expected |
 | 4 | Verify the pipeline is created successfully | Pipeline chip/link appears in chat response |
@@ -32,18 +32,18 @@ requirements: [EliteaAI/elitea_issues#6306]
 
 ## Expected Final State
 
-Pipeline Builder behavior is completely unchanged by the runtime_context enhancement to Project Context Builder and Skill Builder. The existing context injection for Pipeline Builder continues to work.
+Elitea Builder (pipeline creation) behavior is completely unchanged by the runtime_context enhancement for skill and project context creation. The existing context injection for Elitea Builder (pipeline creation) continues to work.
 
 ## Pass/Fail Criteria
 
 **Pass:**
 - Pipeline creation completes successfully as before
 - Pipeline appears in the correct project
-- All existing Pipeline Builder features work correctly
-- No changes to Pipeline Builder user experience
+- All existing Elitea Builder (pipeline creation) features work correctly
+- No changes to Elitea Builder (pipeline creation) user experience
 
 **Fail:**
 - Pipeline creation behavior changed
 - Pipeline appears in wrong project
-- New errors or regressions in Pipeline Builder
-- Context injection broken for Pipeline Builder
+- New errors or regressions in Elitea Builder (pipeline creation)
+- Context injection broken for Elitea Builder (pipeline creation)

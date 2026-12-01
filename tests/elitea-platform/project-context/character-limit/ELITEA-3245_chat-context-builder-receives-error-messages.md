@@ -1,6 +1,6 @@
 ---
 id: ELITEA-3245
-title: "Chat: Project Context Builder tool receives error messages when limit exceeded"
+title: "Chat: Elitea Builder tool receives error messages when limit exceeded"
 priority: critical
 type: functional
 module: project-context
@@ -10,12 +10,12 @@ tags: [feat:project-setup, feat:chat, story:6344, r-2.0.6, project-context-build
 requirements: [EliteaAI/elitea_issues#6344]
 ---
 
-# ELITEA-3245: Chat: Project Context Builder tool receives error messages when limit exceeded
+# ELITEA-3245: Chat: Elitea Builder tool receives error messages when limit exceeded
 
 ## Preconditions
 
-- User has access to Chat with Project Context Builder module enabled
-- Project Context Builder toggle is ON in Default Modules (Settings → General)
+- User has access to Chat with Elitea Builder module enabled
+- Elitea Builder toggle is ON in Default Modules (Settings → General)
 - Test project is available
 
 ## Test Data
@@ -30,7 +30,7 @@ requirements: [EliteaAI/elitea_issues#6344]
 | # | Action | Expected Result |
 |---|--------|-----------------|
 | 1 | Open a new Chat conversation | Chat interface loads |
-| 2 | Verify Project Context Builder module is enabled | Module is active in chat |
+| 2 | Verify Elitea Builder module is enabled | Module is active in chat |
 | 3 | Send a message requesting verbose project context generation | AI processes the request and invokes generate_project_context_draft tool |
 | 4 | Observe the tool's internal behavior (via logs or AI thought process) | Tool receives any error messages from the backend |
 | 5 | If first attempt exceeds limit, observe retry behavior | Tool should receive error feedback and use it for regeneration |
@@ -38,7 +38,7 @@ requirements: [EliteaAI/elitea_issues#6344]
 
 ## Expected Final State
 
-The Chat Project Context Builder internal tool receives and can act upon error messages when generated content exceeds the 2500-character limit.
+The Chat Elitea Builder internal tool receives and can act upon error messages when generated content exceeds the 2500-character limit.
 
 ## Pass/Fail Criteria
 

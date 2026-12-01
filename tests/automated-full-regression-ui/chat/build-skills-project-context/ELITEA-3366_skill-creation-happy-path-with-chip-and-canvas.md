@@ -21,7 +21,7 @@ Verify that a fully specified Skill creation request via chat creates the Skill 
 ## Preconditions
 
 - User is logged in to `{{base_url}}`
-- Skills Builder is enabled in Chat Modules
+- Elitea Builder is enabled in Chat Modules
 - Canvas mode is available
 
 ## Test Data

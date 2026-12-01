@@ -1,6 +1,6 @@
 ---
 id: ELITEA-3959
-title: "Sensitive tool approval/rejection HITL flow is unaffected when Skills Builder and Project Context Builder are enabled"
+title: "Sensitive tool approval/rejection HITL flow is unaffected when Elitea Builder is enabled"
 priority: critical
 type: regression
 module: chat-interface
@@ -10,7 +10,7 @@ tags: [feat:chat, story:6239, r-2.0.6, hitl, sensitive-tool-approval, regression
 requirements: [EliteaAI/elitea_issues#6239]
 ---
 
-# ELITEA-3959: Sensitive tool approval/rejection HITL flow is unaffected when Skills Builder and Project Context Builder are enabled
+# ELITEA-3959: Sensitive tool approval/rejection HITL flow is unaffected when Elitea Builder is enabled
 
 ## Preconditions
 
@@ -21,7 +21,7 @@ requirements: [EliteaAI/elitea_issues#6239]
 
 | # | Action | Expected Result |
 |---|--------|-----------------|
-| 1 | Enable Skills Builder and Project Context Builder alongside the sensitive-tool-requiring module | All three modules show as enabled |
+| 1 | Enable Elitea Builder alongside the sensitive-tool-requiring module | Both modules show as enabled |
 | 2 | Trigger a sensitive tool call requiring approval in the same conversation | The existing approval prompt is shown as before |
 | 3 | Approve the action | The action executes and the conversation continues normally |
 | 4 | Trigger the sensitive tool call again and reject the action | The action is halted/handled exactly as it was before this feature was introduced |

@@ -15,7 +15,7 @@ requirements: [EliteaAI/elitea_issues#6239]
 ## Preconditions
 
 - A headless/API-driven conversation is configured with `auto_skip` enabled
-- Skills Builder, Project Context Builder, and Ask User are all enabled
+- Elitea Builder and Ask User are all enabled
 
 ## Steps
 

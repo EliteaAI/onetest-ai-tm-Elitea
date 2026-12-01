@@ -19,7 +19,7 @@ Verify that an incomplete Skill creation request triggers the Ask User clarifica
 ## Preconditions
 
 - User is logged in to `{{base_url}}`
-- Skills Builder is enabled in Chat Modules
+- Elitea Builder is enabled in Chat Modules
 - Ask User is enabled in Chat Modules
 
 ## Test Data
