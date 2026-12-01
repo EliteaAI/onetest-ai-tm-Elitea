@@ -1702,6 +1702,115 @@
       "path": "tests/automated-full-regression-ui/agents/ELITEA-5014_regression-catalog-pipeline-data-holds-no-secrets-and-fork-uses-published-tree.md"
     },
     {
+      "id": "ELITEA-5160",
+      "title": "Regression — Compare to public version is offered only on agents forked from public",
+      "status": "draft",
+      "execution_type": "manual",
+      "type": "regression",
+      "priority": "critical",
+      "size": "",
+      "module": "agents",
+      "owner": "",
+      "tags": [
+        "automated:UI:regression",
+        "r-2.0.9",
+        "feature:7178",
+        "feat: agent-studio",
+        "feat:import-forking"
+      ],
+      "requirements": [
+        "EliteaAI/elitea_issues#7178",
+        "EliteaAI/elitea_issues#7177"
+      ],
+      "automation_test_id": [],
+      "targets": [],
+      "dependencies": [],
+      "known_issues": [],
+      "path": "tests/automated-full-regression-ui/agents/ELITEA-5160_regression-compare-to-public-version-menu-item-visibility.md"
+    },
+    {
+      "id": "ELITEA-5161",
+      "title": "Regression — Compare to public version shows the publisher's change, read-only, and saves nothing",
+      "status": "draft",
+      "execution_type": "manual",
+      "type": "regression",
+      "priority": "critical",
+      "size": "",
+      "module": "agents",
+      "owner": "",
+      "tags": [
+        "automated:UI:regression",
+        "r-2.0.9",
+        "feature:7178",
+        "feat: agent-studio",
+        "feat:import-forking"
+      ],
+      "requirements": [
+        "EliteaAI/elitea_issues#7178",
+        "EliteaAI/elitea_issues#7177",
+        "EliteaAI/elitea_issues#7816"
+      ],
+      "automation_test_id": [],
+      "targets": [],
+      "dependencies": [],
+      "known_issues": [],
+      "path": "tests/automated-full-regression-ui/agents/ELITEA-5161_regression-compare-to-public-version-shows-publisher-change-read-only.md"
+    },
+    {
+      "id": "ELITEA-5162",
+      "title": "Regression — Compare to public version marks a nested public sub-agent change up the tree",
+      "status": "draft",
+      "execution_type": "manual",
+      "type": "regression",
+      "priority": "high",
+      "size": "",
+      "module": "agents",
+      "owner": "",
+      "tags": [
+        "automated:UI:regression",
+        "r-2.0.9",
+        "feature:7178",
+        "feat: agent-studio",
+        "feat:import-forking"
+      ],
+      "requirements": [
+        "EliteaAI/elitea_issues#7178",
+        "EliteaAI/elitea_issues#7177"
+      ],
+      "automation_test_id": [],
+      "targets": [],
+      "dependencies": [],
+      "known_issues": [],
+      "path": "tests/automated-full-regression-ui/agents/ELITEA-5162_regression-compare-to-public-version-nested-sub-agent-change.md"
+    },
+    {
+      "id": "ELITEA-5163",
+      "title": "Regression — Compare versions adds a Sub-agents step with changed, added, removed and unchanged statuses",
+      "status": "draft",
+      "execution_type": "manual",
+      "type": "regression",
+      "priority": "critical",
+      "size": "",
+      "module": "agents",
+      "owner": "",
+      "tags": [
+        "automated:UI:regression",
+        "r-2.0.9",
+        "feature:7179",
+        "feat: agent-publishing",
+        "feat: agent-studio"
+      ],
+      "requirements": [
+        "EliteaAI/elitea_issues#7179",
+        "EliteaAI/elitea_issues#7177"
+      ],
+      "automation_test_id": [],
+      "targets": [],
+      "dependencies": [],
+      "known_issues": [],
+      "path": "tests/automated-full-regression-ui/agents/ELITEA-5163_regression-compare-versions-sub-agents-step-statuses.md"
+    },
+    {
       "id": "ELITEA-1903",
       "title": "Build with AI — Build with AI button visible for admin and editor roles in New Agent creation flow",
       "status": "ready",
