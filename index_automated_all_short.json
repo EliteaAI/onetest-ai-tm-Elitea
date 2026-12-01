@@ -1496,21 +1496,6 @@
       "path": "tests/automated-full-regression-ui/chat/build-skills-project-context/ELITEA-3258_regression-toggle-behavior-unchanged.md"
     },
     {
-      "id": "ELITEA-3315",
-      "priority": "critical",
-      "path": "tests/automated-full-regression-ui/chat/build-skills-project-context/ELITEA-3315_project-context-builder-receives-runtime-context-automatically.md"
-    },
-    {
-      "id": "ELITEA-3316",
-      "priority": "critical",
-      "path": "tests/automated-full-regression-ui/chat/build-skills-project-context/ELITEA-3316_skill-builder-receives-runtime-context-automatically.md"
-    },
-    {
-      "id": "ELITEA-3365",
-      "priority": "high",
-      "path": "tests/automated-full-regression-ui/chat/build-skills-project-context/ELITEA-3365_chat-modules-skills-builder-and-project-context-builder-ui.md"
-    },
-    {
       "id": "ELITEA-3366",
       "priority": "critical",
       "path": "tests/automated-full-regression-ui/chat/build-skills-project-context/ELITEA-3366_skill-creation-happy-path-with-chip-and-canvas.md"
@@ -1531,19 +1516,9 @@
       "path": "tests/automated-full-regression-ui/chat/build-skills-project-context/ELITEA-3369_project-context-with-ask-user-clarification.md"
     },
     {
-      "id": "ELITEA-3370",
-      "priority": "critical",
-      "path": "tests/automated-full-regression-ui/chat/build-skills-project-context/ELITEA-3370_builder-modules-disabled-prevents-creation.md"
-    },
-    {
       "id": "ELITEA-3371",
       "priority": "high",
       "path": "tests/automated-full-regression-ui/chat/build-skills-project-context/ELITEA-3371_multi-question-clarification-navigation-and-question-types.md"
-    },
-    {
-      "id": "ELITEA-3372",
-      "priority": "critical",
-      "path": "tests/automated-full-regression-ui/chat/build-skills-project-context/ELITEA-3372_agent-pipeline-builder-regression-with-skills-context-enabled.md"
     },
     {
       "id": "ELITEA-2073",
@@ -1699,6 +1674,26 @@
       "id": "ELITEA-4957",
       "priority": "critical",
       "path": "tests/automated-full-regression-ui/chat/chat-runs-continue-in-background/ELITEA-4957_two-chats-run-at-once-and-stop-in-one-leaves-the-other-runni.md"
+    },
+    {
+      "id": "ELITEA-5209",
+      "priority": "critical",
+      "path": "tests/automated-full-regression-ui/chat/elitea-builder/ELITEA-5209_elitea-builder-module-ui-and-toggle.md"
+    },
+    {
+      "id": "ELITEA-5210",
+      "priority": "critical",
+      "path": "tests/automated-full-regression-ui/chat/elitea-builder/ELITEA-5210_elitea-builder-create-all-entities.md"
+    },
+    {
+      "id": "ELITEA-5211",
+      "priority": "critical",
+      "path": "tests/automated-full-regression-ui/chat/elitea-builder/ELITEA-5211_elitea-builder-off-no-changes.md"
+    },
+    {
+      "id": "ELITEA-5212",
+      "priority": "critical",
+      "path": "tests/automated-full-regression-ui/chat/elitea-builder/ELITEA-5212_elitea-builder-safety-and-scope.md"
     },
     {
       "id": "ELITEA-4811",
