@@ -21,7 +21,7 @@ Verify that Project Context can be created and updated via chat, displays a chip
 ## Preconditions
 
 - User is logged in to `{{base_url}}`
-- Project Context Builder is enabled in Chat Modules
+- Elitea Builder is enabled in Chat Modules
 - The current project has no existing Project Context configured
 - Canvas mode is available
 

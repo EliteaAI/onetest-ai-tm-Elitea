@@ -15,14 +15,14 @@ requirements: [EliteaAI/elitea_issues#6306]
 ## Preconditions
 
 - User is logged in to `{{base_url}}`
-- Skills Builder module is enabled
+- Elitea Builder module is enabled
 - User has successfully created skills before (baseline behavior known)
 
 ## Steps
 
 | # | Action | Expected Result |
 |---|--------|-----------------|
-| 1 | Enable Skills Builder in Chat Modules | Skills Builder toggle is enabled |
+| 1 | Enable Elitea Builder in Chat Modules | Elitea Builder toggle is enabled |
 | 2 | Send: "Create a skill that formats JSON data into readable tables" | Assistant acknowledges and proceeds with skill creation |
 | 3 | If clarifying questions are asked, answer them | Flow continues as expected |
 | 4 | Verify the skill is created successfully | Skill chip/link appears in chat response |

@@ -15,7 +15,7 @@ requirements: [EliteaAI/elitea_issues#6239]
 ## Preconditions
 
 - User is logged in to `{{base_url}}`
-- Skills Builder is enabled
+- Elitea Builder is enabled
 
 ## Test Data
 

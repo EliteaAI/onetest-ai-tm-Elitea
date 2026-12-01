@@ -15,7 +15,7 @@ requirements: [EliteaAI/elitea_issues#6239]
 ## Preconditions
 
 - User is logged in to `{{base_url}}`
-- Skills Builder, Project Context Builder, and Ask User are enabled
+- Elitea Builder and Ask User are enabled
 
 ## Steps
 

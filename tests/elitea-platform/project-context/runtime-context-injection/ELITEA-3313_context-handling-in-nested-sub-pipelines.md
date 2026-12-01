@@ -16,14 +16,14 @@ requirements: [EliteaAI/elitea_issues#6306]
 
 - User is logged in to `{{base_url}}`
 - A parent pipeline exists that calls a sub-pipeline
-- The sub-pipeline contains Skill Builder or Project Context Builder tool
+- The sub-pipeline contains Elitea Builder or Elitea Builder tool
 - User has access to the test project
 
 ## Steps
 
 | # | Action | Expected Result |
 |---|--------|-----------------|
-| 1 | Create a sub-pipeline that uses Skill Builder to create a skill | Sub-pipeline saved |
+| 1 | Create a sub-pipeline that uses Elitea Builder to create a skill | Sub-pipeline saved |
 | 2 | Create a parent pipeline that calls the sub-pipeline | Parent pipeline saved |
 | 3 | Execute the parent pipeline in Project A | Pipeline execution starts |
 | 4 | Verify the skill created by the sub-pipeline is in Project A | Skill appears in Project A's Skills list |
@@ -33,7 +33,7 @@ requirements: [EliteaAI/elitea_issues#6306]
 
 ## Expected Final State
 
-When Skill Builder or Project Context Builder is used within a sub-pipeline, the runtime_context correctly propagates from the parent context. Skills/Contexts are created in the correct project regardless of nesting depth.
+When Elitea Builder is used within a sub-pipeline, the runtime_context correctly propagates from the parent context. Skills/Contexts are created in the correct project regardless of nesting depth.
 
 ## Pass/Fail Criteria
 

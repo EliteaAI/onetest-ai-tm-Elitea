@@ -15,7 +15,7 @@ requirements: [EliteaAI/elitea_issues#6239]
 ## Preconditions
 
 - User is logged in to `{{base_url}}`
-- Project Context Builder is enabled
+- Elitea Builder is enabled
 - The current project has no existing Project Context configured
 
 ## Test Data
