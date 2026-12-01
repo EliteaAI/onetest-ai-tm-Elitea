@@ -1656,6 +1656,26 @@
       "path": "tests/automated-full-regression-ui/chat/chat-import-export/ELITEA-4476_ai-participant-relinking-and-cross-user-author-display-bug-7427-fix.md"
     },
     {
+      "id": "ELITEA-5177",
+      "priority": "critical",
+      "path": "tests/automated-full-regression-ui/chat/chat-input-redesign/ELITEA-5177_chat-new-chat-model-button-and-settings-under-the-field-switch-model-and-apply-settings.md"
+    },
+    {
+      "id": "ELITEA-5178",
+      "priority": "critical",
+      "path": "tests/automated-full-regression-ui/chat/chat-input-redesign/ELITEA-5178_chat-context-ring-in-the-field-opens-the-context-card-and-participants-panel-has-no-context-block.md"
+    },
+    {
+      "id": "ELITEA-5179",
+      "priority": "critical",
+      "path": "tests/automated-full-regression-ui/chat/chat-input-redesign/ELITEA-5179_chat-team-project-plus-menu-invite-users-before-creation-only-no-files-left-and-modules-row-toggle.md"
+    },
+    {
+      "id": "ELITEA-5180",
+      "priority": "critical",
+      "path": "tests/automated-full-regression-ui/chat/chat-input-redesign/ELITEA-5180_chat-agent-panel-under-the-field-reply-to-placeholder-and-x-switches-back-to-model.md"
+    },
+    {
       "id": "ELITEA-4953",
       "priority": "critical",
       "path": "tests/automated-full-regression-ui/chat/chat-runs-continue-in-background/ELITEA-4953_switch-chats-during-an-agent-run-come-back-during-the-run-an.md"
