@@ -17312,6 +17312,126 @@
       "path": "tests/automated-full-regression-ui/settings/personal-tokens/ELITEA-2291_eye-icon-opens-ide-configuration-preview-panel-with-correct.md"
     },
     {
+      "id": "ELITEA-4997",
+      "title": "Private project owner holds Admin and can open Delete Project Data",
+      "status": "draft",
+      "execution_type": "manual",
+      "type": "functional",
+      "priority": "critical",
+      "size": "",
+      "module": "settings-users-and-roles",
+      "owner": "",
+      "tags": [
+        "automated:UI:regression",
+        "feat:roles-permissions",
+        "r-2.0.9"
+      ],
+      "requirements": [
+        "EliteaAI/elitea_issues#7507"
+      ],
+      "automation_test_id": [],
+      "targets": [],
+      "dependencies": [],
+      "known_issues": [],
+      "path": "tests/automated-full-regression-ui/settings/private-project-owner-admin/ELITEA-4997_private-project-owner-holds-admin-and-can-open-delete-projec.md"
+    },
+    {
+      "id": "ELITEA-4998",
+      "title": "Team project Admin keeps access to Delete Project Data",
+      "status": "draft",
+      "execution_type": "manual",
+      "type": "functional",
+      "priority": "critical",
+      "size": "",
+      "module": "settings-users-and-roles",
+      "owner": "",
+      "tags": [
+        "automated:UI:regression",
+        "feat:roles-permissions",
+        "r-2.0.9"
+      ],
+      "requirements": [
+        "EliteaAI/elitea_issues#7507"
+      ],
+      "automation_test_id": [],
+      "targets": [],
+      "dependencies": [],
+      "known_issues": [],
+      "path": "tests/automated-full-regression-ui/settings/private-project-owner-admin/ELITEA-4998_team-project-admin-keeps-access-to-delete-project-data.md"
+    },
+    {
+      "id": "ELITEA-4999",
+      "title": "Team project Editor and Viewer can't see or call Delete Project Data",
+      "status": "draft",
+      "execution_type": "manual",
+      "type": "functional",
+      "priority": "critical",
+      "size": "",
+      "module": "settings-users-and-roles",
+      "owner": "",
+      "tags": [
+        "automated:UI:regression",
+        "feat:roles-permissions",
+        "r-2.0.9"
+      ],
+      "requirements": [
+        "EliteaAI/elitea_issues#7507"
+      ],
+      "automation_test_id": [],
+      "targets": [],
+      "dependencies": [],
+      "known_issues": [],
+      "path": "tests/automated-full-regression-ui/settings/private-project-owner-admin/ELITEA-4999_team-project-editor-and-viewer-cant-see-or-call-delete-proje.md"
+    },
+    {
+      "id": "ELITEA-5000",
+      "title": "Admin of an own private project gives no access to other projects or the platform",
+      "status": "draft",
+      "execution_type": "manual",
+      "type": "functional",
+      "priority": "critical",
+      "size": "",
+      "module": "settings-users-and-roles",
+      "owner": "",
+      "tags": [
+        "automated:UI:regression",
+        "feat:roles-permissions",
+        "r-2.0.9"
+      ],
+      "requirements": [
+        "EliteaAI/elitea_issues#7507"
+      ],
+      "automation_test_id": [],
+      "targets": [],
+      "dependencies": [],
+      "known_issues": [],
+      "path": "tests/automated-full-regression-ui/settings/private-project-owner-admin/ELITEA-5000_admin-of-an-own-private-project-gives-no-access-to-other-pro.md"
+    },
+    {
+      "id": "ELITEA-5001",
+      "title": "Only the owner holds Admin in a private project when a member is added or promoted",
+      "status": "draft",
+      "execution_type": "manual",
+      "type": "functional",
+      "priority": "critical",
+      "size": "",
+      "module": "settings-users-and-roles",
+      "owner": "",
+      "tags": [
+        "automated:UI:regression",
+        "feat:roles-permissions",
+        "r-2.0.9"
+      ],
+      "requirements": [
+        "EliteaAI/elitea_issues#7507"
+      ],
+      "automation_test_id": [],
+      "targets": [],
+      "dependencies": [],
+      "known_issues": [],
+      "path": "tests/automated-full-regression-ui/settings/private-project-owner-admin/ELITEA-5001_only-the-owner-holds-admin-in-a-private-project-when-a-membe.md"
+    },
+    {
       "id": "ELITEA-2266",
       "title": "Project Context page loads with correct layout and components",
       "status": "draft",
