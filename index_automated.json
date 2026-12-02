@@ -11032,6 +11032,32 @@
       "path": "tests/automated-full-regression-ui/per-run-analytics/ELITEA-5066_api-run-pause-resumed-only-by-the-caller-api.md"
     },
     {
+      "id": "ELITEA-5249",
+      "title": "Run History Retention — sweep_api_runs Deletes Only API / MCP Runs Older Than N Days; Shared, Live, Chat and Schedule Runs Are Kept (API)",
+      "status": "draft",
+      "execution_type": "manual",
+      "type": "regression",
+      "priority": "high",
+      "size": "",
+      "module": "analytics",
+      "owner": "",
+      "tags": [
+        "automated:API:regression",
+        "feat:analytics",
+        "eng:api",
+        "issue:7812",
+        "r-2.0.9"
+      ],
+      "requirements": [
+        "EliteaAI/elitea_issues#7812"
+      ],
+      "automation_test_id": [],
+      "targets": [],
+      "dependencies": [],
+      "known_issues": [],
+      "path": "tests/automated-full-regression-ui/per-run-analytics/ELITEA-5249_api-mcp-run-retention-sweep-api.md"
+    },
+    {
       "id": "ELITEA-0850",
       "title": "Pipeline Edit and Delete Operations",
       "status": "ready",
