@@ -7,7 +7,7 @@ module: conversations
 status: ready
 execution_type: manual
 tags: [eng:frontend, eng:backend, feat:chat, feat:export, feat:permissions, feat:roles-permissions, r-2.0.8, issue:7723]
-requirements: [EliteaAI/elitea_issues#4590, EliteaAI/elitea_issues#7489, EliteaAI/elitea_issues#7723]
+requirements: [EliteaAI/elitea_issues#4590, EliteaAI/elitea_issues#7489, EliteaAI/elitea_issues#7723, EliteaAI/elitea_issues#7757]
 ---
 # ELITEA-3787: Verify Non-Creator Participants With the Viewer Role Cannot Export, While Editor/Admin Non-Creators Can
 
@@ -41,7 +41,7 @@ requirements: [EliteaAI/elitea_issues#4590, EliteaAI/elitea_issues#7489, EliteaA
 | 3 | Verify User B can view messages | Messages visible and readable |
 | 4 | Open the "⋮" menu of the conversation in the list | Menu appears |
 | 5 | Verify "Export" option NOT in menu | Export NOT available in the menu |
-| 6 | Click "Share" | No window opens; link copied with toast "Link copied. Only people with access can open it." |
+| 6 | Click "Share" | No window opens; link copied with toast "Link copied. Only people with access can open it."; no access management or Externally tab for User B (Viewer) |
 | 7 | Open conversation | Conversation opens |
 | 8 | Check for Export option in conversation settings menu (if any) | No Export option in settings |
 | 9 | Check toolbar or action buttons | No Export button or action |
@@ -50,7 +50,7 @@ requirements: [EliteaAI/elitea_issues#4590, EliteaAI/elitea_issues#7489, EliteaA
 | 12 | Verify User A (creator) can still access Export | Export option visible in the "⋮" menu |
 | 13 | Verify User A can export successfully | Export succeeds, file downloads |
 | 14 | As User A, change User B's project role to Editor in Settings > Users | Role saved |
-| 15 | Log in as User B, open the conversation and its "⋮" menu | Export option VISIBLE |
+| 15 | Log in as User B, open the conversation and its "⋮" menu | Export option VISIBLE; Delete is NOT shown (only the creator can delete, #7757) |
 | 16 | Click "Export", then "Export" in the window | Export succeeds, file downloads |
 | 17 | As User A, change User B's role to Admin; as User B repeat steps 15-16 | Export option visible; export succeeds |
 
