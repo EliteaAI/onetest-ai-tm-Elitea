@@ -2361,6 +2361,11 @@
       "path": "tests/automated-full-regression-ui/per-run-analytics/ELITEA-5066_api-run-pause-resumed-only-by-the-caller-api.md"
     },
     {
+      "id": "ELITEA-5249",
+      "priority": "high",
+      "path": "tests/automated-full-regression-ui/per-run-analytics/ELITEA-5249_api-mcp-run-retention-sweep-api.md"
+    },
+    {
       "id": "ELITEA-0850",
       "priority": "high",
       "path": "tests/automated-full-regression-ui/pipelines/ELITEA-0850_pipeline-edit-and-delete-operations.md"
