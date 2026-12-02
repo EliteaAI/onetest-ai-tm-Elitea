@@ -7,14 +7,14 @@ module: conversations
 status: draft
 execution_type: manual
 tags: [feat:chat, access-control, share-chat]
-requirements: [EliteaAI/elitea_issues#7489]
+requirements: [EliteaAI/elitea_issues#7489, EliteaAI/elitea_issues#7757]
 ---
 
 # ELITEA-4795: Share Chat Team tab grants and removes access for selected people and Whole team
 
 **Module:** conversations · **Priority:** critical · **Type:** functional
 
-**Objective:** Verify that the owner can grant access to selected people and to the whole team, remove it, and that access really follows what is saved.
+**Objective:** Verify that the owner can grant access to selected people and to the whole team, remove it, and that access really follows what is saved. Per #7757 the same flow is available to invited Editors/Admins (see ELITEA-5253); this case uses the owner.
 
 ---
 

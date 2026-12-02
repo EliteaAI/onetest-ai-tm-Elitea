@@ -7,7 +7,7 @@ module: conversations
 status: draft
 execution_type: manual
 tags: [feat:chat, access-control, share-chat]
-requirements: [EliteaAI/elitea_issues#7489]
+requirements: [EliteaAI/elitea_issues#7489, EliteaAI/elitea_issues#7757]
 ---
 
 # ELITEA-4798: Share Chat Externally tab creates external links with different scopes, expiration and password
@@ -22,6 +22,7 @@ requirements: [EliteaAI/elitea_issues#7489]
 
 - User is logged in to `{{base_url}}`.
 - Team project; User A owns chat C1 with at least 5 messages and at least 2 attachments, with no external links.
+- Elitea Admin > Features > Chat > Chat Sharing > "Enable external chat sharing" is enabled (default, #7757).
 
 ---
 
@@ -47,3 +48,4 @@ Links are created with the chosen scope, expiration and password and are listed 
 ## Notes
 
 - Step 4 depends on #7653 (1-hour link created as Expired).
+- Same form is available to invited Editors/Admins (#7757); setting on/off is covered by ELITEA-5254.

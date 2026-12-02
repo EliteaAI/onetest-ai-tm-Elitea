@@ -7,7 +7,7 @@ module: conversations
 status: ready
 execution_type: manual
 tags: [eng:frontend, eng:backend, feat:chat, feat:export, feat:permissions, feat:roles-permissions, r-2.0.8, issue:7723]
-requirements: [EliteaAI/elitea_issues#4590, EliteaAI/elitea_issues#7489, EliteaAI/elitea_issues#7723]
+requirements: [EliteaAI/elitea_issues#4590, EliteaAI/elitea_issues#7489, EliteaAI/elitea_issues#7723, EliteaAI/elitea_issues#7757]
 ---
 # ELITEA-3786: Verify Export Option Visibility for the Chat Creator and Non-Creator Participants by Project Role
 
@@ -57,7 +57,7 @@ requirements: [EliteaAI/elitea_issues#4590, EliteaAI/elitea_issues#7489, EliteaA
 | 10 | Verify User V can view conversation messages | Messages readable |
 | 11 | Open the "⋮" menu of "Test Conversation" | Menu appears |
 | 12 | Verify "Export" option **NOT** present in menu | **Export option NOT VISIBLE** |
-| 13 | Verify available options | "Share" is present and only copies the link (toast "Link copied. Only people with access can open it."); no Export, no Delete |
+| 13 | Verify available options | "Share" only copies the link (toast "Link copied. Only people with access can open it."); no window, so no access management or Externally tab; no Export, Rename, Duplicate, Move to or Delete |
 | 14 | Check conversation settings/toolbar (if any) | No Export option in settings or toolbar |
 | 15 | Verify User V cannot open the Export chat window through any means | No export capability available to User V |
 
@@ -66,7 +66,7 @@ requirements: [EliteaAI/elitea_issues#4590, EliteaAI/elitea_issues#7489, EliteaA
 | # | Action | Expected Result |
 |---|--------|----------------|
 | 16 | Log out and log in as User E (Editor role) | User E logged in successfully |
-| 17 | Open "Test Conversation" and its "⋮" menu | **Export option VISIBLE** |
+| 17 | Open "Test Conversation" and its "⋮" menu | **Export option VISIBLE**; Delete is NOT shown (only the creator can delete, #7757) |
 | 18 | Click "Export", then "Export" in the window | Export succeeds, file downloads |
 | 19 | As User A, change User E's project role to Admin; log in as User E again and repeat steps 17-18 | Export option visible; export succeeds |
 
