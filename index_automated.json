@@ -13972,6 +13972,88 @@
       "path": "tests/automated-full-regression-ui/schedules/ELITEA-5036_pipeline-tool-node-error-run-status-api.md"
     },
     {
+      "id": "ELITEA-5245",
+      "title": "Schedules — Toolkit Index: create, one schedule per index and field validation (API)",
+      "status": "draft",
+      "execution_type": "manual",
+      "type": "regression",
+      "priority": "high",
+      "size": "",
+      "module": "schedules",
+      "owner": "",
+      "tags": [
+        "automated:API:regression",
+        "feat:schedules",
+        "feat:indexer",
+        "issue:7442",
+        "r-2.0.9"
+      ],
+      "requirements": [
+        "EliteaAI/elitea_issues#7442"
+      ],
+      "automation_test_id": [],
+      "targets": [],
+      "dependencies": [],
+      "known_issues": [],
+      "path": "tests/automated-full-regression-ui/schedules/ELITEA-5245_toolkit-index-schedule-create-and-validation-api.md"
+    },
+    {
+      "id": "ELITEA-5246",
+      "title": "Schedules — Toolkit Index: Test run, Run now, active-run guard and the owner's rights and credentials (API)",
+      "status": "draft",
+      "execution_type": "manual",
+      "type": "regression",
+      "priority": "high",
+      "size": "",
+      "module": "schedules",
+      "owner": "",
+      "tags": [
+        "automated:API:regression",
+        "feat:schedules",
+        "feat:indexer",
+        "feat:roles-permissions",
+        "nfr:security",
+        "issue:7442",
+        "r-2.0.9"
+      ],
+      "requirements": [
+        "EliteaAI/elitea_issues#7442",
+        "EliteaAI/elitea_issues#7845"
+      ],
+      "automation_test_id": [],
+      "targets": [],
+      "dependencies": [],
+      "known_issues": [],
+      "path": "tests/automated-full-regression-ui/schedules/ELITEA-5246_toolkit-index-schedule-runs-and-owner-rights-api.md"
+    },
+    {
+      "id": "ELITEA-5247",
+      "title": "Schedules — Toolkit Index: export / import by names and the Build with AI draft (API)",
+      "status": "draft",
+      "execution_type": "manual",
+      "type": "regression",
+      "priority": "high",
+      "size": "",
+      "module": "schedules",
+      "owner": "",
+      "tags": [
+        "automated:API:regression",
+        "feat:schedules",
+        "feat:indexer",
+        "feat:export",
+        "issue:7442",
+        "r-2.0.9"
+      ],
+      "requirements": [
+        "EliteaAI/elitea_issues#7442"
+      ],
+      "automation_test_id": [],
+      "targets": [],
+      "dependencies": [],
+      "known_issues": [],
+      "path": "tests/automated-full-regression-ui/schedules/ELITEA-5247_toolkit-index-schedule-export-import-and-build-with-ai-api.md"
+    },
+    {
       "id": "ELITEA-2242",
       "title": "Settings page loads and displays correct PROJECT and PERSONAL sections",
       "status": "draft",

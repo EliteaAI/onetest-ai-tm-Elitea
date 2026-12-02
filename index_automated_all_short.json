@@ -2976,6 +2976,21 @@
       "path": "tests/automated-full-regression-ui/schedules/ELITEA-5036_pipeline-tool-node-error-run-status-api.md"
     },
     {
+      "id": "ELITEA-5245",
+      "priority": "high",
+      "path": "tests/automated-full-regression-ui/schedules/ELITEA-5245_toolkit-index-schedule-create-and-validation-api.md"
+    },
+    {
+      "id": "ELITEA-5246",
+      "priority": "high",
+      "path": "tests/automated-full-regression-ui/schedules/ELITEA-5246_toolkit-index-schedule-runs-and-owner-rights-api.md"
+    },
+    {
+      "id": "ELITEA-5247",
+      "priority": "high",
+      "path": "tests/automated-full-regression-ui/schedules/ELITEA-5247_toolkit-index-schedule-export-import-and-build-with-ai-api.md"
+    },
+    {
       "id": "ELITEA-2242",
       "priority": "high",
       "path": "tests/automated-full-regression-ui/settings/ELITEA-2242_settings-page-loads-and-displays-correct-project-and-persona.md"
