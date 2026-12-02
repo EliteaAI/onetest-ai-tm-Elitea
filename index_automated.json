@@ -20927,6 +20927,109 @@
       "path": "tests/automated-full-regression-ui/skills/ELITEA-5275_skill-answering-chat-placeholder-with-and-without-argument-hint.md"
     },
     {
+      "id": "ELITEA-5324",
+      "title": "Skills – Manual-Only Skill (disable-model-invocation: true) Is Hidden from the Agent and Runs Only with ~",
+      "status": "draft",
+      "execution_type": "manual",
+      "type": "functional",
+      "priority": "critical",
+      "size": "",
+      "module": "skills",
+      "owner": "",
+      "tags": [
+        "manual:UI:regression",
+        "feat:skills",
+        "feat:chat",
+        "r-2.0.9",
+        "issue:7184"
+      ],
+      "requirements": [
+        "EliteaAI/elitea_issues#7184"
+      ],
+      "automation_test_id": [],
+      "targets": [],
+      "dependencies": [],
+      "known_issues": [],
+      "path": "tests/automated-full-regression-ui/skills/ELITEA-5324_manual-only-skill-hidden-from-agent-and-started-only-with-tilde.md"
+    },
+    {
+      "id": "ELITEA-5325",
+      "title": "Skills – Model-Only Skill (user-invocable: false) Is Hidden from the ~ Menu and Used by the Agent on Its Own",
+      "status": "draft",
+      "execution_type": "manual",
+      "type": "functional",
+      "priority": "critical",
+      "size": "",
+      "module": "skills",
+      "owner": "",
+      "tags": [
+        "manual:UI:regression",
+        "feat:skills",
+        "feat:chat",
+        "r-2.0.9",
+        "issue:7184"
+      ],
+      "requirements": [
+        "EliteaAI/elitea_issues#7184"
+      ],
+      "automation_test_id": [],
+      "targets": [],
+      "dependencies": [],
+      "known_issues": [],
+      "path": "tests/automated-full-regression-ui/skills/ELITEA-5325_model-only-skill-hidden-from-tilde-menu-and-used-by-agent.md"
+    },
+    {
+      "id": "ELITEA-5326",
+      "title": "Skills – Skill Participant Respects Invocation Keys; Skill Page Test Panel Runs Any Skill",
+      "status": "draft",
+      "execution_type": "manual",
+      "type": "functional",
+      "priority": "high",
+      "size": "",
+      "module": "skills",
+      "owner": "",
+      "tags": [
+        "manual:UI:regression",
+        "feat:skills",
+        "feat:chat",
+        "r-2.0.9",
+        "issue:7184"
+      ],
+      "requirements": [
+        "EliteaAI/elitea_issues#7184"
+      ],
+      "automation_test_id": [],
+      "targets": [],
+      "dependencies": [],
+      "known_issues": [],
+      "path": "tests/automated-full-regression-ui/skills/ELITEA-5326_skill-participant-respects-invocation-keys-and-test-panel-exempt.md"
+    },
+    {
+      "id": "ELITEA-5327",
+      "title": "Skills – Invocation Keys Are Validated on Save and Kept on Import and Export",
+      "status": "draft",
+      "execution_type": "manual",
+      "type": "functional",
+      "priority": "high",
+      "size": "",
+      "module": "skills",
+      "owner": "",
+      "tags": [
+        "manual:UI:regression",
+        "feat:skills",
+        "r-2.0.9",
+        "issue:7184"
+      ],
+      "requirements": [
+        "EliteaAI/elitea_issues#7184"
+      ],
+      "automation_test_id": [],
+      "targets": [],
+      "dependencies": [],
+      "known_issues": [],
+      "path": "tests/automated-full-regression-ui/skills/ELITEA-5327_invocation-keys-validated-on-save-and-kept-on-import-export.md"
+    },
+    {
       "id": "ELITEA-1986",
       "title": "Build with AI — Access Control (Role-Based Visibility)",
       "status": "draft",

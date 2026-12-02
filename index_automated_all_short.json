@@ -4491,6 +4491,26 @@
       "path": "tests/automated-full-regression-ui/skills/ELITEA-5275_skill-answering-chat-placeholder-with-and-without-argument-hint.md"
     },
     {
+      "id": "ELITEA-5324",
+      "priority": "critical",
+      "path": "tests/automated-full-regression-ui/skills/ELITEA-5324_manual-only-skill-hidden-from-agent-and-started-only-with-tilde.md"
+    },
+    {
+      "id": "ELITEA-5325",
+      "priority": "critical",
+      "path": "tests/automated-full-regression-ui/skills/ELITEA-5325_model-only-skill-hidden-from-tilde-menu-and-used-by-agent.md"
+    },
+    {
+      "id": "ELITEA-5326",
+      "priority": "high",
+      "path": "tests/automated-full-regression-ui/skills/ELITEA-5326_skill-participant-respects-invocation-keys-and-test-panel-exempt.md"
+    },
+    {
+      "id": "ELITEA-5327",
+      "priority": "high",
+      "path": "tests/automated-full-regression-ui/skills/ELITEA-5327_invocation-keys-validated-on-save-and-kept-on-import-export.md"
+    },
+    {
       "id": "ELITEA-1986",
       "priority": "critical",
       "path": "tests/automated-full-regression-ui/skills/build_with_ai/ELITEA-1986_access-control-role-based-visibility.md"
