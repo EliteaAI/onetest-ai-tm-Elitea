@@ -4471,6 +4471,16 @@
       "path": "tests/automated-full-regression-ui/skills/ELITEA-4966_compare-skill-versions-header-save-stores-instructions-and-file-edit.md"
     },
     {
+      "id": "ELITEA-5274",
+      "priority": "critical",
+      "path": "tests/automated-full-regression-ui/skills/ELITEA-5274_argument-hint-next-to-skill-name-in-tilde-list-in-agent-chat.md"
+    },
+    {
+      "id": "ELITEA-5275",
+      "priority": "critical",
+      "path": "tests/automated-full-regression-ui/skills/ELITEA-5275_skill-answering-chat-placeholder-with-and-without-argument-hint.md"
+    },
+    {
       "id": "ELITEA-1986",
       "priority": "critical",
       "path": "tests/automated-full-regression-ui/skills/build_with_ai/ELITEA-1986_access-control-role-based-visibility.md"

@@ -20819,6 +20819,58 @@
       "path": "tests/automated-full-regression-ui/skills/ELITEA-4966_compare-skill-versions-header-save-stores-instructions-and-file-edit.md"
     },
     {
+      "id": "ELITEA-5274",
+      "title": "Skills – Argument Hint Next to the Skill Name in the ~ List in Agent Chat",
+      "status": "draft",
+      "execution_type": "manual",
+      "type": "functional",
+      "priority": "critical",
+      "size": "",
+      "module": "skills",
+      "owner": "",
+      "tags": [
+        "manual:UI:regression",
+        "feat:skills",
+        "feat:chat",
+        "r-2.0.9",
+        "issue:7508"
+      ],
+      "requirements": [
+        "EliteaAI/elitea_issues#7508"
+      ],
+      "automation_test_id": [],
+      "targets": [],
+      "dependencies": [],
+      "known_issues": [],
+      "path": "tests/automated-full-regression-ui/skills/ELITEA-5274_argument-hint-next-to-skill-name-in-tilde-list-in-agent-chat.md"
+    },
+    {
+      "id": "ELITEA-5275",
+      "title": "Skills – Skill Answering the Chat: Placeholder With and Without an Argument Hint",
+      "status": "draft",
+      "execution_type": "manual",
+      "type": "functional",
+      "priority": "critical",
+      "size": "",
+      "module": "skills",
+      "owner": "",
+      "tags": [
+        "manual:UI:regression",
+        "feat:skills",
+        "feat:chat",
+        "r-2.0.9",
+        "issue:7508"
+      ],
+      "requirements": [
+        "EliteaAI/elitea_issues#7508"
+      ],
+      "automation_test_id": [],
+      "targets": [],
+      "dependencies": [],
+      "known_issues": [],
+      "path": "tests/automated-full-regression-ui/skills/ELITEA-5275_skill-answering-chat-placeholder-with-and-without-argument-hint.md"
+    },
+    {
       "id": "ELITEA-1986",
       "title": "Build with AI — Access Control (Role-Based Visibility)",
       "status": "draft",
