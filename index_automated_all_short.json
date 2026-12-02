@@ -1716,6 +1716,16 @@
       "path": "tests/automated-full-regression-ui/chat/share-chat/ELITEA-4814_chat-team-project-mentions-and-notifications-in-a-chat-shared-with-whole-team.md"
     },
     {
+      "id": "ELITEA-5258",
+      "priority": "critical",
+      "path": "tests/automated-full-regression-ui/chat/share-chat/ELITEA-5258_chat-team-project-chat-invited-at-creation-editor-and-admin-manage-it-only-the-creator-deletes.md"
+    },
+    {
+      "id": "ELITEA-5259",
+      "priority": "critical",
+      "path": "tests/automated-full-regression-ui/chat/share-chat/ELITEA-5259_chat-external-chat-sharing-admin-setting-controls-externally-for-owner-and-invited-editor.md"
+    },
+    {
       "id": "ELITEA-1962",
       "priority": "critical",
       "path": "tests/automated-full-regression-ui/credentials/ELITEA-1962_create-credential.md"

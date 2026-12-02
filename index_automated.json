@@ -6732,7 +6732,8 @@
       "requirements": [
         "EliteaAI/elitea_issues#4590",
         "EliteaAI/elitea_issues#7489",
-        "EliteaAI/elitea_issues#7723"
+        "EliteaAI/elitea_issues#7723",
+        "EliteaAI/elitea_issues#7757"
       ],
       "automation_test_id": [],
       "targets": [],
@@ -7981,7 +7982,7 @@
     },
     {
       "id": "ELITEA-4813",
-      "title": "Chat – Team Project – Shared Chat for a User Who Is Not the Owner Allows Copy Link Only",
+      "title": "Chat – Team Project – Shared Chat for an Invited Viewer Allows Chatting but No Access Management",
       "status": "draft",
       "execution_type": "manual",
       "type": "functional",
@@ -7997,7 +7998,8 @@
       ],
       "requirements": [
         "EliteaAI/elitea_issues#7489",
-        "EliteaAI/elitea_issues#7723"
+        "EliteaAI/elitea_issues#7723",
+        "EliteaAI/elitea_issues#7757"
       ],
       "automation_test_id": [],
       "targets": [],
@@ -8021,13 +8023,67 @@
         "share-chat"
       ],
       "requirements": [
-        "EliteaAI/elitea_issues#7489"
+        "EliteaAI/elitea_issues#7489",
+        "EliteaAI/elitea_issues#7757"
       ],
       "automation_test_id": [],
       "targets": [],
       "dependencies": [],
       "known_issues": [],
       "path": "tests/automated-full-regression-ui/chat/share-chat/ELITEA-4814_chat-team-project-mentions-and-notifications-in-a-chat-shared-with-whole-team.md"
+    },
+    {
+      "id": "ELITEA-5258",
+      "title": "Chat – Team Project – Chat Invited at Creation: Editor and Admin Manage It, Only the Creator Deletes",
+      "status": "draft",
+      "execution_type": "manual",
+      "type": "functional",
+      "priority": "critical",
+      "size": "",
+      "module": "conversations",
+      "owner": "",
+      "tags": [
+        "automated:UI:regression",
+        "feat:chat",
+        "share-chat",
+        "access-control",
+        "r-2.0.9"
+      ],
+      "requirements": [
+        "EliteaAI/elitea_issues#7757"
+      ],
+      "automation_test_id": [],
+      "targets": [],
+      "dependencies": [],
+      "known_issues": [],
+      "path": "tests/automated-full-regression-ui/chat/share-chat/ELITEA-5258_chat-team-project-chat-invited-at-creation-editor-and-admin-manage-it-only-the-creator-deletes.md"
+    },
+    {
+      "id": "ELITEA-5259",
+      "title": "Chat – External Chat Sharing Admin Setting Controls Externally for the Owner and Invited Editor",
+      "status": "draft",
+      "execution_type": "manual",
+      "type": "functional",
+      "priority": "critical",
+      "size": "",
+      "module": "conversations",
+      "owner": "",
+      "tags": [
+        "automated:UI:regression",
+        "feat:chat",
+        "share-chat",
+        "admin-portal",
+        "access-control",
+        "r-2.0.9"
+      ],
+      "requirements": [
+        "EliteaAI/elitea_issues#7757"
+      ],
+      "automation_test_id": [],
+      "targets": [],
+      "dependencies": [],
+      "known_issues": [],
+      "path": "tests/automated-full-regression-ui/chat/share-chat/ELITEA-5259_chat-external-chat-sharing-admin-setting-controls-externally-for-owner-and-invited-editor.md"
     },
     {
       "id": "ELITEA-1962",
