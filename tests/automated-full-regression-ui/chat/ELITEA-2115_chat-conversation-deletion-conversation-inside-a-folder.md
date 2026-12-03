@@ -4,8 +4,11 @@ title: "Chat – Conversation Deletion – Conversation Inside a Folder"
 priority: medium
 type: functional
 module: chat-interface
-status: draft
-execution_type: manual
+status: ready
+execution_type: automated
+automation_test_id:
+  - tests.ui.chat.test_delete_conversation_inside_folder.TestDeleteConversationInsideFolder.test_delete_conversation_inside_folder
+automation_pr: https://github.com/EliteaAI/elitea-testing-public/commit/591d86f9dbf48334bf229884dc71ddccc454fcc7
 tags: [automated:UI:regression, feat:chat]
 requirements: []
 ---
