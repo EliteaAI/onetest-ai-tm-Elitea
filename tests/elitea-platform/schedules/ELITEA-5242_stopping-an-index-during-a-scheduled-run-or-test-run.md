@@ -4,7 +4,7 @@ title: "Schedules — Toolkit Index: stopping the index during a scheduled run o
 priority: medium
 type: functional
 module: schedules
-status: draft
+status: ready
 execution_type: manual
 tags: [feat:schedules, feat:indexer, issue:7442, r-2.0.9]
 requirements: ["EliteaAI/elitea_issues#7442", "EliteaAI/elitea_issues#7845"]
@@ -14,7 +14,7 @@ requirements: ["EliteaAI/elitea_issues#7442", "EliteaAI/elitea_issues#7845"]
 
 **Module:** schedules · **Priority:** Medium · **Type:** Functional
 
-**Objective:** Verify that a manual **Stop** on the index page ends the running schedule run / Test run. **Blocked by #7845** on stage2 (2026-12-02): the index is Stopped but the schedule run stays Running, the next firing is skipped and a new Test run is refused.
+**Objective:** Verify that a manual **Stop** on the index page ends the running schedule run / Test run. Fixed in #7845 (elitea_core #818). Retested on stage2 (project 126) on 2026-12-03: Run now → Stop → the run is Failed "The run failed: the index run was cancelled", Last run = failed, the next run is not skipped; Test run → Stop → Failed, and a new Test run is accepted.
 
 ---
 
@@ -34,7 +34,7 @@ requirements: ["EliteaAI/elitea_issues#7442", "EliteaAI/elitea_issues#7845"]
 |---|--------|-----------------|
 | 1 | Click **Run now** on S; wait until the index shows In progress. | The run is Running. |
 | 2 | On the index page click **Stop**. | The index History shows **Stopped**. |
-| 3 | Open S's Run history. | The run ends **Failed** with "the index run was cancelled". Last run = Failed. |
+| 3 | Open S's Run history. | The run ends **Failed** with "The run failed: the index run was cancelled". Last run = Failed. |
 | 4 | Wait for the next cron firing (or Run now). | It starts normally (not skipped as "the previous run is still running"). |
 | 5 | Open + Schedule on another index, **Test run**, then Stop the index. | The Test run ends Failed (cancelled); a new Test run on that index can start. |
 
