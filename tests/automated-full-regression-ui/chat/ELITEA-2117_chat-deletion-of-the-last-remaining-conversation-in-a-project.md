@@ -4,8 +4,11 @@ title: "Chat – Deletion of the Last Remaining Conversation in a Project"
 priority: high
 type: functional
 module: chat-interface
-status: draft
-execution_type: manual
+status: ready
+execution_type: automated
+automation_test_id:
+  - tests.ui.chat.test_delete_last_conversation_empty_state.TestDeleteLastConversationEmptyState.test_delete_last_conversation_shows_empty_state
+automation_pr: https://github.com/EliteaAI/elitea-testing-public/commit/38eabc1e03cf228c161a0f65c29839a773b1566c
 tags: [automated:UI:regression, feat:chat]
 requirements: []
 ---
