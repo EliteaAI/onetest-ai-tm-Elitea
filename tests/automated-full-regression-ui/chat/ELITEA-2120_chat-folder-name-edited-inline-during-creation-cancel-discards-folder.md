@@ -4,8 +4,11 @@ title: "Chat – Folder Name Edited Inline During Creation – Cancel Discards F
 priority: medium
 type: functional
 module: chat-interface
-status: draft
-execution_type: manual
+status: ready
+execution_type: automated
+automation_test_id:
+  - tests.ui.chat.test_chat_folder_create_cancel_discards_folder.TestChatFolderCreateCancelDiscardsFolder.test_folder_create_cancel_discards_folder
+automation_pr: https://github.com/EliteaAI/elitea-testing-public/commit/548e0593ce459a0d4a5f4171ff977ba2737aef27
 tags: [automated:UI:regression, feat:chat]
 requirements: []
 ---
