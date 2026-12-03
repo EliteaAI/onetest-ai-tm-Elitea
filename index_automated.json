@@ -3864,8 +3864,8 @@
     {
       "id": "ELITEA-2090",
       "title": "Create New Conversation from Private Project via +Chat with default LLM",
-      "status": "draft",
-      "execution_type": "manual",
+      "status": "ready",
+      "execution_type": "automated",
       "type": "functional",
       "priority": "high",
       "size": "",
@@ -3876,7 +3876,9 @@
         "feat:chat"
       ],
       "requirements": [],
-      "automation_test_id": [],
+      "automation_test_id": [
+        "tests.ui.chat.test_chat_private_project_new_conversation_default_llm.TestPrivateProjectNewConversationDefaultLlm.test_private_project_new_chat_default_llm_auto_named"
+      ],
       "targets": [],
       "dependencies": [],
       "known_issues": [],
