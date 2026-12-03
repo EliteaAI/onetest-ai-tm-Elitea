@@ -8554,6 +8554,32 @@
       "path": "tests/automated-full-regression-ui/credentials/dataverse/ELITEA-4583_dataverse-tool-input-validation-without-a-login.md"
     },
     {
+      "id": "ELITEA-5375",
+      "title": "Dataverse — create_record / deactivate_record / activate_record lifecycle and input checks",
+      "status": "draft",
+      "execution_type": "manual",
+      "type": "regression",
+      "priority": "high",
+      "size": "",
+      "module": "toolkits-credentials/dataverse",
+      "owner": "",
+      "tags": [
+        "automated:API:regression",
+        "feat:toolkits",
+        "int:dataverse",
+        "issue:7833",
+        "r-2.0.9"
+      ],
+      "requirements": [
+        "EliteaAI/elitea_issues#7833"
+      ],
+      "automation_test_id": [],
+      "targets": [],
+      "dependencies": [],
+      "known_issues": [],
+      "path": "tests/automated-full-regression-ui/credentials/dataverse/ELITEA-5375_dataverse-create-and-deactivate-record-lifecycle-and-input-checks.md"
+    },
+    {
       "id": "ELITEA-4304",
       "title": "OAuth Apps — Credential Form Shows Custom, Switcher, Dropdown or Default Only",
       "status": "draft",
