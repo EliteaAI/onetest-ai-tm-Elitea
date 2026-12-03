@@ -1831,6 +1831,11 @@
       "path": "tests/automated-full-regression-ui/credentials/dataverse/ELITEA-4583_dataverse-tool-input-validation-without-a-login.md"
     },
     {
+      "id": "ELITEA-5375",
+      "priority": "high",
+      "path": "tests/automated-full-regression-ui/credentials/dataverse/ELITEA-5375_dataverse-create-and-deactivate-record-lifecycle-and-input-checks.md"
+    },
+    {
       "id": "ELITEA-4304",
       "priority": "critical",
       "path": "tests/automated-full-regression-ui/credentials/oauth-apps/ELITEA-4304_credential-form-mode-follows-admin-apps.md"
