@@ -40,7 +40,7 @@ requirements: ["EliteaAI/elitea_issues#7037"]
 | 6 | An unknown column, a wrong type. | "Dataverse returned HTTP 400: …". |
 | 7 | A random GUID in the right table. | "Record not found (updates never create new records)"; **no new record** in Dataverse. |
 | 8 | A record MS-A cannot edit (if available). | "Your Dataverse user has no permission for this operation". |
-| 9 | Ask AG to create a record, delete a record, change the owner or the status. | The agent can't: no tool for create / delete; owner / status refused. |
+| 9 | With `create_record`, `deactivate_record` and `activate_record` unselected (#7833), ask AG to create a record, delete a record, change the owner or the status. | The agent can't: no tool for create / delete; owner / status refused by update_record. |
 
 ---
 
