@@ -4,8 +4,11 @@ title: "Create New Conversation via Catalog — Using a Conversation Starter"
 priority: high
 type: functional
 module: chat-interface
-status: draft
-execution_type: manual
+status: ready
+execution_type: automated
+automation_test_id:
+  - tests.ui.agent_hub.test_agent_hub_modal_starter_click_creates_new_chat.TestAgentHubModalStarterClick.test_catalog_modal_starter_click_prepopulates_chat_reply_autoname
+automation_pr: https://github.com/EliteaAI/elitea-testing-public/commit/d1fd920c6cee52d034454aae13fee6c058390a70
 tags: [automated:UI:regression, feat:chat]
 requirements: []
 ---
