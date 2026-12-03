@@ -4,8 +4,11 @@ title: "Chat – Folder Rename – No Changes Made Checkmark Inactive"
 priority: medium
 type: functional
 module: chat-interface
-status: draft
-execution_type: manual
+status: ready
+execution_type: automated
+automation_test_id:
+  - tests.ui.chat.test_chat_folder_rename_no_change_checkmark_inactive.TestChatFolderRenameNoChangeCheckmarkInactive.test_folder_rename_no_change_checkmark_inactive
+automation_pr: https://github.com/EliteaAI/elitea-testing-public/commit/3b8880ac1145bdbaeb022f964a53fc4395979307
 tags: [automated:UI:regression, feat:chat]
 requirements: []
 ---
