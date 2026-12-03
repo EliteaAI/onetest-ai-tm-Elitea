@@ -4,8 +4,11 @@ title: "Create New Conversation from Private Project via +Chat with default LLM"
 priority: high
 type: functional
 module: chat-interface
-status: draft
-execution_type: manual
+status: ready
+execution_type: automated
+automation_test_id:
+  - tests.ui.chat.test_chat_private_project_new_conversation_default_llm.TestPrivateProjectNewConversationDefaultLlm.test_private_project_new_chat_default_llm_auto_named
+automation_pr: https://github.com/EliteaAI/elitea-testing-public/commit/3d05d929966a2f96af06af667988d4ed19f0fdd1
 tags: [automated:UI:regression, feat:chat]
 requirements: []
 ---
