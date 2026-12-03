@@ -4786,6 +4786,21 @@
       "path": "tests/automated-full-regression-ui/toolkit/group-tools-within-toolkit/ELITEA-2703_mcp-toolkit-flat-list.md"
     },
     {
+      "id": "ELITEA-5390",
+      "priority": "critical",
+      "path": "tests/automated-full-regression-ui/toolkit/sharepoint-library-mode-change-check/ELITEA-5390_regression-sharepoint-library-mode-categories-and-list-fields-on-chunks.md"
+    },
+    {
+      "id": "ELITEA-5391",
+      "priority": "critical",
+      "path": "tests/automated-full-regression-ui/toolkit/sharepoint-library-mode-change-check/ELITEA-5391_regression-sharepoint-check-for-changes-statuses-and-list-field-edit.md"
+    },
+    {
+      "id": "ELITEA-5392",
+      "priority": "critical",
+      "path": "tests/automated-full-regression-ui/toolkit/sharepoint-library-mode-change-check/ELITEA-5392_regression-sharepoint-check-for-changes-capped-listing-is-incomplete.md"
+    },
+    {
       "id": "ELITEA-2855",
       "priority": "critical",
       "path": "tests/automated-full-regression-ui/toolkit/sharepoint-read-file-from-sharing-link/ELITEA-2855_read-file-from-sharing-link-oversized-cap-bounded-read-per-type-validation-and-excel-guidance.md"
