@@ -4,8 +4,11 @@ title: "Open Existing Conversation from Today Section"
 priority: medium
 type: functional
 module: chat-interface
-status: draft
-execution_type: manual
+status: ready
+execution_type: automated
+automation_test_id:
+  - tests.ui.chat.test_open_existing_conversation_today_section.TestOpenExistingConversationTodaySection.test_open_existing_conversation_today_section
+automation_pr: https://github.com/EliteaAI/elitea-testing-public/commit/551acb63b0e42924962ce066a1d2cbf100a91a35
 tags: [automated:UI:regression, feat:chat]
 requirements: []
 ---
