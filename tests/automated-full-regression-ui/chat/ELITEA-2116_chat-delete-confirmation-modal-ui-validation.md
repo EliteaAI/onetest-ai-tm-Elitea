@@ -4,8 +4,11 @@ title: "Chat – Delete Confirmation Modal UI Validation"
 priority: medium
 type: functional
 module: chat-interface
-status: draft
-execution_type: manual
+status: ready
+execution_type: automated
+automation_test_id:
+  - tests.ui.chat.test_delete_confirmation_modal_ui.TestDeleteConfirmationModalUI.test_delete_confirmation_modal_ui_and_dismissal
+automation_pr: https://github.com/EliteaAI/elitea-testing-public/commit/bb52b9b0d1b603d634dd817fffc6ce58794f6f59
 tags: [automated:UI:regression, feat:chat]
 requirements: []
 ---
