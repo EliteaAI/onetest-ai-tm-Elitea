@@ -9273,6 +9273,62 @@
       "path": "tests/automated-full-regression-ui/indexing/ELITEA-3718_documents-in-multiple-collections-are-searchable.md"
     },
     {
+      "id": "ELITEA-5368",
+      "title": "Regression - Excel indexing with the default config: the form shows max_tokens 512 and a large sheet is split into chunks of at most 512 tokens",
+      "status": "draft",
+      "execution_type": "manual",
+      "type": "regression",
+      "priority": "critical",
+      "size": "",
+      "module": "indexing",
+      "owner": "",
+      "tags": [
+        "feat:indexer",
+        "int:excel",
+        "int:artifact-toolkit",
+        "issue:7251",
+        "excel",
+        "r-2.0.9",
+        "automated:UI:regression"
+      ],
+      "requirements": [
+        "EliteaAI/elitea_issues#7251"
+      ],
+      "automation_test_id": [],
+      "targets": [],
+      "dependencies": [],
+      "known_issues": [],
+      "path": "tests/automated-full-regression-ui/indexing/excel-default-chunk-size/ELITEA-5368_regression-excel-default-chunk-size-512-splits-large-sheet.md"
+    },
+    {
+      "id": "ELITEA-5369",
+      "title": "Regression - Excel indexing: a user-set max_tokens (-1, custom, or explicit 512) is honoured for .xlsx and .xls",
+      "status": "draft",
+      "execution_type": "manual",
+      "type": "regression",
+      "priority": "critical",
+      "size": "",
+      "module": "indexing",
+      "owner": "",
+      "tags": [
+        "feat:indexer",
+        "int:excel",
+        "int:artifact-toolkit",
+        "issue:7251",
+        "excel",
+        "r-2.0.9",
+        "automated:UI:regression"
+      ],
+      "requirements": [
+        "EliteaAI/elitea_issues#7251"
+      ],
+      "automation_test_id": [],
+      "targets": [],
+      "dependencies": [],
+      "known_issues": [],
+      "path": "tests/automated-full-regression-ui/indexing/excel-default-chunk-size/ELITEA-5369_regression-excel-user-max-tokens-override-honoured.md"
+    },
+    {
       "id": "ELITEA-1921",
       "title": "Create Remote MCP — Minimal Required Fields",
       "status": "draft",

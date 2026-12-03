@@ -1976,6 +1976,16 @@
       "path": "tests/automated-full-regression-ui/indexing/ELITEA-3718_documents-in-multiple-collections-are-searchable.md"
     },
     {
+      "id": "ELITEA-5368",
+      "priority": "critical",
+      "path": "tests/automated-full-regression-ui/indexing/excel-default-chunk-size/ELITEA-5368_regression-excel-default-chunk-size-512-splits-large-sheet.md"
+    },
+    {
+      "id": "ELITEA-5369",
+      "priority": "critical",
+      "path": "tests/automated-full-regression-ui/indexing/excel-default-chunk-size/ELITEA-5369_regression-excel-user-max-tokens-override-honoured.md"
+    },
+    {
       "id": "ELITEA-1921",
       "priority": "critical",
       "path": "tests/automated-full-regression-ui/mcp/ELITEA-1921_create-remote-mcp-minimal-required-fields.md"
