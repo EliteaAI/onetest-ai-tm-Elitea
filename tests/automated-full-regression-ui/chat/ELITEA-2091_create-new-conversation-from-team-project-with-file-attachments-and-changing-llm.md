@@ -4,8 +4,11 @@ title: "Create New Conversation from Team Project with File Attachments and chan
 priority: high
 type: functional
 module: chat-interface
-status: draft
-execution_type: manual
+status: ready
+execution_type: automated
+automation_test_id:
+  - tests.ui.chat.test_chat_team_project_attach_files_change_llm_auto_name.TestTeamProjectAttachFilesChangeLlm.test_team_project_new_chat_attachments_llm_change_auto_named
+automation_pr: https://github.com/EliteaAI/elitea-testing-public/commit/cc3cde636c6f911366e5c7c0e00b0ee6c757a173
 tags: [automated:UI:regression, feat:chat]
 requirements: []
 ---
