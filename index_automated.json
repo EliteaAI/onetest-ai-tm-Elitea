@@ -4176,8 +4176,8 @@
     {
       "id": "ELITEA-2117",
       "title": "Chat – Deletion of the Last Remaining Conversation in a Project",
-      "status": "draft",
-      "execution_type": "manual",
+      "status": "ready",
+      "execution_type": "automated",
       "type": "functional",
       "priority": "high",
       "size": "",
@@ -4188,7 +4188,9 @@
         "feat:chat"
       ],
       "requirements": [],
-      "automation_test_id": [],
+      "automation_test_id": [
+        "tests.ui.chat.test_delete_last_conversation_empty_state.TestDeleteLastConversationEmptyState.test_delete_last_conversation_shows_empty_state"
+      ],
       "targets": [],
       "dependencies": [],
       "known_issues": [],

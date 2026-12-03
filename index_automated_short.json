@@ -593,6 +593,12 @@
       ]
     },
     {
+      "id": "ELITEA-2117",
+      "automation_test_id": [
+        "tests.ui.chat.test_delete_last_conversation_empty_state.TestDeleteLastConversationEmptyState.test_delete_last_conversation_shows_empty_state"
+      ]
+    },
+    {
       "id": "ELITEA-2149",
       "automation_test_id": [
         "tests.ui.chat.test_pin_conversation.TestPinConversationViaPinOnTop.test_pin_conversation_via_pin_on_top"
