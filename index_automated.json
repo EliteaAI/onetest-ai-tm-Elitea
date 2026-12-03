@@ -4132,8 +4132,8 @@
     {
       "id": "ELITEA-2115",
       "title": "Chat – Conversation Deletion – Conversation Inside a Folder",
-      "status": "draft",
-      "execution_type": "manual",
+      "status": "ready",
+      "execution_type": "automated",
       "type": "functional",
       "priority": "medium",
       "size": "",
@@ -4144,7 +4144,9 @@
         "feat:chat"
       ],
       "requirements": [],
-      "automation_test_id": [],
+      "automation_test_id": [
+        "tests.ui.chat.test_delete_conversation_inside_folder.TestDeleteConversationInsideFolder.test_delete_conversation_inside_folder"
+      ],
       "targets": [],
       "dependencies": [],
       "known_issues": [],
