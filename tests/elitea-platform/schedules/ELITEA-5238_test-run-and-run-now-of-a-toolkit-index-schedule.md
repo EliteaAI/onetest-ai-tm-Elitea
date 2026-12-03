@@ -60,4 +60,4 @@ S1 has Manual runs in its history; IX2 still has no schedule.
 
 ## Notes
 
-If the index is stopped manually during the run, the schedule run stays Running — #7845 (see ELITEA-5242).
+Stopping the index during a run ends the schedule run as Failed (cancelled) — fixed in #7845, see ELITEA-5242.

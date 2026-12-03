@@ -61,4 +61,4 @@ No leftover test schedules (delete what the case created).
 
 ## Notes
 
-Stage2 2026-12-02: the private-credential failure reason is "the run could not start". Stopping the index during a run leaves it Running — #7845.
+Stage2 2026-12-02: the private-credential failure reason is "the run could not start". Since #7845 (2026-12-03): `DELETE /api/v2/elitea_core/index_cancel/prompt_lib/{P}/{TK}/{index}/{task_id}` during a run → the schedule run / Test run ends `failed` "The run failed: the index run was cancelled"; a new Test run → 202.
