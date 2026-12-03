@@ -4,8 +4,11 @@ title: "Chat – Conversation Rename – Basic Rename via Edit Option"
 priority: medium
 type: functional
 module: chat-interface
-status: draft
-execution_type: manual
+status: ready
+execution_type: automated
+automation_test_id:
+  - tests.ui.chat.test_chat_rename_conversation.TestRenameConversationViaMenu.test_rename_conversation_via_menu_edit
+automation_pr: https://github.com/EliteaAI/elitea-testing-public/commit/3279d3663d3d31257132d945cfedea37f9d2c2a3
 tags: [automated:UI:regression, feat:chat]
 requirements: []
 ---
