@@ -581,6 +581,12 @@
       ]
     },
     {
+      "id": "ELITEA-2116",
+      "automation_test_id": [
+        "tests.ui.chat.test_delete_confirmation_modal_ui.TestDeleteConfirmationModalUI.test_delete_confirmation_modal_ui_and_dismissal"
+      ]
+    },
+    {
       "id": "ELITEA-2149",
       "automation_test_id": [
         "tests.ui.chat.test_pin_conversation.TestPinConversationViaPinOnTop.test_pin_conversation_via_pin_on_top"
