@@ -551,6 +551,12 @@
       ]
     },
     {
+      "id": "ELITEA-2098",
+      "automation_test_id": [
+        "tests.ui.chat.test_open_existing_conversation_from_folder.TestOpenExistingConversationFromFolder.test_open_existing_conversation_from_folder"
+      ]
+    },
+    {
       "id": "ELITEA-2149",
       "automation_test_id": [
         "tests.ui.chat.test_pin_conversation.TestPinConversationViaPinOnTop.test_pin_conversation_via_pin_on_top"

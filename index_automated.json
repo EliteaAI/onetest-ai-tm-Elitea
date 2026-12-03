@@ -4036,8 +4036,8 @@
     {
       "id": "ELITEA-2098",
       "title": "Open Existing Conversation from a Folder",
-      "status": "draft",
-      "execution_type": "manual",
+      "status": "ready",
+      "execution_type": "automated",
       "type": "functional",
       "priority": "medium",
       "size": "",
@@ -4048,7 +4048,9 @@
         "feat:chat"
       ],
       "requirements": [],
-      "automation_test_id": [],
+      "automation_test_id": [
+        "tests.ui.chat.test_open_existing_conversation_from_folder.TestOpenExistingConversationFromFolder.test_open_existing_conversation_from_folder"
+      ],
       "targets": [],
       "dependencies": [],
       "known_issues": [],
