@@ -71,11 +71,3 @@ requirements: [EliteaAI/elitea_issues#7377]
 **Fail:**
 - A version shows content from another version, Save As Version fails, or Discard does not revert.
 - The section switches to Preview after Discard.
-
----
-
-## Notes
-
-- Also re-run the existing cases (not duplicated here): ELITEA-1888 (Save As Version), ELITEA-1890 (version switch updates fields), ELITEA-0098 (redirect to new version), ELITEA-4377 (Save/Save As Version/Discard for Editor and Admin), ELITEA-1871 (create/edit/discard lifecycle, which covers plain Save).
-- Skill equivalent: ELITEA-4747.
-- Manual source: ELITEA-4725 (`tests/elitea-platform/agents/instructions-preview-edit/ELITEA-4725_agent-save-save-as-version-and-discard-work-with-preview-edit.md`).

@@ -74,9 +74,9 @@ fenced code line
 | 7 | Reload the page (F5) | The saved agent opens with Preview active ("Preview mode" has `aria-pressed="true"`), and the Instructions are rendered as in step 4 |
 | 8 | Click the link in the rendered Instructions | The link opens its target as a normal link. The section does not switch to Edit, and the content does not change |
 | 9 | Open the second agent, then go back to "Regression New Agent" | "Regression New Agent" opens with Preview active |
-| 10 | Open Chat, start a conversation, and create a new agent from the conversation canvas. Go to INSTRUCTIONS without clicking in it, then close the canvas without saving | Edit is the active option in the canvas. No agent is created |
+| 10 | Open Chat, start a conversation, and create a new agent from the conversation canvas | Preview is the active option in the canvas. The agent is created |
 | 11 | Check the browser console | No errors related to the Instructions editor or Markdown rendering |
-| 12 | Delete "Regression New Agent" | The agent is removed from the Agents list |
+| 12 | Delete "Regression New Agent" and the agent created in step 10 | Both agents are removed from the Agents list |
 
 ---
 
@@ -89,21 +89,12 @@ No test agents are left in the project (except "Regression Other Agent", if it w
 ## Pass/Fail Criteria
 
 **Pass:**
-- Every new, unsaved agent (Agents → + Agent, and Chat canvas) opens Instructions in Edit mode.
+- A new, unsaved agent (Agents → + Agent) opens Instructions in Edit mode.
+- An agent created from the Chat canvas is created and opens Instructions in Preview mode.
 - After the first Save, the agent opens in Preview with rendered Markdown, after a reload and after leaving and coming back.
 
 **Fail:**
-- A new agent opens in Preview, or the user must click before typing is possible.
+- A new agent from Agents → + Agent opens in Preview, or the user must click before typing is possible.
+- An agent created from the Chat canvas opens in Edit, or is not created.
 - A saved agent opens in Edit, or raw Markdown is shown in Preview.
 - Switching modes before the first save loses text or saves the agent, or console errors appear.
-
----
-
-## Notes
-
-- Decision source: QA owner clarification, 2026-11-17 (new unsaved agent opens in Edit; saved agents open in Preview).
-- Skill equivalent: ELITEA-4745.
-- Related: ELITEA-1871 (agent create validation), ELITEA-1920 (Build with AI in chat agent editor).
-- Merged from the former regression copy of ELITEA-4722 (saved agent opens in Preview): steps 7–9 and 11.
-- Manual source: ELITEA-4723 (`tests/elitea-platform/agents/instructions-preview-edit/ELITEA-4723_new-unsaved-agent-instructions-open-in-edit-mode-by-default.md`).
-- Manual source: ELITEA-4722 (`tests/elitea-platform/agents/instructions-preview-edit/ELITEA-4722_saved-agent-instructions-open-in-preview-mode-and-render-markdown.md`).

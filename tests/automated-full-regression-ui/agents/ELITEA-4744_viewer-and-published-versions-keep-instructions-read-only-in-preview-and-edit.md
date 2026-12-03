@@ -78,11 +78,3 @@ Neither the agent nor the published skill version is changed.
 **Fail:**
 - Any text can be changed, or Save / Save As Version / Discard becomes available.
 - Copy to clipboard is missing for the Viewer, or the pasted text does not match.
-
----
-
-## Notes
-
-- The published agent version is covered by ELITEA-2614 (step 10 updated in this PR). The Viewer on a skill is covered by ELITEA-4748.
-- Also re-run the existing cases (not duplicated here): ELITEA-4374 (Viewer: save actions hidden), ELITEA-4373 (backend rejects Viewer saves), ELITEA-4379 (Viewer version dropdown), ELITEA-3328 (compare versions respects permissions), ELITEA-4376 (Viewer on skill details).
-- Manual source: ELITEA-4734 (`tests/elitea-platform/agents/instructions-preview-edit/ELITEA-4734_viewer-and-published-versions-keep-instructions-read-only-in-preview-and-edit.md`).
