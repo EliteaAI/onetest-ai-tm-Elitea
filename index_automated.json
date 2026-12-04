@@ -4458,8 +4458,8 @@
     {
       "id": "ELITEA-2142",
       "title": "Chat – Drag and Drop Conversation to a Folder",
-      "status": "draft",
-      "execution_type": "manual",
+      "status": "ready",
+      "execution_type": "automated",
       "type": "functional",
       "priority": "medium",
       "size": "",
@@ -4470,7 +4470,9 @@
         "feat:chat"
       ],
       "requirements": [],
-      "automation_test_id": [],
+      "automation_test_id": [
+        "tests.ui.chat.test_chat_drag_drop_conversation_to_folder.TestChatDragDropConversationToFolder.test_drag_drop_conversation_to_folder"
+      ],
       "targets": [],
       "dependencies": [],
       "known_issues": [],
