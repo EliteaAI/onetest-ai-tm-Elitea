@@ -4,8 +4,11 @@ title: "Chat – Pinned Conversation Appears Above Unpinned Folders and Conversa
 priority: medium
 type: functional
 module: chat-interface
-status: draft
-execution_type: manual
+status: ready
+execution_type: automated
+automation_test_id:
+  - tests.ui.chat.test_chat_pinned_order_above_unpinned.TestChatPinnedOrderAboveUnpinned.test_pinned_order_above_unpinned
+automation_pr: https://github.com/EliteaAI/elitea-testing-public/commit/cb89739ef3e2fe63ed2aae2fca15ecc9a2980ae3
 tags: [automated:UI:regression, feat:chat]
 requirements: []
 ---
