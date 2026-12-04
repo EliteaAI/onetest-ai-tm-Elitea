@@ -4,8 +4,11 @@ title: "Chat – Move Conversation Back to the List via Move To Menu"
 priority: medium
 type: functional
 module: chat-interface
-status: draft
-execution_type: manual
+status: ready
+execution_type: automated
+automation_test_id:
+  - tests.ui.chat.test_chat_move_conversation_back_to_list.TestChatMoveConversationBackToList.test_move_conversation_back_to_list
+automation_pr: https://github.com/EliteaAI/elitea-testing-public/commit/b2dc0fe0366ee5b1d648c14ccc430ea330bfe9b0
 tags: [automated:UI:regression, feat:chat]
 requirements: []
 ---
