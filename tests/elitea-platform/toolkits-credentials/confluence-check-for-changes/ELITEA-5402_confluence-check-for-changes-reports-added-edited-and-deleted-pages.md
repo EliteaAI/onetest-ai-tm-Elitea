@@ -73,3 +73,4 @@ Index `cfsp7689` matches the space. The check reports `up_to_date`.
 - The marker is the page version time (`version.when`). Cloud and Server write it in different time zones, and the code compares the instant, so a zone difference alone must not show as changed. If step 2 reports every page as changed on one of them, that is a defect.
 - The report has no path for pages: `items` lists page titles. Two pages with the same title in different spaces look the same in the report.
 - Run on both platforms, and note the platform and version in the result.
+- **Smoke run on 2026-12-04 (2 pages): passed.** A page that search did not show at index time came back as `add_only`. An edit gave `needs_clean_reindex`. A re-index gave `up_to_date`. A delete gave `removed`, and Clean index then gave `up_to_date` with 1 unchanged page. The title-only rename (step 6) and the plain run without Clean index (step 8) were not run.
