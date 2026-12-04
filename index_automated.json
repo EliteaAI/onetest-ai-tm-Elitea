@@ -4268,8 +4268,8 @@
     {
       "id": "ELITEA-2130",
       "title": "Chat – Pinned Folder Can Be Renamed",
-      "status": "draft",
-      "execution_type": "manual",
+      "status": "ready",
+      "execution_type": "automated",
       "type": "functional",
       "priority": "medium",
       "size": "",
@@ -4280,7 +4280,9 @@
         "feat:chat"
       ],
       "requirements": [],
-      "automation_test_id": [],
+      "automation_test_id": [
+        "tests.ui.chat.test_chat_pinned_folder_can_be_renamed.TestChatPinnedFolderCanBeRenamed.test_pinned_folder_can_be_renamed"
+      ],
       "targets": [],
       "dependencies": [],
       "known_issues": [],
