@@ -4,8 +4,11 @@ title: "Chat – Folder Creation via CHATS Header Icon"
 priority: medium
 type: functional
 module: chat-interface
-status: draft
-execution_type: manual
+status: ready
+execution_type: automated
+automation_test_id:
+  - tests.ui.chat.test_chat_folder_creation_via_header_icon.TestChatFolderCreationViaHeaderIcon.test_folder_creation_via_chats_header_icon
+automation_pr: https://github.com/EliteaAI/elitea-testing-public/commit/a44cbe0b5de52c094fcb254c1134634b9601c04b
 tags: [automated:UI:regression, feat:chat]
 requirements: []
 ---
