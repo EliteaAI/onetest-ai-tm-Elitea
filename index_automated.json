@@ -4825,8 +4825,8 @@
     {
       "id": "ELITEA-2167",
       "title": "Chat – Team Project – Create New Conversation and Add Users via Share Chat",
-      "status": "draft",
-      "execution_type": "manual",
+      "status": "ready",
+      "execution_type": "automated",
       "type": "functional",
       "priority": "high",
       "size": "",
@@ -4839,7 +4839,9 @@
       "requirements": [
         "EliteaAI/elitea_issues#7489"
       ],
-      "automation_test_id": [],
+      "automation_test_id": [
+        "tests.ui.chat.test_team_chat_share_add_users_cancel_close.TestTeamChatShareAddUsersCancelClose.test_team_chat_share_add_users_cancel_close"
+      ],
       "targets": [],
       "dependencies": [],
       "known_issues": [],
