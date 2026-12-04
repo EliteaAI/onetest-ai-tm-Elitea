@@ -4798,8 +4798,8 @@
     {
       "id": "ELITEA-2166",
       "title": "Chat – Private Project – Create New Conversation and Add Agent via Create New Agent Canvas",
-      "status": "draft",
-      "execution_type": "manual",
+      "status": "ready",
+      "execution_type": "automated",
       "type": "functional",
       "priority": "high",
       "size": "",
@@ -4810,7 +4810,9 @@
         "feat:chat"
       ],
       "requirements": [],
-      "automation_test_id": [],
+      "automation_test_id": [
+        "tests.ui.chat.test_create_agent_via_chat_canvas.TestCreateAgentViaChatCanvas.test_create_new_conversation_and_add_agent_via_canvas"
+      ],
       "targets": [],
       "dependencies": [],
       "known_issues": [],
