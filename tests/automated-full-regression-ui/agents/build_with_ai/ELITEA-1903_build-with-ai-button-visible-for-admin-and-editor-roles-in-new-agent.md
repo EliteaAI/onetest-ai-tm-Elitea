@@ -10,7 +10,7 @@ tags: [automated:UI:regression, feat:agents]
 requirements: []
 automation_test_id:
   - tests.ui.agents.test_agent_build_with_ai_role_visibility.TestAgentBuildWithAIButtonRoleVisibility.test_build_with_ai_button_visible_for_admin_role
-automation_pr: https://github.com/EliteaAI/elitea-testing-public/pull/1319
+automation_pr: https://github.com/EliteaAI/elitea-testing-public/commit/14a4db8ee91c47d8ac764a3ac77a0b5b7d7ea9ae
 ---
 
 # ELITEA-1903: Build with AI — Build with AI button visible for admin and editor roles in New Agent creation flow
@@ -43,10 +43,10 @@ automation_pr: https://github.com/EliteaAI/elitea-testing-public/pull/1319
 | # | Action | Expected Result |
 |---|--------|-----------------|
 | 1 | Log in as a user with admin role | Admin user is logged in successfully and the dashboard is displayed |
-| 2 | Navigate to Agents and click "+ Create" to open the New Agent creation page | The New Agent creation page opens with the creation tab bar visible |
+| 2 | Navigate to Agents and click "+ Add" → "New Agent" to open the New Agent creation page | The New Agent creation page opens with the creation tab bar visible |
 | 3 | Verify the Magic Wand (Build with AI) button is visible in the creation tab bar | The Magic Wand (Build with AI) button is present and visible in the tab bar |
 | 4 | Log out and log in as a user with editor role | Editor user is logged in successfully |
-| 5 | Navigate to Agents and click "+ Create" to open the New Agent creation page | The New Agent creation page opens with the creation tab bar visible |
+| 5 | Navigate to Agents and click "+ Add" → "New Agent" to open the New Agent creation page | The New Agent creation page opens with the creation tab bar visible |
 | 6 | Verify the Magic Wand button is also visible for the editor role | The Magic Wand button is present and visible for the editor role |
 
 ---
