@@ -4,8 +4,11 @@ title: "Chat – Folder Creation Cancel Discards New Folder"
 priority: medium
 type: functional
 module: chat-interface
-status: draft
-execution_type: manual
+status: ready
+execution_type: automated
+automation_test_id:
+  - tests.ui.chat.test_chat_folder_create_cancel_discards_folder.TestChatFolderCreateCancelDiscardsFolder.test_folder_create_cancel_discards_folder[ELITEA-2134]
+automation_pr: https://github.com/EliteaAI/elitea-testing-public/commit/a366918fd7b67f3fbbc147c777c28a98430042bf
 tags: [automated:UI:regression, feat:chat]
 requirements: []
 ---

@@ -7,8 +7,8 @@ module: chat-interface
 status: ready
 execution_type: automated
 automation_test_id:
-  - tests.ui.chat.test_chat_folder_create_cancel_discards_folder.TestChatFolderCreateCancelDiscardsFolder.test_folder_create_cancel_discards_folder
-automation_pr: https://github.com/EliteaAI/elitea-testing-public/commit/548e0593ce459a0d4a5f4171ff977ba2737aef27
+  - tests.ui.chat.test_chat_folder_create_cancel_discards_folder.TestChatFolderCreateCancelDiscardsFolder.test_folder_create_cancel_discards_folder[ELITEA-2120]
+automation_pr: https://github.com/EliteaAI/elitea-testing-public/commit/a366918fd7b67f3fbbc147c777c28a98430042bf
 tags: [automated:UI:regression, feat:chat]
 requirements: []
 ---
