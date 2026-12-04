@@ -665,6 +665,12 @@
       ]
     },
     {
+      "id": "ELITEA-2137",
+      "automation_test_id": [
+        "tests.ui.chat.test_chat_move_conversation_to_new_folder.TestChatMoveConversationToNewFolder.test_move_conversation_to_new_folder"
+      ]
+    },
+    {
       "id": "ELITEA-2139",
       "automation_test_id": [
         "tests.ui.chat.test_chat_move_conversation_back_to_list.TestChatMoveConversationBackToList.test_move_conversation_back_to_list"
