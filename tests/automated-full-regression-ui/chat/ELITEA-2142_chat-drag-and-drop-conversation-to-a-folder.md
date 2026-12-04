@@ -4,8 +4,11 @@ title: "Chat – Drag and Drop Conversation to a Folder"
 priority: medium
 type: functional
 module: chat-interface
-status: draft
-execution_type: manual
+status: ready
+execution_type: automated
+automation_test_id:
+  - tests.ui.chat.test_chat_drag_drop_conversation_to_folder.TestChatDragDropConversationToFolder.test_drag_drop_conversation_to_folder
+automation_pr: https://github.com/EliteaAI/elitea-testing-public/commit/60d2d62613caa48c0308ce96f8473afd9461ef7e
 tags: [automated:UI:regression, feat:chat]
 requirements: []
 ---
