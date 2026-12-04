@@ -4,8 +4,11 @@ title: "Chat – Search No Results State"
 priority: medium
 type: functional
 module: chat-interface
-status: draft
-execution_type: manual
+status: ready
+execution_type: automated
+automation_test_id:
+  - tests.ui.chat.test_chat_search_no_results_state.TestChatSearchNoResultsState.test_search_no_results_state
+automation_pr: https://github.com/EliteaAI/elitea-testing-public/commit/37e2caf6d1f9ecb12be70bcfdb17d0d3e64ea363
 tags: [automated:UI:regression, feat:chat]
 requirements: []
 ---
