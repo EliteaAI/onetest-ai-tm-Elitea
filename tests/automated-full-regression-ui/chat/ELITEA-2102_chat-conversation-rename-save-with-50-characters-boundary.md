@@ -4,8 +4,11 @@ title: "Chat – Conversation Rename – Save with 50 Characters (Boundary)"
 priority: medium
 type: functional
 module: chat-interface
-status: draft
-execution_type: manual
+status: ready
+execution_type: automated
+automation_test_id:
+  - tests.ui.chat.test_chat_rename_conversation_50_chars.TestRenameConversation50Chars.test_rename_conversation_with_50_characters
+automation_pr: https://github.com/EliteaAI/elitea-testing-public/commit/b773ecb5336b3e6351f54aec5712a20fc0036589
 tags: [automated:UI:regression, feat:chat]
 requirements: []
 ---
