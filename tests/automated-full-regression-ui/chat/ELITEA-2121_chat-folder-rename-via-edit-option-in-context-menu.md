@@ -4,8 +4,11 @@ title: "Chat – Folder Rename via Edit Option in Context Menu"
 priority: medium
 type: functional
 module: chat-interface
-status: draft
-execution_type: manual
+status: ready
+execution_type: automated
+automation_test_id:
+  - tests.ui.chat.test_chat_folder_rename_via_edit_option.TestChatFolderRenameViaEditOption.test_folder_rename_via_edit_option
+automation_pr: https://github.com/EliteaAI/elitea-testing-public/commit/6c468541360c4ddfdf21133ca9721bc7660cf4a1
 tags: [automated:UI:regression, feat:chat]
 requirements: []
 ---
