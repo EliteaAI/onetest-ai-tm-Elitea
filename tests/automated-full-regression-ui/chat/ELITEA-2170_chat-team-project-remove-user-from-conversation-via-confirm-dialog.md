@@ -4,8 +4,11 @@ title: "Chat – Team Project – Remove User from Conversation via Confirm Dial
 priority: high
 type: functional
 module: chat-interface
-status: draft
-execution_type: manual
+status: ready
+execution_type: automated
+automation_test_id:
+  - tests.ui.chat.test_chat_remove_user_via_users_dropdown_confirm_dialog.TestRemoveUserViaUsersDropdown.test_remove_user_via_users_dropdown_confirm_dialog
+automation_pr: https://github.com/EliteaAI/elitea-testing-public/commit/fab32cbeac4ab9bdf7a70cd301774780dc1ca6a1
 tags: [automated:UI:regression, feat:chat]
 requirements: []
 ---
