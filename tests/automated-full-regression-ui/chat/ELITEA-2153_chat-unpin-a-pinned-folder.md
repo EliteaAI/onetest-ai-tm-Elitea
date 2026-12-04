@@ -4,8 +4,11 @@ title: "Chat – Unpin a Pinned Folder"
 priority: medium
 type: functional
 module: chat-interface
-status: draft
-execution_type: manual
+status: ready
+execution_type: automated
+automation_test_id:
+  - tests.ui.chat.test_chat_unpin_pinned_folder.TestChatUnpinPinnedFolder.test_unpin_pinned_folder
+automation_pr: https://github.com/EliteaAI/elitea-testing-public/commit/b6467f0504875858acc4510e53ecaa5d5716d9c2
 tags: [automated:UI:regression, feat:chat]
 requirements: []
 ---
