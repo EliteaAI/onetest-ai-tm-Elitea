@@ -4,8 +4,11 @@ title: "Chat – Left Panel Order Verified After Multiple Pin Actions"
 priority: medium
 type: functional
 module: chat-interface
-status: draft
-execution_type: manual
+status: ready
+execution_type: automated
+automation_test_id:
+  - tests.ui.chat.test_chat_left_panel_order_after_multiple_pins.TestChatLeftPanelOrderAfterMultiplePins.test_left_panel_order_after_multiple_pins
+automation_pr: https://github.com/EliteaAI/elitea-testing-public/commit/a476e2d2f6abc86e6ab7c726518d03f3bb0f8de6
 tags: [automated:UI:regression, feat:chat]
 requirements: []
 ---
