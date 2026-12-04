@@ -4,8 +4,11 @@ title: "Chat – Search Icon Opens Search Input Field, Returns Partial Results, 
 priority: high
 type: functional
 module: chat-interface
-status: draft
-execution_type: manual
+status: ready
+execution_type: automated
+automation_test_id:
+  - tests.ui.chat.test_chat_search_open_result_modules_panel.TestChatSearchOpenResultModulesPanel.test_search_partial_full_open_result_and_modules_toggles
+automation_pr: https://github.com/EliteaAI/elitea-testing-public/commit/e64da3e14748104df6743a5bdb1609e9d64341e4
 tags: [automated:UI:regression, feat:chat]
 requirements: []
 ---
