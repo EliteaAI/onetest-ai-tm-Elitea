@@ -4,8 +4,11 @@ title: "Chat – Move Conversation to a New Folder via Move To Menu"
 priority: medium
 type: functional
 module: chat-interface
-status: draft
-execution_type: manual
+status: ready
+execution_type: automated
+automation_test_id:
+  - tests.ui.chat.test_chat_move_conversation_to_new_folder.TestChatMoveConversationToNewFolder.test_move_conversation_to_new_folder
+automation_pr: https://github.com/EliteaAI/elitea-testing-public/commit/b5559970cf962a1e66aa42d2d12039ee41fd2eb0
 tags: [automated:UI:regression, feat:chat]
 requirements: []
 ---
