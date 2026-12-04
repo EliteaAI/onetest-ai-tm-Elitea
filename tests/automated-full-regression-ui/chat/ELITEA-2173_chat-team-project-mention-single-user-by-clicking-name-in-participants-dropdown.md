@@ -4,8 +4,11 @@ title: "Chat – Team Project – Mention Single User by Clicking Name in Partic
 priority: medium
 type: functional
 module: chat-interface
-status: draft
-execution_type: manual
+status: ready
+execution_type: automated
+automation_test_id:
+  - tests.ui.chat.test_chat_mention_single_user_via_dropdown.TestMentionSingleUserViaDropdown.test_mention_single_user_via_users_dropdown
+automation_pr: https://github.com/EliteaAI/elitea-testing-public/commit/520354c9da631d410ed95b8a7ff4bc5744c05410
 tags: [automated:UI:regression, feat:chat]
 requirements: [EliteaAI/elitea_issues#7489]
 ---
