@@ -4,8 +4,11 @@ title: "Chat – Team Project – Create New Conversation and Add Users via Shar
 priority: high
 type: functional
 module: chat-interface
-status: draft
-execution_type: manual
+status: ready
+execution_type: automated
+automation_test_id:
+  - tests.ui.chat.test_team_chat_share_add_users_cancel_close.TestTeamChatShareAddUsersCancelClose.test_team_chat_share_add_users_cancel_close
+automation_pr: https://github.com/EliteaAI/elitea-testing-public/commit/ac49da882dd0c2fab0fae07320706002fef586b5
 tags: [automated:UI:regression, feat:chat]
 requirements: [EliteaAI/elitea_issues#7489]
 ---
