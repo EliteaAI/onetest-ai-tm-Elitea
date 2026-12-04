@@ -4,8 +4,11 @@ title: "Chat – Multiple Folders Can Be Pinned Independently"
 priority: medium
 type: functional
 module: chat-interface
-status: draft
-execution_type: manual
+status: ready
+execution_type: automated
+automation_test_id:
+  - tests.ui.chat.test_chat_multiple_folders_pinned_independently.TestChatMultipleFoldersPinnedIndependently.test_multiple_folders_pinned_independently
+automation_pr: https://github.com/EliteaAI/elitea-testing-public/commit/213c6aa3f2dfd5cd9157f76e0f3e70edfb26c838
 tags: [automated:UI:regression, feat:chat]
 requirements: []
 ---
