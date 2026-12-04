@@ -4,8 +4,11 @@ title: "Chat – Move Conversation to Existing Folder via Move To Menu"
 priority: medium
 type: functional
 module: chat-interface
-status: draft
-execution_type: manual
+status: ready
+execution_type: automated
+automation_test_id:
+  - tests.ui.chat.test_chat_move_conversation_to_existing_folder.TestChatMoveConversationToExistingFolder.test_move_conversation_to_existing_folder
+automation_pr: https://github.com/EliteaAI/elitea-testing-public/commit/e5f9c0b5c846dff149a29f2bc75e7f9c1e28c055
 tags: [automated:UI:regression, feat:chat]
 requirements: []
 ---
