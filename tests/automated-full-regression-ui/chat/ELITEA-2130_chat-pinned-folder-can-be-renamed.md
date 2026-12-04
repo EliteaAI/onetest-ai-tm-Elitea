@@ -4,8 +4,11 @@ title: "Chat – Pinned Folder Can Be Renamed"
 priority: medium
 type: functional
 module: chat-interface
-status: draft
-execution_type: manual
+status: ready
+execution_type: automated
+automation_test_id:
+  - tests.ui.chat.test_chat_pinned_folder_can_be_renamed.TestChatPinnedFolderCanBeRenamed.test_pinned_folder_can_be_renamed
+automation_pr: https://github.com/EliteaAI/elitea-testing-public/commit/9923465c39ede6fdc89ebfbe984237dd6f4d614b
 tags: [automated:UI:regression, feat:chat]
 requirements: []
 ---
