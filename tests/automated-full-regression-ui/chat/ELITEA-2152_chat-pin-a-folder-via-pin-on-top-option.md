@@ -4,8 +4,11 @@ title: "Chat – Pin a Folder via Pin on Top Option"
 priority: medium
 type: functional
 module: chat-interface
-status: draft
-execution_type: manual
+status: ready
+execution_type: automated
+automation_test_id:
+  - tests.ui.chat.test_chat_pin_folder_via_pin_on_top.TestChatPinFolderViaPinOnTop.test_pin_folder_via_pin_on_top
+automation_pr: https://github.com/EliteaAI/elitea-testing-public/commit/33f0a76e1258f955c3de550c06d930393c926d1c
 tags: [automated:UI:regression, feat:chat]
 requirements: []
 ---
