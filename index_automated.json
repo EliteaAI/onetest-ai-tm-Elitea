@@ -4113,8 +4113,8 @@
     {
       "id": "ELITEA-2114",
       "title": "Chat – Conversation Deletion",
-      "status": "draft",
-      "execution_type": "manual",
+      "status": "ready",
+      "execution_type": "automated",
       "type": "functional",
       "priority": "high",
       "size": "",
@@ -4125,7 +4125,9 @@
         "feat:chat"
       ],
       "requirements": [],
-      "automation_test_id": [],
+      "automation_test_id": [
+        "tests.ui.chat.test_conversation_deletion_flow.TestConversationDeletionFlow.test_conversation_deletion_cancel_then_delete_active_conversation"
+      ],
       "targets": [],
       "dependencies": [],
       "known_issues": [],
