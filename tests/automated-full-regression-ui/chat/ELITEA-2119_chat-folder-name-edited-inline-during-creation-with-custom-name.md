@@ -4,8 +4,11 @@ title: "Chat – Folder Name Edited Inline During Creation with Custom Name"
 priority: medium
 type: functional
 module: chat-interface
-status: draft
-execution_type: manual
+status: ready
+execution_type: automated
+automation_test_id:
+  - tests.ui.chat.test_chat_folder_name_edited_inline_custom_name.TestChatFolderNameEditedInlineCustomName.test_folder_created_with_custom_inline_name
+automation_pr: https://github.com/EliteaAI/elitea-testing-public/commit/c8c372abec2d0a058ad54fd59008a65c73e82636
 tags: [automated:UI:regression, feat:chat]
 requirements: []
 ---
