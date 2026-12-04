@@ -4916,8 +4916,8 @@
     {
       "id": "ELITEA-2173",
       "title": "Chat – Team Project – Mention Single User by Clicking Name in Participants Dropdown",
-      "status": "draft",
-      "execution_type": "manual",
+      "status": "ready",
+      "execution_type": "automated",
       "type": "functional",
       "priority": "medium",
       "size": "",
@@ -4930,7 +4930,9 @@
       "requirements": [
         "EliteaAI/elitea_issues#7489"
       ],
-      "automation_test_id": [],
+      "automation_test_id": [
+        "tests.ui.chat.test_chat_mention_single_user_via_dropdown.TestMentionSingleUserViaDropdown.test_mention_single_user_via_users_dropdown"
+      ],
       "targets": [],
       "dependencies": [],
       "known_issues": [],
