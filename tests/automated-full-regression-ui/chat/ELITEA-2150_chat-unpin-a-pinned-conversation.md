@@ -4,8 +4,11 @@ title: "Chat – Unpin a Pinned Conversation"
 priority: medium
 type: functional
 module: chat-interface
-status: draft
-execution_type: manual
+status: ready
+execution_type: automated
+automation_test_id:
+  - tests.ui.chat.test_chat_unpin_pinned_conversation.TestChatUnpinPinnedConversation.test_unpin_pinned_conversation
+automation_pr: https://github.com/EliteaAI/elitea-testing-public/commit/b0b2a9e84d08877eabd41154341f447bff5f4102
 tags: [automated:UI:regression, feat:chat]
 requirements: []
 ---
