@@ -4,8 +4,11 @@ title: "Chat – Pinned Folder Retains All Conversations After Pinning"
 priority: medium
 type: functional
 module: chat-interface
-status: draft
-execution_type: manual
+status: ready
+execution_type: automated
+automation_test_id:
+  - tests.ui.chat.test_chat_pinned_folder_retains_conversations.TestChatPinnedFolderRetainsConversations.test_pinned_folder_retains_conversations
+automation_pr: https://github.com/EliteaAI/elitea-testing-public/commit/3e9603070b61b2551cd8f0b5ce725577c33f158c
 tags: [automated:UI:regression, feat:chat]
 requirements: []
 ---
