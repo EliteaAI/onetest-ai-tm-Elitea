@@ -4,8 +4,11 @@ title: "Chat – Search Cleared by Clicking X Icon Restores Default View"
 priority: medium
 type: functional
 module: chat-interface
-status: draft
-execution_type: manual
+status: ready
+execution_type: automated
+automation_test_id:
+  - tests.ui.chat.test_chat_search_clear_x_restores_default_view.TestChatSearchClearXRestoresDefaultView.test_search_cleared_by_x_icon_restores_default_view
+automation_pr: https://github.com/EliteaAI/elitea-testing-public/commit/d8a79e721b8ab623faa0d94713703e87d71d35c9
 tags: [automated:UI:regression, feat:chat]
 requirements: []
 ---
