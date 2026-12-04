@@ -4,8 +4,11 @@ title: "Chat – Pin Conversation Inside Folder by Moving It Out First"
 priority: medium
 type: functional
 module: chat-interface
-status: draft
-execution_type: manual
+status: ready
+execution_type: automated
+automation_test_id:
+  - tests.ui.chat.test_chat_pin_conversation_after_moving_out_of_folder.TestChatPinConversationAfterMovingOutOfFolder.test_pin_conversation_after_moving_out_of_folder
+automation_pr: https://github.com/EliteaAI/elitea-testing-public/commit/f4644f220caf6e9535eac848ccc94e9d45c7006d
 tags: [automated:UI:regression, feat:chat]
 requirements: []
 ---
