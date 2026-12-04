@@ -8,7 +8,7 @@ status: ready
 execution_type: automated
 automation_test_id:
   - tests.ui.agents.test_agent_modules_dropdown.test_modules_dropdown_lists_all_modules_and_scrolls_to_last
-automation_pr: https://github.com/EliteaAI/elitea-testing-public/commit/5a48ef4319aa00d01b5008245414fc3911be4b7b
+automation_pr: https://github.com/EliteaAI/elitea-testing-public/commit/b2210b53f9f394fa2327a6deb84e3542cb5d7fbd
 tags: [automated:UI:regression, feat:agents, nfr:ui, modules, 7380]
 requirements: [EliteaAI/elitea_issues#7380]
 ---
