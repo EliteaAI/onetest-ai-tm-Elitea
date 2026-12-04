@@ -4,8 +4,11 @@ title: "Chat – Team Project – Add Multiple Users, Mention Users, View Users 
 priority: high
 type: functional
 module: chat-interface
-status: draft
-execution_type: manual
+status: ready
+execution_type: automated
+automation_test_id:
+  - tests.ui.chat.test_team_chat_share_multi_users_mention_remove.TestTeamChatShareMultiUsersMentionRemove.test_team_chat_share_multi_users_mention_remove
+automation_pr: https://github.com/EliteaAI/elitea-testing-public/commit/01a8ea68b6e531d341dc157b40e1ece13ff836e8
 tags: [automated:UI:regression, feat:chat]
 requirements: [EliteaAI/elitea_issues#7489]
 ---
