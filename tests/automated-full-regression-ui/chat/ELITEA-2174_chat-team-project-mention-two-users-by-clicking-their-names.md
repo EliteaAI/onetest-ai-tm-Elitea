@@ -4,8 +4,11 @@ title: "Chat – Team Project – Mention Two Users by Clicking Their Names in P
 priority: medium
 type: functional
 module: chat-interface
-status: draft
-execution_type: manual
+status: ready
+execution_type: automated
+automation_test_id:
+  - tests.ui.chat.test_chat_mention_two_users_via_dropdown.TestMentionTwoUsersViaDropdown.test_mention_two_users_via_users_dropdown
+automation_pr: https://github.com/EliteaAI/elitea-testing-public/commit/570491c1ed09ee68f1e026239bcf55ee912b3be5
 tags: [automated:UI:regression, feat:chat]
 requirements: [EliteaAI/elitea_issues#7489]
 ---
