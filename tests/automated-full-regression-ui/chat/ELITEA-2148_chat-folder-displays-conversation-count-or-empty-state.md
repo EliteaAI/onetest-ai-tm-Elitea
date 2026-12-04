@@ -4,8 +4,11 @@ title: "Chat – Folder Displays Conversation Count or Empty State"
 priority: medium
 type: functional
 module: chat-interface
-status: draft
-execution_type: manual
+status: ready
+execution_type: automated
+automation_test_id:
+  - tests.ui.chat.test_chat_folder_expand_collapse_empty_state.TestChatFolderExpandCollapseEmptyState.test_folder_expand_collapse_and_empty_state
+automation_pr: https://github.com/EliteaAI/elitea-testing-public/commit/db49f5107eb25af4b685de8969870081cf9fc97a
 tags: [automated:UI:regression, feat:chat]
 requirements: []
 ---
