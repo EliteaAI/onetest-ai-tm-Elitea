@@ -4435,8 +4435,8 @@
     {
       "id": "ELITEA-2141",
       "title": "Chat – Move Conversation Between Two Folders via Move To Menu",
-      "status": "draft",
-      "execution_type": "manual",
+      "status": "ready",
+      "execution_type": "automated",
       "type": "functional",
       "priority": "medium",
       "size": "",
@@ -4447,7 +4447,9 @@
         "feat:chat"
       ],
       "requirements": [],
-      "automation_test_id": [],
+      "automation_test_id": [
+        "tests.ui.chat.test_chat_move_conversation_between_folders.TestChatMoveConversationBetweenFolders.test_move_conversation_between_folders"
+      ],
       "targets": [],
       "dependencies": [],
       "known_issues": [],
