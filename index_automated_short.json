@@ -617,6 +617,12 @@
       ]
     },
     {
+      "id": "ELITEA-2119",
+      "automation_test_id": [
+        "tests.ui.chat.test_chat_folder_name_edited_inline_custom_name.TestChatFolderNameEditedInlineCustomName.test_folder_created_with_custom_inline_name"
+      ]
+    },
+    {
       "id": "ELITEA-2120",
       "automation_test_id": [
         "tests.ui.chat.test_chat_folder_create_cancel_discards_folder.TestChatFolderCreateCancelDiscardsFolder.test_folder_create_cancel_discards_folder[ELITEA-2120]"
