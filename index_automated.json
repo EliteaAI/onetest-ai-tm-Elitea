@@ -137,7 +137,7 @@
     },
     {
       "id": "ELITEA-2350",
-      "title": "Catalog — page loads successfully for Private project",
+      "title": "Agents Discover — page loads successfully for Private project",
       "status": "ready",
       "execution_type": "automated",
       "type": "functional",
@@ -227,7 +227,7 @@
     },
     {
       "id": "ELITEA-2354",
-      "title": "Catalog — like an agent from the list view",
+      "title": "Agents Discover — like an agent from the Agents Discover page",
       "status": "ready",
       "execution_type": "automated",
       "type": "functional",
@@ -428,7 +428,7 @@
     },
     {
       "id": "ELITEA-2363",
-      "title": "Catalog — search bar filters agents in real time",
+      "title": "Agents Discover — search bar filters agents in real time",
       "status": "ready",
       "execution_type": "automated",
       "type": "functional",
@@ -495,7 +495,7 @@
     },
     {
       "id": "ELITEA-2367",
-      "title": "Catalog — empty state when no agents match filter or search",
+      "title": "Agents Discover — empty state when no agents match filter or search",
       "status": "ready",
       "execution_type": "automated",
       "type": "functional",
