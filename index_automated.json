@@ -3205,7 +3205,7 @@
     },
     {
       "id": "ELITEA-1867",
-      "title": "Artifact Toolkit Creation – Negative Paths (Duplicate Bucket Name Fails, Cancel Creates Nothing)",
+      "title": "Artifact Toolkit Creation – Existing Bucket Name Is Accepted, Cancel Creates Nothing",
       "status": "draft",
       "execution_type": "manual",
       "type": "functional",
