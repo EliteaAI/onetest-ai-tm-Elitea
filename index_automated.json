@@ -22278,6 +22278,90 @@
       "path": "tests/automated-full-regression-ui/support-assistant/ELITEA-2427_history-session-shows-correct-preview-and-title.md"
     },
     {
+      "id": "ELITEA-5415",
+      "title": "Regression - Confluence check_for_changes: statuses, label scope, and removal on a complete run",
+      "status": "draft",
+      "execution_type": "manual",
+      "type": "regression",
+      "priority": "critical",
+      "size": "",
+      "module": "indexing",
+      "owner": "",
+      "tags": [
+        "feat:toolkits",
+        "feat:indexer",
+        "int:confluence",
+        "feat:questionnaire",
+        "issue:7689",
+        "r-2.1.0",
+        "automated:UI:regression"
+      ],
+      "requirements": [
+        "EliteaAI/elitea_issues#7689"
+      ],
+      "automation_test_id": [],
+      "targets": [],
+      "dependencies": [],
+      "known_issues": [],
+      "path": "tests/automated-full-regression-ui/toolkit/confluence-check-for-changes/ELITEA-5415_regression-confluence-check-for-changes-statuses-and-label-scope.md"
+    },
+    {
+      "id": "ELITEA-5416",
+      "title": "Regression - Confluence check_for_changes: a page cap gives incomplete, and the capped run removes nothing",
+      "status": "draft",
+      "execution_type": "manual",
+      "type": "regression",
+      "priority": "critical",
+      "size": "",
+      "module": "indexing",
+      "owner": "",
+      "tags": [
+        "feat:toolkits",
+        "feat:indexer",
+        "int:confluence",
+        "feat:questionnaire",
+        "issue:7689",
+        "r-2.1.0",
+        "automated:UI:regression"
+      ],
+      "requirements": [
+        "EliteaAI/elitea_issues#7689"
+      ],
+      "automation_test_id": [],
+      "targets": [],
+      "dependencies": [],
+      "known_issues": [],
+      "path": "tests/automated-full-regression-ui/toolkit/confluence-check-for-changes/ELITEA-5416_regression-confluence-check-for-changes-page-cap-is-incomplete.md"
+    },
+    {
+      "id": "ELITEA-5420",
+      "title": "Regression - Confluence check_for_changes after a change of the index settings: a new page is added, never falsely removed",
+      "status": "draft",
+      "execution_type": "manual",
+      "type": "regression",
+      "priority": "critical",
+      "size": "",
+      "module": "indexing",
+      "owner": "",
+      "tags": [
+        "feat:toolkits",
+        "feat:indexer",
+        "int:confluence",
+        "feat:questionnaire",
+        "issue:7689",
+        "r-2.1.0",
+        "automated:UI:regression"
+      ],
+      "requirements": [
+        "EliteaAI/elitea_issues#7689"
+      ],
+      "automation_test_id": [],
+      "targets": [],
+      "dependencies": [],
+      "known_issues": [],
+      "path": "tests/automated-full-regression-ui/toolkit/confluence-check-for-changes/ELITEA-5420_regression-confluence-check-for-changes-after-a-settings-change.md"
+    },
+    {
       "id": "ELITEA-4694",
       "title": "Regression - GitHub Toolkit search_code returns results or a \\\"No code found\\\" message without errors",
       "status": "draft",
@@ -22441,6 +22525,90 @@
       "dependencies": [],
       "known_issues": [],
       "path": "tests/automated-full-regression-ui/toolkit/group-tools-within-toolkit/ELITEA-2703_mcp-toolkit-flat-list.md"
+    },
+    {
+      "id": "ELITEA-5417",
+      "title": "Regression - Jira check_for_changes: statuses, issues leaving or never matching the JQL, and removal on a complete run",
+      "status": "draft",
+      "execution_type": "manual",
+      "type": "regression",
+      "priority": "critical",
+      "size": "",
+      "module": "indexing",
+      "owner": "",
+      "tags": [
+        "feat:toolkits",
+        "feat:indexer",
+        "int:jira",
+        "feat:questionnaire",
+        "issue:7690",
+        "r-2.1.0",
+        "automated:UI:regression"
+      ],
+      "requirements": [
+        "EliteaAI/elitea_issues#7690"
+      ],
+      "automation_test_id": [],
+      "targets": [],
+      "dependencies": [],
+      "known_issues": [],
+      "path": "tests/automated-full-regression-ui/toolkit/jira-check-for-changes/ELITEA-5417_regression-jira-check-for-changes-statuses-and-issues-leaving-the-jql.md"
+    },
+    {
+      "id": "ELITEA-5418",
+      "title": "Regression - Jira check_for_changes: an issue cap gives incomplete, and the capped run removes nothing",
+      "status": "draft",
+      "execution_type": "manual",
+      "type": "regression",
+      "priority": "critical",
+      "size": "",
+      "module": "indexing",
+      "owner": "",
+      "tags": [
+        "feat:toolkits",
+        "feat:indexer",
+        "int:jira",
+        "feat:questionnaire",
+        "issue:7690",
+        "r-2.1.0",
+        "automated:UI:regression"
+      ],
+      "requirements": [
+        "EliteaAI/elitea_issues#7690"
+      ],
+      "automation_test_id": [],
+      "targets": [],
+      "dependencies": [],
+      "known_issues": [],
+      "path": "tests/automated-full-regression-ui/toolkit/jira-check-for-changes/ELITEA-5418_regression-jira-check-for-changes-issue-cap-is-incomplete.md"
+    },
+    {
+      "id": "ELITEA-5423",
+      "title": "Regression - Jira check_for_changes after a JQL change: new issues are counted, and a removal takes one stable run",
+      "status": "draft",
+      "execution_type": "manual",
+      "type": "regression",
+      "priority": "critical",
+      "size": "",
+      "module": "indexing",
+      "owner": "",
+      "tags": [
+        "feat:toolkits",
+        "feat:indexer",
+        "int:jira",
+        "feat:questionnaire",
+        "issue:7690",
+        "r-2.1.0",
+        "automated:UI:regression"
+      ],
+      "requirements": [
+        "EliteaAI/elitea_issues#7690"
+      ],
+      "automation_test_id": [],
+      "targets": [],
+      "dependencies": [],
+      "known_issues": [],
+      "path": "tests/automated-full-regression-ui/toolkit/jira-check-for-changes/ELITEA-5423_regression-jira-check-for-changes-after-a-jql-change.md"
     },
     {
       "id": "ELITEA-5390",

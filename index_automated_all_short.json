@@ -4751,6 +4751,21 @@
       "path": "tests/automated-full-regression-ui/support-assistant/ELITEA-2427_history-session-shows-correct-preview-and-title.md"
     },
     {
+      "id": "ELITEA-5415",
+      "priority": "critical",
+      "path": "tests/automated-full-regression-ui/toolkit/confluence-check-for-changes/ELITEA-5415_regression-confluence-check-for-changes-statuses-and-label-scope.md"
+    },
+    {
+      "id": "ELITEA-5416",
+      "priority": "critical",
+      "path": "tests/automated-full-regression-ui/toolkit/confluence-check-for-changes/ELITEA-5416_regression-confluence-check-for-changes-page-cap-is-incomplete.md"
+    },
+    {
+      "id": "ELITEA-5420",
+      "priority": "critical",
+      "path": "tests/automated-full-regression-ui/toolkit/confluence-check-for-changes/ELITEA-5420_regression-confluence-check-for-changes-after-a-settings-change.md"
+    },
+    {
       "id": "ELITEA-4694",
       "priority": "critical",
       "path": "tests/automated-full-regression-ui/toolkit/github-toolkit/ELITEA-4694_github-toolkit-search-code-returns-results-or-no-code-found-without-error.md"
@@ -4784,6 +4799,21 @@
       "id": "ELITEA-2703",
       "priority": "critical",
       "path": "tests/automated-full-regression-ui/toolkit/group-tools-within-toolkit/ELITEA-2703_mcp-toolkit-flat-list.md"
+    },
+    {
+      "id": "ELITEA-5417",
+      "priority": "critical",
+      "path": "tests/automated-full-regression-ui/toolkit/jira-check-for-changes/ELITEA-5417_regression-jira-check-for-changes-statuses-and-issues-leaving-the-jql.md"
+    },
+    {
+      "id": "ELITEA-5418",
+      "priority": "critical",
+      "path": "tests/automated-full-regression-ui/toolkit/jira-check-for-changes/ELITEA-5418_regression-jira-check-for-changes-issue-cap-is-incomplete.md"
+    },
+    {
+      "id": "ELITEA-5423",
+      "priority": "critical",
+      "path": "tests/automated-full-regression-ui/toolkit/jira-check-for-changes/ELITEA-5423_regression-jira-check-for-changes-after-a-jql-change.md"
     },
     {
       "id": "ELITEA-5390",
