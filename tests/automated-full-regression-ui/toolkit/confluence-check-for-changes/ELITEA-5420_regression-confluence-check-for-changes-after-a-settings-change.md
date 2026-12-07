@@ -6,8 +6,8 @@ type: regression
 module: indexing
 status: draft
 execution_type: manual
-tags: [feat:toolkits, feat:indexer, int:confluence, feat:questionnaire, issue:7689, r-2.1.0, automated:UI:regression]
-requirements: ["EliteaAI/elitea_issues#7689"]
+tags: [feat:toolkits, feat:indexer, int:confluence, issue:7689, issue:7908, r-2.1.0, automated:UI:regression]
+requirements: ["EliteaAI/elitea_issues#7689", "EliteaAI/elitea_issues#7908"]
 ---
 
 # ELITEA-5420: Regression - Confluence check_for_changes after a change of the index settings: a new page is added, never falsely removed
@@ -32,9 +32,9 @@ requirements: ["EliteaAI/elitea_issues#7689"]
 | # | Action | Expected Result |
 |---|--------|-----------------|
 | 1 | Create `cfregset7689` with the first-run settings. Re-run it from chat with the CQL settings. Run `check_for_changes`. | `up_to_date`, 1 unchanged. |
-| 2 | Create **REG Set Page B**. Wait 30 seconds. Run the check. | `add_only`, `items.added` = `REG Set Page B`. |
+| 2 | Create **REG Set Page B**. Poll the CQL search until it returns Page B. Run the check. | `add_only`, `items.added` = `REG Set Page B`. |
 | 3 | Run `index_data` with the CQL settings. Run the check twice. | Both `up_to_date`, 2 unchanged. No removed page. |
-| 4 | Delete Page B. Wait 30 seconds. Run the check. | `removed: 1` (`REG Set Page B`). |
+| 4 | Delete Page B. Poll the CQL search until it no longer returns Page B. Run the check. | `removed: 1` (`REG Set Page B`). |
 | 5 | Run `index_data` with the CQL settings. Run the check. | `up_to_date`, 1 unchanged. |
 
 ## Expected Final State
@@ -52,6 +52,6 @@ requirements: ["EliteaAI/elitea_issues#7689"]
 ## Notes
 
 - **Source functional tests:** ELITEA-5419 (`tests/elitea-platform/toolkits-credentials/confluence-check-for-changes/`).
-- **Regression rationale:** the defect seen on 2026-12-07, where the check kept the first run's page IDs. It failed steps 2 and 3. It may share a root cause with the "removed item kept for one extra run" behaviour (ELITEA-5407, ELITEA-5413).
+- **Regression rationale:** defect EliteaAI/elitea_issues#7908, where the check kept the first run's page IDs after a re-run from chat. It failed steps 2 and 3, on Confluence Cloud and on Server.
 - **Selected checkpoints:** a new page added; no false removal; delete then removal; final `up_to_date`.
 - Re-run step 1 from chat or an agent, not from the toolkit form: the form path rewrites the saved settings, so it may hide the defect.
