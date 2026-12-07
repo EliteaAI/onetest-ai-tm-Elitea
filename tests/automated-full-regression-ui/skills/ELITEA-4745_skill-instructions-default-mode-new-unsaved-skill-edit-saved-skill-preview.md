@@ -4,8 +4,11 @@ title: "Skill Instructions default mode: new unsaved skill opens in Edit, saved 
 priority: critical
 type: functional
 module: skills
-status: draft
-execution_type: manual
+status: ready
+execution_type: automated
+automation_test_id:
+  - tests.ui.skills.test_skill_instructions_default_mode.TestSkillInstructionsDefaultMode.test_instructions_default_mode_new_edit_saved_preview
+automation_pr: https://github.com/EliteaAI/elitea-testing-public/commit/f61e6dccf0d624ffb9f588abf9685247b1924686
 tags: [feat:skills, r-2.0.9, automated:UI:regression]
 requirements: [EliteaAI/elitea_issues#7377]
 ---
