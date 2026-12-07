@@ -47,6 +47,8 @@ requirements: ["EliteaAI/elitea_issues#7689", "EliteaAI/elitea_issues#7353"]
 | 7 | Delete `Page A` (move it to the trash). Run the check. | `removed: 1`, `items.removed` = `Page A`. `reason` names both steps: run index_data with clean_index for removed items, and the changed-items note. |
 | 8 | Run `index_data` (no clean), then the check. | `up_to_date`, `unchanged: 3`. |
 | 9 | Search `cfsp7689` for `CF-A-7689`, then for the new text of `Page B`. | `CF-A-7689` returns nothing. The new `Page B` text is found. |
+| 10 | Open the run report of step 8 (**History**). | The report says that 1 page was removed (for example "1 removed"), not only "Up to date — N pages unchanged". |
+| 11 | Read the `reason` of the step 5 report again. | The text fits Confluence. It does not mention "an edit of a library list field", which is a SharePoint term. |
 
 ---
 
@@ -65,6 +67,7 @@ Index `cfsp7689` matches the space. The check reports `up_to_date`.
 **Fail:**
 - A change is missed or put in the wrong group, or the status is wrong.
 - A deleted page stays searchable after a complete full run.
+- The run report hides a removal (step 10), or the reason text names a SharePoint concept (step 11). Both are minor.
 
 ---
 
@@ -73,4 +76,12 @@ Index `cfsp7689` matches the space. The check reports `up_to_date`.
 - The marker is the page version time (`version.when`). Cloud and Server write it in different time zones, and the code compares the instant, so a zone difference alone must not show as changed. If step 2 reports every page as changed on one of them, that is a defect.
 - The report has no path for pages: `items` lists page titles. Two pages with the same title in different spaces look the same in the report.
 - Run on both platforms, and note the platform and version in the result.
-- **Smoke run on 2026-12-04 (2 pages): passed.** A page that search did not show at index time came back as `add_only`. An edit gave `needs_clean_reindex`. A re-index gave `up_to_date`. A delete gave `removed`, and Clean index then gave `up_to_date` with 1 unchanged page. The title-only rename (step 6) and the plain run without Clean index (step 8) were not run.
+- **Live runs on 2026-12-04 to 2026-12-07:**
+  - Steps 1–9 passed, also on an index of 61–64 pages (61 added; then 3 added and 5 changed with 56 unchanged; then 64 of 64 unchanged). Every result matched the Confluence API.
+  - The title-only rename (step 6) was reported as changed, and a plain re-index updated the title.
+  - A plain re-index after a delete removed the page's content (step 8).
+- **Search lag:** right after a page is created or deleted, Confluence search can show the old state for a few seconds. A first check missed a new page, and a deleted page made two checks `incomplete`. A re-run a few seconds later was correct. Wait about 30 seconds after each edit before the check.
+- **Known gaps seen on 2026-12-07:**
+  - Step 10: the run report said "Up to date — 1 page unchanged" with no removed count.
+  - Step 11: the `reason` text mentions "an edit of a library list field".
+  - For a changed page, the status is `needs_clean_reindex`, but a plain `index_data` run re-indexed it. The guidance is stricter than needed for Confluence.

@@ -72,3 +72,4 @@ The check gives correct counts across several listing pages, within seconds.
 - **Why 250, not 2,000:** AC6 of #7353 names about 2,000 items. The SDK test `tests/tools/confluence/test_check_for_changes_at_scale.py` covers 2,000 pages, with and without attachments, against a stubbed client (bound 10 s). This live case checks the same code path on real paging. Run a 2,000-page space only if the 250-page time looks slow. At 100 pages per call, a 2,000-page check is about 8 times the listing time of this case.
 - Restriction and attachment calls run 4 at a time.
 - Report the times in the test result, for example "Cloud: 6 s, with attachments 25 s".
+- **Partly covered on 2026-12-07:** an index of 61–64 pages gave correct counts (61 added; 3 added and 5 changed; 64 of 64 unchanged). That fits in one listing call of 100, so paging over several calls is still to be checked here.
