@@ -1,6 +1,6 @@
 ---
 id: ELITEA-1867
-title: "Artifact Toolkit Creation – Negative Paths (Duplicate Bucket Name Fails, Cancel Creates Nothing)"
+title: "Artifact Toolkit Creation – Existing Bucket Name Is Accepted, Cancel Creates Nothing"
 priority: medium
 type: functional
 module: artifacts
@@ -10,11 +10,11 @@ tags: [automated:UI:regression, feat:artifacts]
 requirements: []
 ---
 
-# ELITEA-1867: Artifact Toolkit Creation – Negative Paths (Duplicate Bucket Name Fails, Cancel Creates Nothing)
+# ELITEA-1867: Artifact Toolkit Creation – Existing Bucket Name Is Accepted, Cancel Creates Nothing
 
 **Module:** artifacts · **Priority:** medium · **Type:** functional
 
-**Objective:** Verify two negative paths of Artifact Toolkit creation: attempting to create a toolkit with a bucket name that already exists results in an error and nothing is saved, and clicking Cancel while filling in the form creates neither a toolkit nor a bucket.
+**Objective:** Verify two paths of Artifact Toolkit creation on v1: saving a toolkit with the name of an existing bucket works without an error and creates no second bucket, and cancelling the creation (Cancel, then Discard in the warning) creates neither a toolkit nor a bucket.
 
 ---
 
@@ -30,50 +30,50 @@ requirements: []
 | Field | Value |
 |-------|-------|
 | Existing bucket name | new-bucket |
-| New toolkit name (duplicate test) | my-duplicate-toolkit |
-| Error notification | Bucket with name new-bucket already exists |
+| New toolkit name (existing bucket test) | my-duplicate-toolkit |
 | Toolkit name (cancel test) | cancelled-toolkit |
 | Bucket name (cancel test) | cancelled-bucket |
+| Cancel warning | Are you sure you want to cancel creation of this toolkit? |
 
 ---
 
 ## Steps
 
-### Part 1: Duplicate Bucket Name Is Rejected
+### Part 1: Saving With an Existing Bucket Name Is Accepted
 
 | # | Action | Expected Result |
 |---|--------|-----------------|
 | 1 | Navigate to the Artifacts section and verify a bucket named "new-bucket" already exists in the bucket list | "new-bucket" is listed |
-| 2 | Navigate to the Toolkits section in the left sidebar | Toolkits page loads |
-| 3 | Click the "+ Toolkit" button | "New Toolkit" page opens |
+| 2 | Hover on the Explore section in the left sidebar and click "Toolkits & Indexes" | Toolkits list page loads |
+| 3 | Click the "Add" button | "New Toolkit" page opens |
 | 4 | Verify the "New Toolkit" page opens with the "Choose the toolkit type" heading | Page title is correct |
 | 5 | Type "art" in the search field | Only "Artifact" toolkit shown |
-| 6 | Verify only the "Artifact" toolkit is displayed under "STORAGE" | Filter works correctly |
+| 6 | Verify only the "Artifact" toolkit is displayed | Filter works correctly |
 | 7 | Click on the "Artifact" toolkit card | "New Artifact Toolkit" form opens |
 | 8 | Verify the "New Artifact Toolkit" configuration form opens | Form is visible |
 | 9 | In the "Toolkit Name *" field enter: "my-duplicate-toolkit" | Name field shows "my-duplicate-toolkit" |
 | 10 | In the "Bucket *" field enter: "new-bucket" | Bucket field shows "new-bucket" |
-| 11 | Click the "Save" button | Save is attempted |
-| 12 | Verify an error notification is displayed indicating the bucket with name "new-bucket" already exists | Error notification appears |
-| 13 | Verify the toolkit creation form remains open and the toolkit is NOT saved | Form is still visible |
-| 14 | Verify the page URL remains on the create toolkit page | URL is unchanged |
-| 15 | Navigate to the Toolkits section and verify no new toolkit named "my-duplicate-toolkit" appears in the toolkit list | "my-duplicate-toolkit" is not in the list |
-| 16 | Navigate to the Artifacts section and search for "new-bucket" in the bucket search field | Search is performed |
-| 17 | Verify only one "new-bucket" entry exists in the filtered results (no duplicate was created) | Exactly one "new-bucket" entry is present |
+| 11 | Click the "Save" button | Save is accepted |
+| 12 | Verify no error notification is displayed | No error appears (no "already exists" message) |
+| 13 | Verify the toolkit opens in its detail view | Detail view with the toolkit name and the "Configuration" and "Indexes" tabs is shown; the URL contains the toolkit id |
+| 14 | Open the Toolkits & Indexes list | "my-duplicate-toolkit" is in the list |
+| 15 | Navigate to the Artifacts section and search for "new-bucket" in the bucket search field | Search is performed |
+| 16 | Verify only one "new-bucket" entry exists in the filtered results (no second bucket was created) | Exactly one "new-bucket" entry is present |
+| 17 | Delete the "my-duplicate-toolkit" toolkit (clean-up) | The toolkit is removed |
 
 ### Part 2: Cancel During Creation Creates Nothing
 
 | # | Action | Expected Result |
 |---|--------|-----------------|
-| 18 | Navigate to the Toolkits section in the left sidebar | Toolkits list page is displayed |
-| 19 | Click the "+ Toolkit" button | "New Toolkit" page opens |
+| 18 | Hover on the Explore section in the left sidebar and click "Toolkits & Indexes" | Toolkits list page is displayed |
+| 19 | Click the "Add" button | "New Toolkit" page opens |
 | 20 | Type "art" in the search field and click on the "Artifact" toolkit card | "New Artifact Toolkit" form opens |
 | 21 | In the "Toolkit Name *" field enter: "cancelled-toolkit" | Name field shows "cancelled-toolkit" |
 | 22 | In the "Bucket *" field enter: "cancelled-bucket" | Bucket field shows "cancelled-bucket" |
-| 23 | Verify both "Save" and "Cancel" buttons are visible and active in the top-right | Both buttons are present and active |
-| 24 | Click the "Cancel" button | Form closes and page navigates to Toolkits list |
-| 25 | Verify the form closes and the user is navigated back to the Toolkits list page | Toolkits list page is shown |
-| 26 | Verify no toolkit named "cancelled-toolkit" appears in the toolkit list | "cancelled-toolkit" is absent |
+| 23 | Verify both "Save" and "Cancel" buttons are visible in the top-right | Both buttons are present |
+| 24 | Click the "Cancel" button | A "Warning" dialog asks "Are you sure you want to cancel creation of this toolkit?" with "Cancel" and "Discard" buttons |
+| 25 | Click "Discard" | The form closes and the "Choose the toolkit type" page is shown again |
+| 26 | Open the Toolkits & Indexes list and verify no toolkit named "cancelled-toolkit" appears | "cancelled-toolkit" is absent |
 | 27 | Navigate to the Artifacts section, search for "cancelled" | Bucket list filters |
 | 28 | Verify no bucket named "cancelled-bucket" appears in the filtered results | "cancelled-bucket" is absent; no bucket was created |
 
@@ -81,7 +81,7 @@ requirements: []
 
 ## Expected Final State
 
-Neither negative path creates unwanted state: the duplicate-bucket-name attempt leaves exactly one "new-bucket" and no "my-duplicate-toolkit"; the cancelled creation leaves no "cancelled-toolkit" and no "cancelled-bucket".
+Neither path leaves unwanted state: after Part 1 there is exactly one "new-bucket" (and the test toolkit is deleted); after Part 2 there is no "cancelled-toolkit" and no "cancelled-bucket".
 
 ---
 
@@ -89,12 +89,12 @@ Neither negative path creates unwanted state: the duplicate-bucket-name attempt 
 
 **Pass:**
 - All steps complete without errors.
-- Duplicate bucket name is rejected with an error, form stays open, no duplicate toolkit/bucket created.
-- Cancel returns to the Toolkits list with no toolkit or bucket created.
+- Saving a toolkit with an existing bucket name works without an error and creates no second bucket.
+- Cancel shows the warning; Discard closes the form with no toolkit or bucket created.
 
 **Fail:**
 - Any step produces an error or unexpected result.
-- A toolkit or bucket is created with a duplicate name, or after Cancel.
+- A second bucket is created, or a toolkit or bucket is created after Discard.
 
 ---
 
@@ -102,8 +102,10 @@ Neither negative path creates unwanted state: the duplicate-bucket-name attempt 
 
 **Source functional tests:** ELITEA-1867, ELITEA-1868
 
-**Regression rationale:** Both tests are negative paths of the same Artifact Toolkit creation flow (reject-on-duplicate-name and abort-on-cancel); consolidating into one test with two parts avoids duplicated toolkit-creation-form setup while preserving both checkpoints, mirroring the consolidation pattern already used for ELITEA-1844's delete-flow negatives.
+**Update 2026-12-07 (v1 is the source of truth):** checked on dev.elitea.ai (v1). Saving a toolkit with an existing bucket name does not fail (the earlier text expected "Bucket with name … already exists"), and a saved toolkit does not create its bucket. After Discard the page shows "Choose the toolkit type" (the earlier text expected the Toolkits list). The "Add" button replaces "+ Toolkit".
+
+**Regression rationale:** Both parts belong to the same Artifact Toolkit creation flow; consolidating into one test with two parts avoids duplicated toolkit-creation-form setup, mirroring the consolidation pattern already used for ELITEA-1844's delete-flow negatives.
 
 **Selected checkpoints:**
-- Duplicate bucket name blocks toolkit save with error, no duplicate created (ELITEA-1867)
-- Cancel during creation returns to Toolkits list with nothing created (ELITEA-1868)
+- Existing bucket name is accepted, no second bucket created (ELITEA-1867, updated to v1)
+- Cancel during creation (warning, Discard) creates nothing (ELITEA-1868)
