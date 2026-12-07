@@ -20799,8 +20799,8 @@
     {
       "id": "ELITEA-4747",
       "title": "Skill Save As Version, version switching, and Discard work with the Preview/Edit Instructions editor",
-      "status": "draft",
-      "execution_type": "manual",
+      "status": "ready",
+      "execution_type": "automated",
       "type": "regression",
       "priority": "critical",
       "size": "",
@@ -20814,7 +20814,9 @@
       "requirements": [
         "EliteaAI/elitea_issues#7377"
       ],
-      "automation_test_id": [],
+      "automation_test_id": [
+        "tests.ui.skills.test_skill_save_as_version_discard.TestSkillSaveAsVersionDiscard.test_save_as_version_switch_and_discard"
+      ],
       "targets": [],
       "dependencies": [],
       "known_issues": [],
