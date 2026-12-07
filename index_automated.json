@@ -22527,6 +22527,90 @@
       "path": "tests/automated-full-regression-ui/toolkit/group-tools-within-toolkit/ELITEA-2703_mcp-toolkit-flat-list.md"
     },
     {
+      "id": "ELITEA-5417",
+      "title": "Regression - Jira check_for_changes: statuses, issues leaving or never matching the JQL, and removal on a complete run",
+      "status": "draft",
+      "execution_type": "manual",
+      "type": "regression",
+      "priority": "critical",
+      "size": "",
+      "module": "indexing",
+      "owner": "",
+      "tags": [
+        "feat:toolkits",
+        "feat:indexer",
+        "int:jira",
+        "feat:questionnaire",
+        "issue:7690",
+        "r-2.1.0",
+        "automated:UI:regression"
+      ],
+      "requirements": [
+        "EliteaAI/elitea_issues#7690"
+      ],
+      "automation_test_id": [],
+      "targets": [],
+      "dependencies": [],
+      "known_issues": [],
+      "path": "tests/automated-full-regression-ui/toolkit/jira-check-for-changes/ELITEA-5417_regression-jira-check-for-changes-statuses-and-issues-leaving-the-jql.md"
+    },
+    {
+      "id": "ELITEA-5418",
+      "title": "Regression - Jira check_for_changes: an issue cap gives incomplete, and the capped run removes nothing",
+      "status": "draft",
+      "execution_type": "manual",
+      "type": "regression",
+      "priority": "critical",
+      "size": "",
+      "module": "indexing",
+      "owner": "",
+      "tags": [
+        "feat:toolkits",
+        "feat:indexer",
+        "int:jira",
+        "feat:questionnaire",
+        "issue:7690",
+        "r-2.1.0",
+        "automated:UI:regression"
+      ],
+      "requirements": [
+        "EliteaAI/elitea_issues#7690"
+      ],
+      "automation_test_id": [],
+      "targets": [],
+      "dependencies": [],
+      "known_issues": [],
+      "path": "tests/automated-full-regression-ui/toolkit/jira-check-for-changes/ELITEA-5418_regression-jira-check-for-changes-issue-cap-is-incomplete.md"
+    },
+    {
+      "id": "ELITEA-5423",
+      "title": "Regression - Jira check_for_changes after a JQL change: new issues are counted, and a removal takes one stable run",
+      "status": "draft",
+      "execution_type": "manual",
+      "type": "regression",
+      "priority": "critical",
+      "size": "",
+      "module": "indexing",
+      "owner": "",
+      "tags": [
+        "feat:toolkits",
+        "feat:indexer",
+        "int:jira",
+        "feat:questionnaire",
+        "issue:7690",
+        "r-2.1.0",
+        "automated:UI:regression"
+      ],
+      "requirements": [
+        "EliteaAI/elitea_issues#7690"
+      ],
+      "automation_test_id": [],
+      "targets": [],
+      "dependencies": [],
+      "known_issues": [],
+      "path": "tests/automated-full-regression-ui/toolkit/jira-check-for-changes/ELITEA-5423_regression-jira-check-for-changes-after-a-jql-change.md"
+    },
+    {
       "id": "ELITEA-5390",
       "title": "Regression - SharePoint library mode: list_library_categories, the categories filter and list fields on every chunk",
       "status": "draft",

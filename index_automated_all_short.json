@@ -4801,6 +4801,21 @@
       "path": "tests/automated-full-regression-ui/toolkit/group-tools-within-toolkit/ELITEA-2703_mcp-toolkit-flat-list.md"
     },
     {
+      "id": "ELITEA-5417",
+      "priority": "critical",
+      "path": "tests/automated-full-regression-ui/toolkit/jira-check-for-changes/ELITEA-5417_regression-jira-check-for-changes-statuses-and-issues-leaving-the-jql.md"
+    },
+    {
+      "id": "ELITEA-5418",
+      "priority": "critical",
+      "path": "tests/automated-full-regression-ui/toolkit/jira-check-for-changes/ELITEA-5418_regression-jira-check-for-changes-issue-cap-is-incomplete.md"
+    },
+    {
+      "id": "ELITEA-5423",
+      "priority": "critical",
+      "path": "tests/automated-full-regression-ui/toolkit/jira-check-for-changes/ELITEA-5423_regression-jira-check-for-changes-after-a-jql-change.md"
+    },
+    {
       "id": "ELITEA-5390",
       "priority": "critical",
       "path": "tests/automated-full-regression-ui/toolkit/sharepoint-library-mode-change-check/ELITEA-5390_regression-sharepoint-library-mode-categories-and-list-fields-on-chunks.md"
