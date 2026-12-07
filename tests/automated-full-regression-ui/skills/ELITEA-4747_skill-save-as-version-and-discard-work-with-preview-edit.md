@@ -4,8 +4,11 @@ title: "Skill Save As Version, version switching, and Discard work with the Prev
 priority: critical
 type: regression
 module: skills
-status: draft
-execution_type: manual
+status: ready
+execution_type: automated
+automation_test_id:
+  - tests.ui.skills.test_skill_save_as_version_discard.TestSkillSaveAsVersionDiscard.test_save_as_version_switch_and_discard
+automation_pr: https://github.com/EliteaAI/elitea-testing-public/commit/14c3eb661cac2aea9ab370eac6a51dc4b4388de9
 tags: [feat:skills, r-2.0.9, automated:UI:regression]
 requirements: [EliteaAI/elitea_issues#7377]
 ---
