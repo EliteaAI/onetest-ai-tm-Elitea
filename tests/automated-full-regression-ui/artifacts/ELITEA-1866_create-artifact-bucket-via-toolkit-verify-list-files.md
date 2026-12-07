@@ -43,7 +43,7 @@ requirements: []
 
 | # | Action | Expected Result |
 |---|--------|-----------------|
-| 1 | Navigate to the Toolkits section in the left sidebar | Toolkits list page is displayed |
+| 1 | Hover on the Explore section in the left sidebar and click on "Toolkits & Indexes"| Toolkits list page is displayed |
 | 2 | Verify the Toolkits list page is displayed showing all existing toolkits with their types | Toolkits list is visible |
 | 3 | Click the "+ Toolkit" button in the top-left area | "New Toolkit" page opens |
 | 4 | Verify the "New Toolkit" page opens with the heading "Choose the toolkit type" | Page title is correct |
