@@ -20773,8 +20773,8 @@
     {
       "id": "ELITEA-4746",
       "title": "Switching Preview and Edit preserves unsaved skill changes without auto-saving",
-      "status": "draft",
-      "execution_type": "manual",
+      "status": "ready",
+      "execution_type": "automated",
       "type": "functional",
       "priority": "critical",
       "size": "",
@@ -20788,7 +20788,9 @@
       "requirements": [
         "EliteaAI/elitea_issues#7377"
       ],
-      "automation_test_id": [],
+      "automation_test_id": [
+        "tests.ui.skills.test_skill_instructions_unsaved_draft.TestSkillInstructionsUnsavedDraft.test_switching_preview_and_edit_preserves_unsaved_changes"
+      ],
       "targets": [],
       "dependencies": [],
       "known_issues": [],
