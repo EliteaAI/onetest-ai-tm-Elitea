@@ -1553,8 +1553,8 @@
     {
       "id": "ELITEA-4743",
       "title": "Agent Save, Save As Version, and Discard work with the Preview/Edit Instructions editor",
-      "status": "draft",
-      "execution_type": "manual",
+      "status": "ready",
+      "execution_type": "automated",
       "type": "regression",
       "priority": "critical",
       "size": "",
@@ -1568,7 +1568,9 @@
       "requirements": [
         "EliteaAI/elitea_issues#7377"
       ],
-      "automation_test_id": [],
+      "automation_test_id": [
+        "tests.ui.agents.test_agent_save_versions_discard_instructions.TestAgentSaveVersionsDiscardInstructions.test_save_as_version_switch_and_discard_with_instructions_editor"
+      ],
       "targets": [],
       "dependencies": [],
       "known_issues": [],
