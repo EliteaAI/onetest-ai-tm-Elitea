@@ -271,7 +271,7 @@
     },
     {
       "id": "ELITEA-2356",
-      "title": "Catalog — open agent detail modal",
+      "title": "Agents Discover — open agent detail modal",
       "status": "ready",
       "execution_type": "automated",
       "type": "functional",
@@ -294,7 +294,7 @@
     },
     {
       "id": "ELITEA-2357",
-      "title": "Catalog — close agent detail modal with X button",
+      "title": "Agents Discover — close agent detail modal with X button",
       "status": "ready",
       "execution_type": "automated",
       "type": "functional",
@@ -317,7 +317,7 @@
     },
     {
       "id": "ELITEA-2358",
-      "title": "Catalog — like an agent from the expanded detail modal",
+      "title": "Agents Discover — like an agent from the expanded detail modal",
       "status": "ready",
       "execution_type": "automated",
       "type": "functional",
@@ -340,7 +340,7 @@
     },
     {
       "id": "ELITEA-2359",
-      "title": "Catalog — copy link from agent detail modal navigates to agent",
+      "title": "Agents Discover — copy link from agent detail modal navigates to agent",
       "status": "ready",
       "execution_type": "automated",
       "type": "functional",
@@ -363,7 +363,7 @@
     },
     {
       "id": "ELITEA-2360",
-      "title": "Catalog — start conversation creates new chat and redirects to Chat page",
+      "title": "Agents Discover — start conversation creates new chat and redirects to Chat page",
       "status": "ready",
       "execution_type": "automated",
       "type": "functional",
