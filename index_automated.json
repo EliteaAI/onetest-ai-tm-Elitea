@@ -20747,8 +20747,8 @@
     {
       "id": "ELITEA-4745",
       "title": "Skill Instructions default mode: new unsaved skill opens in Edit, saved skill opens in Preview",
-      "status": "draft",
-      "execution_type": "manual",
+      "status": "ready",
+      "execution_type": "automated",
       "type": "functional",
       "priority": "critical",
       "size": "",
@@ -20762,7 +20762,9 @@
       "requirements": [
         "EliteaAI/elitea_issues#7377"
       ],
-      "automation_test_id": [],
+      "automation_test_id": [
+        "tests.ui.skills.test_skill_instructions_default_mode.TestSkillInstructionsDefaultMode.test_instructions_default_mode_new_edit_saved_preview"
+      ],
       "targets": [],
       "dependencies": [],
       "known_issues": [],
