@@ -6,8 +6,8 @@ type: regression
 module: schedules
 status: draft
 execution_type: manual
-tags: [automated:API:regression, feat:schedules, feat:roles-permissions, nfr:security, issue:7410, issue:7538, r-2.0.9]
-requirements: ["EliteaAI/elitea_issues#7410", "EliteaAI/elitea_issues#7538"]
+tags: [automated:API:regression, feat:schedules, feat:roles-permissions, nfr:security, issue:7410, issue:7538, issue:7794, r-2.0.9]
+requirements: ["EliteaAI/elitea_issues#7794", "EliteaAI/elitea_issues#7410", "EliteaAI/elitea_issues#7538"]
 ---
 
 # ELITEA-5030: Schedules — Only the Owner Decides a Run an Admin Started; Every Resume Action of a Non-Owner Is Refused (API)
@@ -29,7 +29,8 @@ requirements: ["EliteaAI/elitea_issues#7410", "EliteaAI/elitea_issues#7538"]
 
 | # | Action | Expected Result |
 |---|--------|-----------------|
-| 1 | Admin, `hitl_action` = `approve`, `reject`, `answer`; and `block_with_comment`, `edit` both with and without `hitl_value`. | 403 `{"error": "Only the owner of this schedule can approve or reject this run"}` each time; R stays `waiting_for_approval`. Never 500 (DEV 2026-11-29: `block_with_comment` / `edit` **without** `hitl_value` → 500, #7794). |
+| 1 | Admin, `hitl_action` = `approve`, `reject`, `answer`; and `block_with_comment`, `edit` with a `hitl_value`. | 403 `{"error": "Only the owner of this schedule can approve or reject this run"}` each time; R stays `waiting_for_approval`. |
+| 1a | Admin, viewer and owner: `block_with_comment` / `edit` **without** `hitl_value` (and with `""`). | 400 `{"detail": "Validation failed", "errors": [{"type": "value_error", "loc": ["hitl_value"], "msg": "Value error, hitl_value is required when hitl_action is 'edit'"}]}` (or `'block_with_comment'`); the errors hold only `type`, `loc`, `msg` (no `input`, `ctx`, `url`). A non-object body → 400 `message_id` required. Never 500. R stays `waiting_for_approval` (#7794, fixed; DEV 2026-12-07). |
 | 2 | Admin, `approve` with `approve_all: true`. | 403 (same). |
 | 3 | Admin, `hitl_action: "approve_all"`. | 400 validation error (not a valid action). |
 | 4 | Viewer, `approve`. | 403. |
