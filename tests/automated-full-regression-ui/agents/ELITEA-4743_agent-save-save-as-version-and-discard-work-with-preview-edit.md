@@ -4,8 +4,11 @@ title: "Agent Save, Save As Version, and Discard work with the Preview/Edit Inst
 priority: critical
 type: regression
 module: agents
-status: draft
-execution_type: manual
+status: ready
+execution_type: automated
+automation_test_id:
+  - tests.ui.agents.test_agent_save_versions_discard_instructions.TestAgentSaveVersionsDiscardInstructions.test_save_as_version_switch_and_discard_with_instructions_editor
+automation_pr: https://github.com/EliteaAI/elitea-testing-public/commit/895603849007e72472250fad83134242247e8b7c
 tags: [feat:agents, r-2.0.9, automated:UI:regression]
 requirements: [EliteaAI/elitea_issues#7377]
 ---
