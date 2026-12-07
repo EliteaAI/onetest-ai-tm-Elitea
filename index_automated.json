@@ -509,7 +509,8 @@
       ],
       "requirements": [],
       "automation_test_id": [
-        "tests.ui.agent_hub.test_empty_state.TestCatalogEmptyState.test_empty_state_when_search_matches_no_agents"
+        "tests.ui.agent_hub.test_empty_state.TestCatalogEmptyState.test_empty_state_when_search_matches_no_agents[filter]",
+        "tests.ui.agent_hub.test_empty_state.TestCatalogEmptyState.test_empty_state_when_search_matches_no_agents[search]"
       ],
       "targets": [],
       "dependencies": [],
