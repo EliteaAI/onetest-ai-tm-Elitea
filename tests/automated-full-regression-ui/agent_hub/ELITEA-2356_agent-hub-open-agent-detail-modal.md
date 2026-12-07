@@ -1,6 +1,6 @@
 ---
 id: ELITEA-2356
-title: "Catalog — open agent detail modal"
+title: "Agents Discover — open agent detail modal"
 priority: medium
 type: functional
 module: agent-hub
@@ -10,14 +10,14 @@ tags: [automated:UI:regression, feat:agent-hub]
 requirements: []
 automation_test_id:
   - tests.ui.agent_hub.test_agent_hub_open_agent_detail_modal.TestAgentHubOpenAgentDetailModal.test_agent_hub_open_agent_detail_modal
-automation_pr: https://github.com/EliteaAI/elitea-testing-public/pull/1220
+automation_pr: https://github.com/EliteaAI/elitea-testing-public/commit/1ae384be3b93d52907f452e7d01ff3458c5f0609
 ---
 
-# ELITEA-2356: Catalog — open agent detail modal
+# ELITEA-2356: Agents Discover — open agent detail modal
 
 **Module:** agent-hub · **Priority:** medium · **Type:** functional
 
-**Objective:** Verify that Catalog — open agent detail modal. Success is confirmed when verify the "start conversation" button is visible at the bottom of the modal.
+**Objective:** Verify that Agents Discover — open agent detail modal. Success is confirmed when verify the "start conversation" button is visible at the bottom of the modal.
 
 ---
 
@@ -40,19 +40,20 @@ automation_pr: https://github.com/EliteaAI/elitea-testing-public/pull/1220
 
 | # | Action | Expected Result |
 |---|--------|-----------------|
-| 1 | Navigate to Catalog (the Agents tab is active) | Catalog loads on the Agents tab (selected). |
-| 2 | Click on any agent card (e.g., "User Story Creator") | Control responds; expected next state is shown. |
-| 3 | Verify the agent detail modal opens as an overlay | Condition holds as described. |
-| 4 | Verify the modal displays agent icon, agent name, owner name, liked status, copy link icon, "x" cutton and description | Condition holds as described. |
-| 5 | Verify the modal shows a "CONVERSATION STARTERS" section | Condition holds as described. |
-| 6 | Verify the modal shows a "WELCOME MESSAGE" section | Condition holds as described. |
-| 7 | Verify the "Start conversation" button is visible at the bottom of the modal | Condition holds as described. |
+| 1 | Hover over Explore in the left sidebar and select Agents | The Agents page opens with the Yours / Discover tabs. |
+| 2 | Click the Discover tab | The Discover page is shown with the search bar and the filter icon. |
+| 3 | Click on any agent card (e.g., "Prompt creator engineer") | Control responds; expected next state is shown. |
+| 4 | Verify the agent detail modal opens as an overlay | Condition holds as described. |
+| 5 | Verify the modal displays agent icon, agent name, owner name, liked status, copy link icon, "x" button and description | Condition holds as described. |
+| 6 | Verify the modal shows a "CHAT STARTERS" section | Condition holds as described. |
+| 7 | Verify the modal shows a "WELCOME MESSAGE" section | Condition holds as described. |
+| 8 | Verify the "Start conversation" button is visible at the bottom of the modal | Condition holds as described. |
 
 ---
 
 ## Expected Final State
 
-Verify the "Start conversation" button is visible at the bottom of the modal.
+Verify the "Start conversation" button is visible at the bottom of the modal on Agents Discover.
 
 ---
 
@@ -60,7 +61,7 @@ Verify the "Start conversation" button is visible at the bottom of the modal.
 
 **Pass:**
 - All steps complete without errors.
-- The condition described in the title holds: Catalog — open agent detail modal.
+- The condition described in the title holds: Agents Discover — open agent detail modal.
 
 **Fail:**
 - Any step produces an error or unexpected result.

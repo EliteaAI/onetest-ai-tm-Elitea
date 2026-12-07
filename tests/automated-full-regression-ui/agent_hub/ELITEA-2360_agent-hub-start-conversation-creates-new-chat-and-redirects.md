@@ -1,6 +1,6 @@
 ---
 id: ELITEA-2360
-title: "Catalog — start conversation creates new chat and redirects to Chat page"
+title: "Agents Discover — start conversation creates new chat and redirects to Chat page"
 priority: medium
 type: functional
 module: agent-hub
@@ -10,14 +10,14 @@ tags: [automated:UI:regression, feat:agent-hub]
 requirements: []
 automation_test_id:
   - tests.ui.agent_hub.test_agent_hub_start_conversation_creates_new_chat.TestAgentHubStartConversationCreatesNewChat.test_agent_hub_start_conversation_creates_new_chat
-automation_pr: https://github.com/EliteaAI/elitea-testing-public/pull/1433
+automation_pr: https://github.com/EliteaAI/elitea-testing-public/commit/1ae384be3b93d52907f452e7d01ff3458c5f0609
 ---
 
-# ELITEA-2360: Catalog — start conversation creates new chat and redirects to Chat page
+# ELITEA-2360: Agents Discover — start conversation creates new chat and redirects to Chat page
 
 **Module:** agent-hub · **Priority:** medium · **Type:** functional
 
-**Objective:** Verify that Catalog — start conversation creates new chat and redirects to Chat page. Success is confirmed when verify the chat welcome message is displayed (e.g., "hello, [username]! what can i do for you today?").
+**Objective:** Verify that Agents Discover — start conversation creates new chat and redirects to Chat page. Success is confirmed when verify the chat welcome message is displayed (e.g., "hello, [username]! what can i do for you today?").
 
 ---
 
@@ -40,12 +40,13 @@ automation_pr: https://github.com/EliteaAI/elitea-testing-public/pull/1433
 
 | # | Action | Expected Result |
 |---|--------|-----------------|
-| 1 | Navigate to Catalog (the Agents tab is active) | Catalog loads on the Agents tab (selected). |
-| 2 | Click on an agent card (e.g., "User Story Creator") to open the detail modal | Control responds; expected next state is shown. |
-| 3 | Click the "Start conversation" button | Control responds; expected next state is shown. |
-| 4 | Verify a new chat conversation is created | Condition holds as described. |
-| 5 | Verify the user is redirected to the Chat interface | Condition holds as described. |
-| 6 | Verify the chat welcome message is displayed (e.g., "Hello, [username]! What can I do for you today?") | Condition holds as described. |
+| 1 | Hover over Explore in the left sidebar and select Agents | The Agents page opens with the Yours / Discover tabs. |
+| 2 | Click the Discover tab | The Discover page is shown with the search bar and the filter icon. |
+| 3 | Click on an agent card (e.g., "Prompt creator engineer") to open the detail modal | Control responds; expected next state is shown. |
+| 4 | Click the "Start conversation" button | Control responds; expected next state is shown. |
+| 5 | Verify a new chat conversation is created | Condition holds as described. |
+| 6 | Verify the user is redirected to the Chat interface | Condition holds as described. |
+| 7 | Verify the chat welcome message is displayed (e.g., "Hello, [username]! What can I do for you today?") | Condition holds as described. |
 
 ---
 
@@ -59,7 +60,7 @@ Verify the chat welcome message is displayed (e.g., "Hello, [username]! What can
 
 **Pass:**
 - All steps complete without errors.
-- The condition described in the title holds: Catalog — start conversation creates new chat and redirects to Chat page.
+- The condition described in the title holds: Agents Discover — start conversation creates new chat and redirects to Chat page.
 
 **Fail:**
 - Any step produces an error or unexpected result.

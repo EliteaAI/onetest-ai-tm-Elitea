@@ -1,6 +1,6 @@
 ---
 id: ELITEA-2357
-title: "Catalog — close agent detail modal with X button"
+title: "Agents Discover — close agent detail modal with X button"
 priority: high
 type: functional
 module: agent-hub
@@ -10,14 +10,14 @@ tags: [automated:UI:regression, feat:agent-hub]
 requirements: []
 automation_test_id:
   - tests.ui.agent_hub.test_agent_hub_close_agent_detail_modal.TestAgentHubCloseAgentDetailModal.test_agent_hub_close_agent_detail_modal
-automation_pr: https://github.com/EliteaAI/elitea-testing-public/pull/1415
+automation_pr: https://github.com/EliteaAI/elitea-testing-public/commit/1ae384be3b93d52907f452e7d01ff3458c5f0609
 ---
 
-# ELITEA-2357: Catalog — close agent detail modal with X button
+# ELITEA-2357: Agents Discover — close agent detail modal with X button
 
 **Module:** agent-hub · **Priority:** high · **Type:** functional
 
-**Objective:** Verify that Catalog — close agent detail modal with X button. Success is confirmed when verify the user remains on the Catalog list view.
+**Objective:** Verify that Agents Discover — close agent detail modal with X button. Success is confirmed when verify the user is still on Explore > Agents > Discover.
 
 ---
 
@@ -40,18 +40,19 @@ automation_pr: https://github.com/EliteaAI/elitea-testing-public/pull/1415
 
 | # | Action | Expected Result |
 |---|--------|-----------------|
-| 1 | Navigate to Catalog (the Agents tab is active) | Catalog loads on the Agents tab (selected). |
-| 2 | Click on any agent card to open the detail modal | Control responds; expected next state is shown. |
-| 3 | Verify the modal is displayed | Condition holds as described. |
-| 4 | Click the X button in the top-right corner of the modal | Control responds; expected next state is shown. |
-| 5 | Verify the modal closes | Condition holds as described. |
-| 6 | Verify the user remains on the Catalog list view | Condition holds as described. |
+| 1 | Hover over Explore in the left sidebar and select Agents | The Agents page opens with the Yours / Discover tabs. |
+| 2 | Click the Discover tab | The Discover page is shown with the search bar and the filter icon. |
+| 3 | Click on any agent card to open the detail modal | Control responds; expected next state is shown. |
+| 4 | Verify the modal is displayed | Condition holds as described. |
+| 5 | Click the X button in the top-right corner of the modal | Control responds; expected next state is shown. |
+| 6 | Verify the modal closes | Condition holds as described. |
+| 7 | Verify the user is still on Explore > Agents > Discover | The Agents Discover page remains displayed. |
 
 ---
 
 ## Expected Final State
 
-Verify the user remains on the Catalog list view.
+Verify the user is still on Explore > Agents > Discover (the Agents Discover page).
 
 ---
 
@@ -59,7 +60,7 @@ Verify the user remains on the Catalog list view.
 
 **Pass:**
 - All steps complete without errors.
-- The condition described in the title holds: Catalog — close agent detail modal with X button.
+- The condition described in the title holds: Agents Discover — close agent detail modal with X button.
 
 **Fail:**
 - Any step produces an error or unexpected result.
