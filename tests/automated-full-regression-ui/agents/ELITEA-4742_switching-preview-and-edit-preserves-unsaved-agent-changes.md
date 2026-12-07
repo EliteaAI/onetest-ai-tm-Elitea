@@ -4,8 +4,11 @@ title: "Switching Preview and Edit preserves unsaved agent changes without auto-
 priority: critical
 type: functional
 module: agents
-status: draft
-execution_type: manual
+status: ready
+execution_type: automated
+automation_test_id:
+  - tests.ui.agents.test_agent_instructions_unsaved_draft.TestAgentInstructionsUnsavedDraft.test_switching_preview_and_edit_preserves_unsaved_changes
+automation_pr: https://github.com/EliteaAI/elitea-testing-public/commit/c79d86b9e021e6f49fb5c34253c3b60d3f3adf5f
 tags: [feat:agents, r-2.0.9, automated:UI:regression]
 requirements: [EliteaAI/elitea_issues#7377]
 ---
