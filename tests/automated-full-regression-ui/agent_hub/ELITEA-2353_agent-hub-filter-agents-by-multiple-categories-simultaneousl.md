@@ -1,6 +1,6 @@
 ---
 id: ELITEA-2353
-title: "Catalog — filter agents by multiple categories simultaneously"
+title: "Agents Discover — filter agents by multiple categories simultaneously"
 priority: high
 type: functional
 module: agent-hub
@@ -13,11 +13,11 @@ automation_test_id:
 automation_pr: https://github.com/EliteaAI/elitea-testing-public/pull/1439
 ---
 
-# ELITEA-2353: Catalog — filter agents by multiple categories simultaneously
+# ELITEA-2353: Agents Discover — filter agents by multiple categories simultaneously
 
 **Module:** agent-hub · **Priority:** high · **Type:** functional
 
-**Objective:** Verify that Catalog — filter agents by multiple categories simultaneously. Success is confirmed when verify section headers "business analyst" and "elitea" both appear one after another with "reload category items" icon next to each of them.
+**Objective:** Verify that Agents Discover — filter agents by multiple categories simultaneously. Success is confirmed when verify section titles "Business Analyst (count)" and "Elitea (count)" both appear one after another with "reload category items" icon next to each of them.
 
 ---
 
@@ -40,18 +40,19 @@ automation_pr: https://github.com/EliteaAI/elitea-testing-public/pull/1439
 
 | # | Action | Expected Result |
 |---|--------|-----------------|
-| 1 | Navigate to Catalog (the Agents tab is active) | Catalog loads on the Agents tab (selected). |
-| 2 | Click on "Business Analyst" category filter tab | Control responds; expected next state is shown. |
-| 3 | Click on "Elitea" category filter tab while Business Analyst remains selected | Control responds; expected next state is shown. |
-| 4 | Verify both tabs are highlighted/active simultaneously | Condition holds as described. |
-| 5 | Verify agents from both categories are displayed in separate labeled sections | Condition holds as described. |
-| 6 | Verify section headers "Business Analyst" and "Elitea" both appear one after another with "reload category items" icon next to each of them | Condition holds as described. |
+| 1 | Hover over Explore in the left sidebar and select Agents | The Agents page opens with the Yours / Discover tabs. |
+| 2 | Click the Discover tab | The Discover page is shown with the search bar and the filter icon. |
+| 3 | Click the filter icon in the search bar -> select category "Business Analyst" | Control responds; expected next state is shown. |
+| 4 | Click the filter icon in the search bar -> select category "Elitea" while Business Analyst remains selected | Control responds; expected next state is shown. |
+| 5 | Verify both categories are highlighted/active simultaneously in the filter | Condition holds as described. |
+| 6 | Verify agents from both categories are displayed in separate labeled sections | Condition holds as described. |
+| 7 | Verify section titles "Business Analyst (count)" and "Elitea (count)" both appear one after another with "reload category items" icon next to each of them | Condition holds as described. |
 
 ---
 
 ## Expected Final State
 
-Verify section headers "Business Analyst" and "Elitea" both appear one after another with "reload category items" icon next to each of them.
+Verify section titles "Business Analyst (count)" and "Elitea (count)" both appear one after another with "reload category items" icon next to each of them.
 
 ---
 
@@ -59,7 +60,7 @@ Verify section headers "Business Analyst" and "Elitea" both appear one after ano
 
 **Pass:**
 - All steps complete without errors.
-- The condition described in the title holds: Catalog — filter agents by multiple categories simultaneously.
+- The condition described in the title holds: Agents Discover — filter agents by multiple categories simultaneously.
 
 **Fail:**
 - Any step produces an error or unexpected result.
