@@ -14,7 +14,7 @@ requirements: [EliteaAI/elitea_issues#6530]
 
 **Module:** artifacts · **Priority:** high · **Type:** functional
 
-**Objective:** Verify that `read_file` with `extra_params={"user_prompt": "..."}` for an image file returns a specific answer to the question, not a generic image caption — for both PNG and JPEG image formats.
+**Objective:** Verify that `read_file` with `extra_params={"prompt": "..."}` for an image file returns a specific answer to the question, not a generic image caption — for both PNG and JPEG image formats.
 
 ---
 
@@ -47,7 +47,7 @@ requirements: [EliteaAI/elitea_issues#6530]
 | # | Action | Expected Result |
 |---|--------|-----------------|
 | 1 | Open chat with an agent that has Artifact Toolkit | Chat interface loads |
-| 2 | Send message: `Call read_file on test_image.png (attachments bucket) with extra_params={"user_prompt": "What is the color of the main object in this image?"}` | Agent processes the request |
+| 2 | Send message: `Call read_file on test_image.png (attachments bucket) with extra_params={"prompt": "What is the color of the main object in this image?"}` | Agent processes the request |
 | 3 | Wait for response | Response is returned within 30 seconds |
 | 4 | Verify the response answers the specific question about color | Response contains a color answer (e.g., "green", "red", "blue") |
 | 5 | Verify the response is NOT a generic image description | Response does not contain generic description phrases like "The image shows..." followed by full scene description |
@@ -58,7 +58,7 @@ requirements: [EliteaAI/elitea_issues#6530]
 | # | Action | Expected Result |
 |---|--------|-----------------|
 | 7 | Open chat with an agent that has Artifact Toolkit | Chat interface loads |
-| 8 | Send message: `Call read_file on test_photo.jpg (attachments bucket) with extra_params={"user_prompt": "How many objects are visible in this image?"}` | Agent processes the request |
+| 8 | Send message: `Call read_file on test_photo.jpg (attachments bucket) with extra_params={"prompt": "How many objects are visible in this image?"}` | Agent processes the request |
 | 9 | Wait for response | Response is returned within 30 seconds |
 | 10 | Verify the response answers the specific question about count | Response contains a number or count answer |
 | 11 | Verify JPEG format is processed correctly with no format-related errors | No format-related errors |
