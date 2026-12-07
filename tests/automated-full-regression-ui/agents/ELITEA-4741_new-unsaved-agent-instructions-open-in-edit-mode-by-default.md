@@ -4,8 +4,11 @@ title: "Agent Instructions default mode: new unsaved agent opens in Edit, saved 
 priority: critical
 type: functional
 module: agents
-status: draft
-execution_type: manual
+status: ready
+execution_type: automated
+automation_test_id:
+  - tests.ui.agents.test_agent_instructions_default_mode.TestAgentInstructionsDefaultMode.test_instructions_default_mode_new_edit_saved_preview
+automation_pr: https://github.com/EliteaAI/elitea-testing-public/commit/e70914fe0328df542da33705ec2628c95de2fc23
 tags: [feat:agents, r-2.0.9, automated:UI:regression]
 requirements: [EliteaAI/elitea_issues#7377]
 ---
