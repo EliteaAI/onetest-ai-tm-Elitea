@@ -4,8 +4,11 @@ title: "Switching Preview and Edit preserves unsaved skill changes without auto-
 priority: critical
 type: functional
 module: skills
-status: draft
-execution_type: manual
+status: ready
+execution_type: automated
+automation_test_id:
+  - tests.ui.skills.test_skill_instructions_unsaved_draft.TestSkillInstructionsUnsavedDraft.test_switching_preview_and_edit_preserves_unsaved_changes
+automation_pr: https://github.com/EliteaAI/elitea-testing-public/commit/113f28dc8346afd52cd1a81a570f48498c0e6504
 tags: [feat:skills, r-2.0.9, automated:UI:regression]
 requirements: [EliteaAI/elitea_issues#7377]
 ---
