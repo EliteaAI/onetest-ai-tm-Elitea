@@ -1,6 +1,6 @@
 ---
 id: ELITEA-2367
-title: "Catalog — empty state when no agents match filter or search"
+title: "Agents Discover — empty state when no agents match filter or search"
 priority: high
 type: functional
 module: agent-hub
@@ -14,11 +14,11 @@ automation_test_id:
 automation_pr: https://github.com/EliteaAI/elitea-testing-public/commit/6fa88853e7105fde1d852baae8bdce2084c31c3d
 ---
 
-# ELITEA-2367: Catalog — empty state when no agents match filter or search
+# ELITEA-2367: Agents Discover — empty state when no agents match filter or search
 
 **Module:** agent-hub · **Priority:** high · **Type:** functional
 
-**Objective:** Verify that Catalog — empty state when no agents match filter or search. Success is confirmed when verify the layout remains consistent with no broken ui elements.
+**Objective:** Verify the empty state on the Agents Discover page when no agents match a filter or search. Success is confirmed when the layout remains consistent on the Agents Discover page with no broken UI elements.
 
 ---
 
@@ -41,17 +41,18 @@ automation_pr: https://github.com/EliteaAI/elitea-testing-public/commit/6fa88853
 
 | # | Action | Expected Result |
 |---|--------|-----------------|
-| 1 | Navigate to Catalog (the Agents tab is active) | Catalog loads on the Agents tab (selected). |
-| 2 | Apply a category filter that has no agents OR type a search term that matches no agents | Operation completes successfully; state updates and confirmation is shown. |
-| 3 | Verify the "No agents found" message is displayed in the main content area | Condition holds as described. |
-| 4 | Verify a helper message appears (e.g., "Try adjusting your search terms") | Condition holds as described. |
-| 5 | Verify the layout remains consistent with no broken UI elements | Condition holds as described. |
+| 1 | Hover over Explore in the left sidebar and select Agents | The Agents page opens with the Yours / Discover tabs. |
+| 2 | Click the Discover tab | The Discover page is shown with the search bar and the filter icon. |
+| 3 | Click the filter icon in the search bar and select a category that has no agents OR type a search term that matches no agents | Operation completes successfully; state updates and confirmation is shown. |
+| 4 | Verify the "No agents found" message is displayed in the main content area | Condition holds as described. |
+| 5 | Verify a helper message appears (e.g., "Try adjusting your search terms") | Condition holds as described. |
+| 6 | Verify the layout remains consistent on the Agents Discover page with no broken UI elements | Condition holds as described. |
 
 ---
 
 ## Expected Final State
 
-Verify the layout remains consistent with no broken UI elements.
+Layout remains consistent on the Agents Discover page with no broken UI elements.
 
 ---
 
@@ -59,7 +60,7 @@ Verify the layout remains consistent with no broken UI elements.
 
 **Pass:**
 - All steps complete without errors.
-- The condition described in the title holds: Catalog — empty state when no agents match filter or search.
+- The condition described in the title holds: Agents Discover — empty state when no agents match filter or search.
 
 **Fail:**
 - Any step produces an error or unexpected result.

@@ -1,6 +1,6 @@
 ---
 id: ELITEA-2363
-title: "Catalog — search bar filters agents in real time"
+title: "Agents Discover — search bar filters agents in real time"
 priority: medium
 type: functional
 module: agent-hub
@@ -13,11 +13,11 @@ automation_test_id:
 automation_pr: https://github.com/EliteaAI/elitea-testing-public/pull/1230
 ---
 
-# ELITEA-2363: Catalog — search bar filters agents in real time
+# ELITEA-2363: Agents Discover — search bar filters agents in real time
 
 **Module:** agent-hub · **Priority:** medium · **Type:** functional
 
-**Objective:** Verify that Catalog — search bar filters agents in real time. Success is confirmed when clear the search field and verify all agents return to the list.
+**Objective:** Verify that the search bar filters agents in real time on the Agents Discover page. Success is confirmed when, after clearing the search field, all agents return to the Agents Discover page.
 
 ---
 
@@ -40,18 +40,19 @@ automation_pr: https://github.com/EliteaAI/elitea-testing-public/pull/1230
 
 | # | Action | Expected Result |
 |---|--------|-----------------|
-| 1 | Navigate to Catalog (the Agents tab is active) | Catalog loads on the Agents tab (selected). |
-| 2 | Click in the search bar at the top | Control responds; expected next state is shown. |
-| 3 | Type a partial search term (e.g., "story") | Field accepts the input and displays the entered value. |
-| 4 | Verify the agent list filters in real time as the user types | Condition holds as described. |
-| 5 | Verify only matching agents are displayed (e.g., "User Story Creator") | Condition holds as described. |
-| 6 | Clear the search field and verify all agents return to the list | Action completes without error and produces the expected UI state. |
+| 1 | Hover over Explore in the left sidebar and select Agents | The Agents page opens with the Yours / Discover tabs. |
+| 2 | Click the Discover tab | The Discover page is shown with the search bar and the filter icon. |
+| 3 | Click in the search bar at the top | Control responds; expected next state is shown. |
+| 4 | Type a partial search term (e.g., "story") | Field accepts the input and displays the entered value. |
+| 5 | Verify the agent list filters in real time as the user types | Condition holds as described. |
+| 6 | Verify only matching agents are displayed (e.g., an agent whose name contains the term) | Condition holds as described. |
+| 7 | Clear the search field and verify all agents return to the Agents Discover page | Action completes without error and produces the expected UI state. |
 
 ---
 
 ## Expected Final State
 
-Clear the search field and verify all agents return to the list.
+Clear the search field and verify all agents return to the Agents Discover page.
 
 ---
 
@@ -59,7 +60,7 @@ Clear the search field and verify all agents return to the list.
 
 **Pass:**
 - All steps complete without errors.
-- The condition described in the title holds: Catalog — search bar filters agents in real time.
+- The condition described in the title holds: Agents Discover — search bar filters agents in real time.
 
 **Fail:**
 - Any step produces an error or unexpected result.
