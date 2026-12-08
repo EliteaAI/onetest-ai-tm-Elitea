@@ -4,8 +4,11 @@ title: "Skill page: Settings layout, Instructions preview/code with Copy, and Te
 priority: critical
 type: regression
 module: skills
-status: draft
-execution_type: manual
+status: ready
+execution_type: automated
+automation_test_id:
+  - tests.ui.skills.test_skill_page_layout.TestSkillPageLayout.test_skill_page_layout
+automation_pr: https://github.com/EliteaAI/elitea-testing-public/commit/f505599153e14e103055aa33c3cff1af91837e9f
 tags: [feat:skills, r-2.0.9, automated:UI:regression]
 requirements: [EliteaAI/elitea_issues#7573]
 ---
