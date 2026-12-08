@@ -20882,8 +20882,8 @@
     {
       "id": "ELITEA-4893",
       "title": "Skill page: Settings layout, Instructions preview/code with Copy, and Test column with Full screen",
-      "status": "draft",
-      "execution_type": "manual",
+      "status": "ready",
+      "execution_type": "automated",
       "type": "regression",
       "priority": "critical",
       "size": "",
@@ -20897,7 +20897,9 @@
       "requirements": [
         "EliteaAI/elitea_issues#7573"
       ],
-      "automation_test_id": [],
+      "automation_test_id": [
+        "tests.ui.skills.test_skill_page_layout.TestSkillPageLayout.test_skill_page_layout"
+      ],
       "targets": [],
       "dependencies": [],
       "known_issues": [],
