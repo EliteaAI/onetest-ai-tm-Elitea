@@ -20981,8 +20981,8 @@
     {
       "id": "ELITEA-4924",
       "title": "Agent with a file skill exports as .agent.zip and imports into another project with the skill files, and the skill still works",
-      "status": "draft",
-      "execution_type": "manual",
+      "status": "ready",
+      "execution_type": "automated",
       "type": "regression",
       "priority": "critical",
       "size": "",
@@ -20999,7 +20999,9 @@
       "requirements": [
         "EliteaAI/elitea_issues#7185"
       ],
-      "automation_test_id": [],
+      "automation_test_id": [
+        "tests.ui.agents.test_agent_file_skill_zip_export_import.TestAgentFileSkillZipExportImport.test_agent_file_skill_zip_export_import"
+      ],
       "targets": [],
       "dependencies": [],
       "known_issues": [],
