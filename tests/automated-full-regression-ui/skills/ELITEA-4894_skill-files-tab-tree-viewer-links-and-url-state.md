@@ -4,8 +4,11 @@ title: "Skill Files tab: tree, file viewer and menus, Instructions beside the fi
 priority: critical
 type: regression
 module: skills
-status: draft
-execution_type: manual
+status: ready
+execution_type: automated
+automation_test_id:
+  - tests.ui.skills.test_skill_files_tab.TestSkillFilesTab.test_skill_files_tab
+automation_pr: https://github.com/EliteaAI/elitea-testing-public/commit/8daa79daa207a615482055f35cee3c4bd972a44c
 tags: [feat:skills, r-2.0.9, automated:UI:regression]
 requirements: [EliteaAI/elitea_issues#7573]
 ---
