@@ -1925,6 +1925,12 @@
       ]
     },
     {
+      "id": "ELITEA-4893",
+      "automation_test_id": [
+        "tests.ui.skills.test_skill_page_layout.TestSkillPageLayout.test_skill_page_layout"
+      ]
+    },
+    {
       "id": "ELITEA-4922",
       "automation_test_id": [
         "tests.ui.skills.test_skill_zip_package.TestSkillZipPackage.test_skill_zip_package_round_trip"
