@@ -4,8 +4,11 @@ title: "Elitea Builder off: create, edit and delete requests make no Builder cal
 priority: critical
 type: functional
 module: chat-interface
-status: draft
-execution_type: manual
+status: ready
+execution_type: automated
+automation_test_id:
+  - tests.ui.chat.test_chat_builder_off_no_builder_call.TestBuilderOffNoBuilderCall.test_builder_off_create_edit_delete_make_no_builder_call
+automation_pr: https://github.com/EliteaAI/elitea-testing-public/commit/44d496a0e9e5a467b6fb10ee30e8f325ebddb06f
 tags: [automated:UI:regression, feat:chat, feat:modules, r-2.0.9]
 requirements: [EliteaAI/elitea_issues#7383]
 ---
