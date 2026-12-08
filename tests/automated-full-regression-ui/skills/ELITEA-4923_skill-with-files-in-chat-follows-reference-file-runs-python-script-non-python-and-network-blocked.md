@@ -4,8 +4,11 @@ title: "Skill with files in chat: follows its reference file, runs its Python sc
 priority: critical
 type: regression
 module: skills
-status: draft
-execution_type: manual
+status: ready
+execution_type: automated
+automation_test_id:
+  - tests.ui.skills.test_skill_files_in_chat.TestSkillFilesInChat.test_skill_files_in_chat
+automation_pr: https://github.com/EliteaAI/elitea-testing-public/commit/4f49b8ff832f63ff7ea81bd4d8e3b6cbe7b8bd2e
 tags: [feat:skills, feat:chat, feat:attachments, r-2.0.9, automated:UI:regression]
 requirements: [EliteaAI/elitea_issues#7185]
 ---
