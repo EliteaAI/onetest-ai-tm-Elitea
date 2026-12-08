@@ -4,8 +4,11 @@ title: "Agent with a file skill exports as .agent.zip and imports into another p
 priority: critical
 type: regression
 module: skills
-status: draft
-execution_type: manual
+status: ready
+execution_type: automated
+automation_test_id:
+  - tests.ui.agents.test_agent_file_skill_zip_export_import.TestAgentFileSkillZipExportImport.test_agent_file_skill_zip_export_import
+automation_pr: https://github.com/EliteaAI/elitea-testing-public/commit/00c180c3b70b04442b3b0f1dde02fbf95cdd72e8
 tags: [feat:skills, feat:agents, feat:export, feat:import-forking, r-2.0.9, automated:UI:regression]
 requirements: [EliteaAI/elitea_issues#7185]
 ---
