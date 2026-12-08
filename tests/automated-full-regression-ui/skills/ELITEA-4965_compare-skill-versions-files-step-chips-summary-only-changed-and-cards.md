@@ -4,8 +4,11 @@ title: "Compare skill versions: Files step shows chips, summary, Only changed an
 priority: critical
 type: regression
 module: skills
-status: draft
-execution_type: manual
+status: ready
+execution_type: automated
+automation_test_id:
+  - tests.ui.skills.test_skill_compare_files_step.TestSkillCompareFilesStep.test_compare_versions_files_step
+automation_pr: https://github.com/EliteaAI/elitea-testing-public/commit/d6ae64a85be9b92cdc21f4583a9588af4422da21
 tags: [feat:skills, nfr:ui, nfr:usability, r-2.0.9, automated:UI:regression]
 requirements: [EliteaAI/elitea_issues#7675]
 ---
