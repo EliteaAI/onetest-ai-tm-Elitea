@@ -20953,8 +20953,8 @@
     {
       "id": "ELITEA-4923",
       "title": "Skill with files in chat: follows its reference file, runs its Python script on an attached file and returns the created file; non-Python and network blocked",
-      "status": "draft",
-      "execution_type": "manual",
+      "status": "ready",
+      "execution_type": "automated",
       "type": "regression",
       "priority": "critical",
       "size": "",
@@ -20970,7 +20970,9 @@
       "requirements": [
         "EliteaAI/elitea_issues#7185"
       ],
-      "automation_test_id": [],
+      "automation_test_id": [
+        "tests.ui.skills.test_skill_files_in_chat.TestSkillFilesInChat.test_skill_files_in_chat"
+      ],
       "targets": [],
       "dependencies": [],
       "known_issues": [],

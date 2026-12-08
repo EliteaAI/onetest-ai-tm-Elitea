@@ -1913,6 +1913,12 @@
       ]
     },
     {
+      "id": "ELITEA-4923",
+      "automation_test_id": [
+        "tests.ui.skills.test_skill_files_in_chat.TestSkillFilesInChat.test_skill_files_in_chat"
+      ]
+    },
+    {
       "id": "ELITEA-1999",
       "automation_test_id": [
         "tests.ui.agents.test_build_with_ai_skill_from_agent.TestBuildWithAISkillFromAgent.test_build_with_ai_skill_auto_attaches_and_redirects_to_agent"
