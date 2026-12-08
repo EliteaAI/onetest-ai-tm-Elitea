@@ -21020,8 +21020,8 @@
     {
       "id": "ELITEA-4965",
       "title": "Compare skill versions: Files step shows chips, summary, Only changed and file cards; step hidden when no version has files",
-      "status": "draft",
-      "execution_type": "manual",
+      "status": "ready",
+      "execution_type": "automated",
       "type": "regression",
       "priority": "critical",
       "size": "",
@@ -21037,7 +21037,9 @@
       "requirements": [
         "EliteaAI/elitea_issues#7675"
       ],
-      "automation_test_id": [],
+      "automation_test_id": [
+        "tests.ui.skills.test_skill_compare_files_step.TestSkillCompareFilesStep.test_compare_versions_files_step"
+      ],
       "targets": [],
       "dependencies": [],
       "known_issues": [],

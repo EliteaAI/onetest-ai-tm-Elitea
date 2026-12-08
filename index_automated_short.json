@@ -1955,6 +1955,12 @@
       ]
     },
     {
+      "id": "ELITEA-4965",
+      "automation_test_id": [
+        "tests.ui.skills.test_skill_compare_files_step.TestSkillCompareFilesStep.test_compare_versions_files_step"
+      ]
+    },
+    {
       "id": "ELITEA-1999",
       "automation_test_id": [
         "tests.ui.agents.test_build_with_ai_skill_from_agent.TestBuildWithAISkillFromAgent.test_build_with_ai_skill_auto_attaches_and_redirects_to_agent"
