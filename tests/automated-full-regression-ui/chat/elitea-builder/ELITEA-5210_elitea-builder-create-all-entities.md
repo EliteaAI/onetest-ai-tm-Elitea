@@ -4,8 +4,11 @@ title: "One chat request creates agent, pipeline, skill and project context with
 priority: critical
 type: functional
 module: chat-interface
-status: draft
-execution_type: manual
+status: ready
+execution_type: automated
+automation_test_id:
+  - tests.ui.chat.test_chat_builder_create_all_entities_one_request.TestBuilderCreateAllEntities.test_one_request_creates_all_four_entities
+automation_pr: https://github.com/EliteaAI/elitea-testing-public/commit/318454b89363f89adb978f005ed3c2297f48b6ea
 tags: [automated:UI:regression, feat:chat, feat:modules, r-2.0.9]
 requirements: [EliteaAI/elitea_issues#7383]
 ---
