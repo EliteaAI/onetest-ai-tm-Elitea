@@ -4,8 +4,11 @@ title: "Elitea Builder module: single row, tooltip and toggle persistence in all
 priority: critical
 type: functional
 module: chat-interface
-status: draft
-execution_type: manual
+status: ready
+execution_type: automated
+automation_test_id:
+  - tests.ui.chat.test_chat_elitea_builder_module_single_row.test_elitea_builder_module_single_row_tooltip_persistence
+automation_pr: https://github.com/EliteaAI/elitea-testing-public/commit/f401f6212d99a2af285dc47684ba59305031e61d
 tags: [automated:UI:regression, feat:chat, feat:modules, r-2.0.9]
 requirements: [EliteaAI/elitea_issues#7383]
 ---
