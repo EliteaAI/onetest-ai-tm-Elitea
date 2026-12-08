@@ -21048,8 +21048,8 @@
     {
       "id": "ELITEA-4966",
       "title": "Compare skill versions: header Save stores the Instructions and file edits to one version; blank Instructions and unsaved changes are guarded",
-      "status": "draft",
-      "execution_type": "manual",
+      "status": "ready",
+      "execution_type": "automated",
       "type": "regression",
       "priority": "critical",
       "size": "",
@@ -21065,7 +21065,9 @@
       "requirements": [
         "EliteaAI/elitea_issues#7675"
       ],
-      "automation_test_id": [],
+      "automation_test_id": [
+        "tests.ui.skills.test_skill_compare_header_save.TestSkillCompareHeaderSave.test_compare_versions_header_save"
+      ],
       "targets": [],
       "dependencies": [],
       "known_issues": [],
