@@ -4,8 +4,11 @@ title: "Skill ZIP package: import, export and re-import keep the files; invalid 
 priority: critical
 type: regression
 module: skills
-status: draft
-execution_type: manual
+status: ready
+execution_type: automated
+automation_test_id:
+  - tests.ui.skills.test_skill_zip_package.TestSkillZipPackage.test_skill_zip_package_round_trip
+automation_pr: https://github.com/EliteaAI/elitea-testing-public/commit/121e9679026e2e5781fe12897cea93d22ca13d28
 tags: [feat:skills, feat:export, feat:import-forking, feat:fork, r-2.0.9, automated:UI:regression]
 requirements: [EliteaAI/elitea_issues#7185]
 ---
