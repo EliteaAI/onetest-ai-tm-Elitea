@@ -4,8 +4,11 @@ title: "Compare skill versions: header Save stores the Instructions and file edi
 priority: critical
 type: regression
 module: skills
-status: draft
-execution_type: manual
+status: ready
+execution_type: automated
+automation_test_id:
+  - tests.ui.skills.test_skill_compare_header_save.TestSkillCompareHeaderSave.test_compare_versions_header_save
+automation_pr: https://github.com/EliteaAI/elitea-testing-public/commit/1cf7be8a0c80161dc13b1d4696f05de671adf40c
 tags: [feat:skills, nfr:ui, nfr:usability, r-2.0.9, automated:UI:regression]
 requirements: [EliteaAI/elitea_issues#7675]
 ---
