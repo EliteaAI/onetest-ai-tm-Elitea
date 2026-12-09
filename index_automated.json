@@ -14135,9 +14135,11 @@
         "nfr:security",
         "issue:7410",
         "issue:7538",
+        "issue:7794",
         "r-2.0.9"
       ],
       "requirements": [
+        "EliteaAI/elitea_issues#7794",
         "EliteaAI/elitea_issues#7410",
         "EliteaAI/elitea_issues#7538"
       ],
