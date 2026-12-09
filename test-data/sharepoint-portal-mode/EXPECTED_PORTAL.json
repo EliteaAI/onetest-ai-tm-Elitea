@@ -1,0 +1,184 @@
+{
+  "site": "https://epam.sharepoint.com/sites/EPAMAlita_test_sam",
+  "library": "QA_Portal",
+  "root_folder": "",
+  "files": {
+    "A": {
+      "name": "QA_PolicyA.pdf",
+      "upload_to": "Policies",
+      "url": "https://epam.sharepoint.com/sites/EPAMAlita_test_sam/QA_Portal/Policies/QA_PolicyA.pdf",
+      "document_type": "Policies",
+      "related_section": "Related artifacts",
+      "related_docs": [
+        "B",
+        "C"
+      ],
+      "unmatched": [
+        "QA Missing Document (no indexed document matches)"
+      ],
+      "external": [],
+      "referenced_by": [
+        "B",
+        "F",
+        "H"
+      ]
+    },
+    "B": {
+      "name": "QA_PolicyB.pdf",
+      "upload_to": "Policies",
+      "url": "https://epam.sharepoint.com/sites/EPAMAlita_test_sam/QA_Portal/Policies/QA_PolicyB.pdf",
+      "document_type": "Policies",
+      "related_section": "Related artifacts",
+      "related_docs": [
+        "A"
+      ],
+      "unmatched": [],
+      "external": [],
+      "referenced_by": [
+        "A"
+      ]
+    },
+    "C": {
+      "name": "QA_PolicyC.pdf",
+      "upload_to": "Policies",
+      "url": "https://epam.sharepoint.com/sites/EPAMAlita_test_sam/QA_Portal/Policies/QA_PolicyC.pdf",
+      "document_type": "Policies",
+      "related_section": "Related documents",
+      "related_docs": [
+        "D"
+      ],
+      "unmatched": [],
+      "external": [
+        "kb.epam.com"
+      ],
+      "referenced_by": [
+        "A"
+      ]
+    },
+    "D": {
+      "name": "QA_ProcedureD.pdf",
+      "upload_to": "Procedures",
+      "url": "https://epam.sharepoint.com/sites/EPAMAlita_test_sam/QA_Portal/Procedures/QA_ProcedureD.pdf",
+      "document_type": "Procedures",
+      "related_section": null,
+      "related_docs": [],
+      "unmatched": [],
+      "external": [],
+      "referenced_by": [
+        "C",
+        "E"
+      ]
+    },
+    "E": {
+      "name": "QA_PolicyE.pdf",
+      "upload_to": "Policies",
+      "url": "https://epam.sharepoint.com/sites/EPAMAlita_test_sam/QA_Portal/Policies/QA_PolicyE.pdf",
+      "document_type": "Policies",
+      "related_section": "Related artifacts",
+      "related_docs": [
+        "D"
+      ],
+      "unmatched": [],
+      "external": [],
+      "referenced_by": []
+    },
+    "E_IN": {
+      "name": "QA_PolicyE-IN.pdf",
+      "upload_to": "Policies",
+      "url": "https://epam.sharepoint.com/sites/EPAMAlita_test_sam/QA_Portal/Policies/QA_PolicyE-IN.pdf",
+      "document_type": "Policies",
+      "related_section": null,
+      "related_docs": [],
+      "unmatched": [],
+      "external": [],
+      "referenced_by": []
+    },
+    "G_IT": {
+      "name": "QA_PolicyG-IT.pdf",
+      "upload_to": "Policies",
+      "url": "https://epam.sharepoint.com/sites/EPAMAlita_test_sam/QA_Portal/Policies/QA_PolicyG-IT.pdf",
+      "document_type": "Policies",
+      "related_section": null,
+      "related_docs": [],
+      "unmatched": [],
+      "external": [],
+      "referenced_by": []
+    },
+    "DUP1": {
+      "name": "QA_Duplicate.pdf",
+      "upload_to": "Policies",
+      "url": "https://epam.sharepoint.com/sites/EPAMAlita_test_sam/QA_Portal/Policies/QA_Duplicate.pdf",
+      "document_type": "Policies",
+      "related_section": null,
+      "related_docs": [],
+      "unmatched": [],
+      "external": [],
+      "referenced_by": []
+    },
+    "DUP2": {
+      "name": "QA_Duplicate.pdf",
+      "upload_to": "Procedures",
+      "url": "https://epam.sharepoint.com/sites/EPAMAlita_test_sam/QA_Portal/Procedures/QA_Duplicate.pdf",
+      "document_type": "Procedures",
+      "related_section": null,
+      "related_docs": [],
+      "unmatched": [],
+      "external": [],
+      "referenced_by": []
+    },
+    "H": {
+      "name": "QA_PolicyH.pdf",
+      "upload_to": "Policies",
+      "url": "https://epam.sharepoint.com/sites/EPAMAlita_test_sam/QA_Portal/Policies/QA_PolicyH.pdf",
+      "document_type": "Policies",
+      "related_section": "See also",
+      "related_docs": [
+        "A"
+      ],
+      "unmatched": [
+        "QA_Duplicate.pdf (ambiguous)"
+      ],
+      "external": [],
+      "referenced_by": []
+    },
+    "ROOTDOC": {
+      "name": "QA_RootDoc.pdf",
+      "upload_to": "",
+      "url": "https://epam.sharepoint.com/sites/EPAMAlita_test_sam/QA_Portal/QA_RootDoc.pdf",
+      "document_type": "Unassigned",
+      "related_section": null,
+      "related_docs": [],
+      "unmatched": [],
+      "external": [],
+      "referenced_by": []
+    },
+    "F": {
+      "name": "QA_AttachedF.pdf",
+      "upload_to": null,
+      "url": null,
+      "document_type": null,
+      "related_section": "Related artifacts",
+      "related_docs": [
+        "A"
+      ],
+      "unmatched": [],
+      "external": [],
+      "referenced_by": []
+    }
+  },
+  "country_variant": {
+    "QA_PolicyE-IN.pdf": {
+      "country_variant": "IN",
+      "global_policy": "QA_PolicyE.pdf"
+    },
+    "QA_PolicyG-IT.pdf": {
+      "country_variant": "GLOBAL",
+      "note": "no global twin"
+    }
+  },
+  "notes": [
+    "document_type = first folder below the library root (Policies / Procedures); a file at the library root gets 'Unassigned'.",
+    "H uses the heading 'See also': matched only when related_sections includes 'See also'.",
+    "DUP1/DUP2 share the name QA_Duplicate.pdf: a name-only link to it must be 'ambiguous'."
+  ]
+}
