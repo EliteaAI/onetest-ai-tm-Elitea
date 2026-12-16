@@ -13,26 +13,25 @@ requirements: [7361, 7686]
 
 **Module:** Questionnaire (Extraction) · **Priority:** Medium · **Type:** Functional · **Story:** EliteaAI/elitea_issues#7361 · **Task:** #7686 AC7
 
-**Objective:** Verify that a large questionnaire is extracted in windows within the agreed guideline (about 3,400 rows in about 15 minutes).
+**Objective:** Verify that a large questionnaire is extracted in windows and reaches review without a timeout or a failed window.
 
 **Coverage:**
-- Full Brind (~4,000 rows, 4 sheets)
-- Progress during extraction
+- 1,200 questions in 3 sheets with section rows and extra columns
+- Extraction in windows (about 50 rows each)
 - No timeout or failed window
-- Pause/resume keeps finished parts (optional)
+- All questions kept with their ids
 
 ## Preconditions
 
 - Logged in to {{base_url}} as a project editor or admin (unless the case says another role)
 - Questionnaire app opened from ELITEA → Applications (e.g. `{{base_url}}/app/apps/all/<app_id>?name=<app>`), never by the ui_host address
 - A config with at least one synced knowledge source (any); extraction does not depend on the sources. Test files: see `test-data/questionnaire-extraction/README.md`
-- Enough model budget for the project
 
 ## Test Data
 
 | Field | Value |
 |-------|-------|
-| File | `Brind adatfeltöltő v3.1.xlsx` (full) |
+| File | `TD-27_large_1200q_3sheets.xlsx` (synthetic, 1,200 questions R1-0001 …; rebuild with `make_td27_large.py`) |
 
 See `test-data/questionnaire-extraction/README.md`.
 
@@ -40,9 +39,9 @@ See `test-data/questionnaire-extraction/README.md`.
 
 | # | Action | Expected Result |
 |---|--------|-----------------|
-| 1 | Start a run with the full file and note the time. | Extraction progress grows window by window. |
-| 2 | Wait for review. | Run reaches review in about 15 minutes or less; no failed windows in the events. |
-| 3 | Spot-check 20 questions across the sheets. | Numbers and texts correct. |
+| 1 | Start a run with the file and note the time. | Extraction progress grows window by window. |
+| 2 | Wait for review. | Run reaches review with no failed window in the events (on dev: under 2 minutes, 24 model calls). |
+| 3 | Compare with `EXPECTED.json` or spot-check 20 questions across the sheets. | 1,200 questions, ids and texts correct; section rows skipped. |
 
 ## Expected Final State
 
@@ -52,7 +51,7 @@ Large files are handled.
 
 **Pass:**
 - Review reached without timeout
-- Time within the guideline
+- All 1,200 questions present
 
 **Fail:**
 - Timeout or failed run
