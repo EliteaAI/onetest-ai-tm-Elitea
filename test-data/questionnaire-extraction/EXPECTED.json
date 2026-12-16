@@ -1,0 +1,246 @@
+{
+  "TD-02_word_questionnaire_EN.docx": {
+    "language": "en",
+    "count": 7,
+    "questions": [
+      [
+        "1.1",
+        "Do you have a documented access control policy?"
+      ],
+      [
+        "1.2",
+        "How often are user access rights reviewed?"
+      ],
+      [
+        "1.3",
+        "Who approves privileged access?"
+      ],
+      [
+        "2.1",
+        "Are failed sign-in attempts logged?"
+      ],
+      [
+        "2.2",
+        "How long are security logs retained?"
+      ],
+      [
+        "2.3",
+        "Please attach the logging standard."
+      ],
+      [
+        "3.1",
+        "Is CCTV footage retained for at least 30 days?"
+      ]
+    ],
+    "must_skip": [
+      "title",
+      "Instructions paragraph",
+      "'Answer: ____' lines",
+      "table header row"
+    ]
+  },
+  "TD-02-HU_word_questionnaire_HU.docx": {
+    "language": "hu",
+    "count": 7,
+    "questions": [
+      [
+        "1.1",
+        "Rendelkezik a szervezet dokumentált hozzáférés-kezelési szabályzattal?"
+      ],
+      [
+        "1.2",
+        "Milyen gyakran vizsgálják felül a felhasználói hozzáférési jogosultságokat?"
+      ],
+      [
+        "1.3",
+        "Ki hagyja jóvá a kiemelt hozzáféréseket?"
+      ],
+      [
+        "2.1",
+        "Naplózzák a sikertelen bejelentkezési kísérleteket?"
+      ],
+      [
+        "2.2",
+        "Mennyi ideig őrzik meg a biztonsági naplókat?"
+      ],
+      [
+        "2.3",
+        "Kérjük, csatolja a naplózási szabványt."
+      ],
+      [
+        "3.1",
+        "Legalább 30 napig megőrzik a kamerafelvételeket?"
+      ]
+    ]
+  },
+  "TD-03_pdf_text_questionnaire_EN.pdf": {
+    "language": "en",
+    "count": 7,
+    "questions": [
+      [
+        "1.1",
+        "Do you have a documented access control policy?"
+      ],
+      [
+        "1.2",
+        "How often are user access rights reviewed?"
+      ],
+      [
+        "1.3",
+        "Who approves privileged access?"
+      ],
+      [
+        "2.1",
+        "Are failed sign-in attempts logged?"
+      ],
+      [
+        "2.2",
+        "How long are security logs retained?"
+      ],
+      [
+        "2.3",
+        "Please attach the logging standard."
+      ],
+      [
+        "3.1",
+        "Is CCTV footage retained for at least 30 days?"
+      ]
+    ]
+  },
+  "TD-04_scanned_pdf_questionnaire_EN.pdf": {
+    "language": "en",
+    "count": 7,
+    "questions": [
+      [
+        "1.1",
+        "Do you have a documented access control policy?"
+      ],
+      [
+        "1.2",
+        "How often are user access rights reviewed?"
+      ],
+      [
+        "1.3",
+        "Who approves privileged access?"
+      ],
+      [
+        "2.1",
+        "Are failed sign-in attempts logged?"
+      ],
+      [
+        "2.2",
+        "How long are security logs retained?"
+      ],
+      [
+        "2.3",
+        "Please attach the logging standard."
+      ],
+      [
+        "3.1",
+        "Is CCTV footage retained for at least 30 days?"
+      ]
+    ],
+    "path": "vision",
+    "pages": 2
+  },
+  "TD-04b_scanned_pdf_60_pages_over_limit.pdf": {
+    "pages": 60,
+    "expected": "page-limit message before extraction, nothing read partly"
+  },
+  "TD-05_screenshot_excel_rows.png": {
+    "language": "en",
+    "count": 5,
+    "questions": [
+      [
+        "A.5.1",
+        "Policies for information security are defined and approved by management."
+      ],
+      [
+        "A.5.15",
+        "Rules to control physical and logical access are established."
+      ],
+      [
+        "A.5.18",
+        "Access rights are provisioned, reviewed and removed in line with the policy."
+      ],
+      [
+        "A.8.15",
+        "Logs recording activities, exceptions and faults are produced and kept."
+      ],
+      [
+        "A.7.4",
+        "Premises are continuously monitored for unauthorized physical access."
+      ]
+    ],
+    "path": "vision"
+  },
+  "TD-05b_screenshot_webform.png": {
+    "language": "en",
+    "count": 3,
+    "questions": [
+      [
+        "Q1",
+        "Do you perform annual penetration tests?"
+      ],
+      [
+        "Q2",
+        "Is customer data encrypted in transit?"
+      ],
+      [
+        "Q3",
+        "Do you have a documented incident response process?"
+      ]
+    ],
+    "path": "vision"
+  },
+  "TD-19_duplicates.xlsx": {
+    "language": "en",
+    "count": 8,
+    "questions": [
+      [
+        "D-1",
+        "Do you have a documented access control policy?"
+      ],
+      [
+        "D-2",
+        "Do you have a documented access control policy?"
+      ],
+      [
+        "D-3",
+        "Do you have a documented access control policy in place?"
+      ],
+      [
+        "D-4",
+        "How long are security logs retained?"
+      ],
+      [
+        "D-5",
+        "Mennyi ideig őrzik meg a biztonsági naplókat?"
+      ],
+      [
+        "D-6",
+        "Is multi-factor authentication enforced for administrators?"
+      ],
+      [
+        "G-1",
+        "do you have a documented access control policy"
+      ]
+    ],
+    "duplicates": {
+      "exact": [
+        "D-2",
+        "G-1"
+      ],
+      "near": [
+        "D-3"
+      ],
+      "never": [
+        "D-5"
+      ]
+    },
+    "must_skip": [
+      "row 1 instructions",
+      "row 2 header"
+    ]
+  }
+}
