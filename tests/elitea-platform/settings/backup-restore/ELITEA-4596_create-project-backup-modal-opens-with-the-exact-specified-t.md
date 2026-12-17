@@ -1,13 +1,13 @@
 ---
 id: ELITEA-4596
-title: "Create Project Backup modal opens with the exact specified text and default selection; both chat-inclusive radio options are disabled with the correct tooltip when the project has zero chats"
+title: "Create Project Backup modal opens with the exact specified text and default selection; both chat-inclusive radio options are disabled with the correct tooltip when the project has zero chats, and the Skill attachments section defaults to leaving them out"
 priority: critical
 type: functional
 module: project-backup-restore
 status: draft
 execution_type: manual
-tags: [feat:backup-restore, r-2.0.8]
-requirements: [EliteaAI/elitea_issues#6907]
+tags: [feat:backup-restore, feat:skills, r-2.0.8, r-2.0.9]
+requirements: [EliteaAI/elitea_issues#6907, EliteaAI/elitea_issues#7477]
 ---
 
 # ELITEA-4596: Create Backup modal: exact default state, and both chat-inclusive options disabled on a chat-free project
@@ -17,6 +17,7 @@ requirements: [EliteaAI/elitea_issues#6907]
 ### Preconditions
 - A brand-new project ("Project A") with zero chats of any kind (no chats, no run-history-derived
   conversations) at the time of this test.
+- Project A has no skills with attached files (no skill imported from a ZIP).
 
 ### Steps
 | # | Action | Expected Result |
@@ -26,11 +27,12 @@ requirements: [EliteaAI/elitea_issues#6907]
 | 3 | Read the modal's description text. | Reads exactly: **"Back up the data of \<Project A's name\>. Agents, pipelines, toolkits, MCP servers and skills are always included. Credentials, tokens and other secrets are excluded."** |
 | 4 | Look at the **Chats** radio group and its default selection. | Three options shown: **"Do not include chats"**, **"All chats without attachments"**, **"All chats with attachments"**. **"Do not include chats" is selected by default.** |
 | 5 | Try to select **"All chats without attachments"**, then **"All chats with attachments"**. | Both options are **disabled** (not selectable) — Project A has zero chats. Hovering either shows the tooltip **"This project has no chats"**. "Do not include chats" remains enabled and selected. |
-| 6 | Confirm the buttons present. | **Cancel** and **Backup** buttons are both present and enabled. |
+| 6 | Look at the **Skill attachments** section below Chats. | Two options in this order: **"Do not include attachments"** (selected by default) and **"Include attachments"** (disabled, tooltip **"No files are attached to this project's skills"**). Count line: **"No files attached to skills"**. No skill warning is shown. |
+| 7 | Confirm the buttons present. | **Cancel** and **Backup** buttons are both present and enabled. |
 
 ### Expected Final State
 The Settings page section text, the modal's default text, default selection, and zero-chats disabled state all match the specification exactly.
 
 ### Pass/Fail Criteria
-**Pass:** All quoted text matches exactly; both chat-inclusive options are disabled with the correct tooltip.
+**Pass:** All quoted text matches exactly; both chat-inclusive options are disabled with the correct tooltip; Skill attachments defaults to "Do not include attachments" with "Include attachments" disabled.
 **Fail:** Any wording mismatch, wrong default selection, or either chat-inclusive option remaining selectable on a chat-free project.
