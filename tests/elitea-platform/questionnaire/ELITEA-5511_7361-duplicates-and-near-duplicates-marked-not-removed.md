@@ -33,7 +33,7 @@ requirements: [7361, 7686]
 
 | Field | Value |
 |-------|-------|
-| File | `TD-19_duplicates.xlsx`: D-1..D-6 + G-1 (D-2, G-1 exact; D-3 near; D-5 translation of D-4) |
+| Files | `TD-19_duplicates.xlsx`: D-1..D-6 + G-1 (D-2, G-1 exact; D-3 near; D-5 translation of D-4); `TD-28_evidence_id_col_a.xlsx`: E-07 exact of E-01, E-06 near of E-04 |
 
 See `test-data/questionnaire-extraction/README.md`.
 
@@ -60,5 +60,5 @@ Duplicates are visible for merging in review (#7362).
 
 **Fail:**
 - Duplicate removed
-- Near-duplicate not marked
+- Near-duplicate not marked (bug #8010)
 - Translation marked

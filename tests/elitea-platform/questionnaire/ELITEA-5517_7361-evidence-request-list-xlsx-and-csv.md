@@ -1,6 +1,6 @@
 ---
 id: ELITEA-5517
-title: "Evidence request list (.xlsx and .csv): each request is a question with its evidence id"
+title: "Evidence request list: each request is a question with its evidence id"
 priority: high
 type: functional
 module: questionnaire
@@ -9,18 +9,17 @@ execution_type: manual
 tags: [feat:questionnaire, issue:7361, issue:7686]
 requirements: [7361, 7686]
 ---
-# ELITEA-5517: Evidence request list (.xlsx and .csv): each request is a question with its evidence id
+# ELITEA-5517: Evidence request list: each request is a question with its evidence id
 
 **Module:** Questionnaire (Extraction) · **Priority:** High · **Type:** Functional · **Story:** EliteaAI/elitea_issues#7361 · **Task:** #7686 Section 3
 
-**Objective:** Verify an audit evidence list (index column, EVD id, request, evidence, status, comments) as .xlsx and as .csv.
+**Objective:** Verify an audit evidence list (index column, EVD id, request, evidence, status, comments) as .xlsx. (.xls and .csv are out of scope.)
 
 **Coverage:**
 - Request statements ("Please provide…") count as questions
 - Client number = EVD id, not the index 1-8
-- Multi-line quoted cells
+- Multi-line cells
 - Pre-filled evidence/status/comments not read as questions
-- .csv accepted (listed in the story) or refused with a clear message
 
 ## Preconditions
 
@@ -32,7 +31,7 @@ requirements: [7361, 7686]
 
 | Field | Value |
 |-------|-------|
-| Files | `TD-21_evidence_requests.xlsx`, `TD-21_evidence_requests.csv` (UTF-8 with BOM, 8 requests EVD0001001 … EVD0001008) |
+| File | `TD-21_evidence_requests.xlsx` (8 requests EVD0001001 … EVD0001008) |
 
 See `test-data/questionnaire-extraction/README.md`.
 
@@ -40,9 +39,8 @@ See `test-data/questionnaire-extraction/README.md`.
 
 | # | Action | Expected Result |
 |---|--------|-----------------|
-| 1 | Run the .xlsx to review. | 8 questions numbered EVD0001001 … EVD0001008 with the request texts. |
+| 1 | Run the file to review. | 8 questions numbered EVD0001001 … EVD0001008 with the request texts. |
 | 2 | Check that comments and evidence links are not questions. | Only the 8 requests are counted. |
-| 3 | Start a run with the .csv. | Same 8 questions, or (until .csv is supported) a clear message naming the supported types; no silent failure. |
 
 ## Expected Final State
 
@@ -52,9 +50,7 @@ Evidence lists are standard inputs.
 
 **Pass:**
 - 8/8 with EVD ids
-- .csv handled or clearly refused
 
 **Fail:**
 - Index number used as the client number
 - Comments counted
-- .csv run fails without a message
