@@ -1,0 +1,5438 @@
+{
+  "TD-02_word_questionnaire_EN.docx": {
+    "language": "en",
+    "count": 7,
+    "questions": [
+      [
+        "1.1",
+        "Do you have a documented access control policy?"
+      ],
+      [
+        "1.2",
+        "How often are user access rights reviewed?"
+      ],
+      [
+        "1.3",
+        "Who approves privileged access?"
+      ],
+      [
+        "2.1",
+        "Are failed sign-in attempts logged?"
+      ],
+      [
+        "2.2",
+        "How long are security logs retained?"
+      ],
+      [
+        "2.3",
+        "Please attach the logging standard."
+      ],
+      [
+        "3.1",
+        "Is CCTV footage retained for at least 30 days?"
+      ]
+    ],
+    "must_skip": [
+      "title",
+      "Instructions paragraph",
+      "'Answer: ____' lines",
+      "table header row"
+    ]
+  },
+  "TD-02-HU_word_questionnaire_HU.docx": {
+    "language": "hu",
+    "count": 7,
+    "questions": [
+      [
+        "1.1",
+        "Rendelkezik a szervezet dokumentált hozzáférés-kezelési szabályzattal?"
+      ],
+      [
+        "1.2",
+        "Milyen gyakran vizsgálják felül a felhasználói hozzáférési jogosultságokat?"
+      ],
+      [
+        "1.3",
+        "Ki hagyja jóvá a kiemelt hozzáféréseket?"
+      ],
+      [
+        "2.1",
+        "Naplózzák a sikertelen bejelentkezési kísérleteket?"
+      ],
+      [
+        "2.2",
+        "Mennyi ideig őrzik meg a biztonsági naplókat?"
+      ],
+      [
+        "2.3",
+        "Kérjük, csatolja a naplózási szabványt."
+      ],
+      [
+        "3.1",
+        "Legalább 30 napig megőrzik a kamerafelvételeket?"
+      ]
+    ]
+  },
+  "TD-03_pdf_text_questionnaire_EN.pdf": {
+    "language": "en",
+    "count": 7,
+    "questions": [
+      [
+        "1.1",
+        "Do you have a documented access control policy?"
+      ],
+      [
+        "1.2",
+        "How often are user access rights reviewed?"
+      ],
+      [
+        "1.3",
+        "Who approves privileged access?"
+      ],
+      [
+        "2.1",
+        "Are failed sign-in attempts logged?"
+      ],
+      [
+        "2.2",
+        "How long are security logs retained?"
+      ],
+      [
+        "2.3",
+        "Please attach the logging standard."
+      ],
+      [
+        "3.1",
+        "Is CCTV footage retained for at least 30 days?"
+      ]
+    ]
+  },
+  "TD-04_scanned_pdf_questionnaire_EN.pdf": {
+    "language": "en",
+    "count": 7,
+    "questions": [
+      [
+        "1.1",
+        "Do you have a documented access control policy?"
+      ],
+      [
+        "1.2",
+        "How often are user access rights reviewed?"
+      ],
+      [
+        "1.3",
+        "Who approves privileged access?"
+      ],
+      [
+        "2.1",
+        "Are failed sign-in attempts logged?"
+      ],
+      [
+        "2.2",
+        "How long are security logs retained?"
+      ],
+      [
+        "2.3",
+        "Please attach the logging standard."
+      ],
+      [
+        "3.1",
+        "Is CCTV footage retained for at least 30 days?"
+      ]
+    ],
+    "path": "vision",
+    "pages": 2
+  },
+  "TD-04b_scanned_pdf_60_pages_over_limit.pdf": {
+    "pages": 60,
+    "expected": "page-limit message before extraction, nothing read partly"
+  },
+  "TD-05_screenshot_excel_rows.png": {
+    "language": "en",
+    "count": 5,
+    "questions": [
+      [
+        "A.5.1",
+        "Policies for information security are defined and approved by management."
+      ],
+      [
+        "A.5.15",
+        "Rules to control physical and logical access are established."
+      ],
+      [
+        "A.5.18",
+        "Access rights are provisioned, reviewed and removed in line with the policy."
+      ],
+      [
+        "A.8.15",
+        "Logs recording activities, exceptions and faults are produced and kept."
+      ],
+      [
+        "A.7.4",
+        "Premises are continuously monitored for unauthorized physical access."
+      ]
+    ],
+    "path": "vision"
+  },
+  "TD-05b_screenshot_webform.png": {
+    "language": "en",
+    "count": 3,
+    "questions": [
+      [
+        "Q1",
+        "Do you perform annual penetration tests?"
+      ],
+      [
+        "Q2",
+        "Is customer data encrypted in transit?"
+      ],
+      [
+        "Q3",
+        "Do you have a documented incident response process?"
+      ]
+    ],
+    "path": "vision"
+  },
+  "TD-19_duplicates.xlsx": {
+    "language": "en",
+    "count": 8,
+    "questions": [
+      [
+        "D-1",
+        "Do you have a documented access control policy?"
+      ],
+      [
+        "D-2",
+        "Do you have a documented access control policy?"
+      ],
+      [
+        "D-3",
+        "Do you have a documented access control policy in place?"
+      ],
+      [
+        "D-4",
+        "How long are security logs retained?"
+      ],
+      [
+        "D-5",
+        "Mennyi ideig őrzik meg a biztonsági naplókat?"
+      ],
+      [
+        "D-6",
+        "Is multi-factor authentication enforced for administrators?"
+      ],
+      [
+        "G-1",
+        "do you have a documented access control policy"
+      ]
+    ],
+    "duplicates": {
+      "exact": [
+        "D-2",
+        "G-1"
+      ],
+      "near": [
+        "D-3"
+      ],
+      "never": [
+        "D-5"
+      ]
+    },
+    "must_skip": [
+      "row 1 instructions",
+      "row 2 header"
+    ]
+  },
+  "TD-20_isa_style_multi_tab.xlsx": {
+    "language": "en",
+    "count": 9,
+    "questions": [
+      [
+        "1.1.1",
+        "To what extent are security policies available and kept current?"
+      ],
+      [
+        "1.2.1",
+        "To what extent is security management planned and run inside the organization?"
+      ],
+      [
+        "1.2.2",
+        "To what extent are security responsibilities defined and assigned?"
+      ],
+      [
+        "1.3.1",
+        "To what extent are information assets identified and recorded?"
+      ],
+      [
+        "1.3.2",
+        "To what extent are information assets classified by protection need?"
+      ],
+      [
+        "1.3.3",
+        "To what extent is it ensured that only approved external IT services are used?"
+      ],
+      [
+        "9.1.1",
+        "To what extent do data protection policies exist and are they communicated?"
+      ],
+      [
+        "9.2.1",
+        "To what extent are processing activities identified and recorded?"
+      ],
+      [
+        "9.2.2",
+        "To what extent is the transfer of personal data to third countries controlled?"
+      ]
+    ],
+    "must_skip": [
+      "Welcome, Cover, Definitions, Results sheets",
+      "title rows 1, 1.1, 1.2, 1.3, 9, 9.1, 9.2"
+    ]
+  },
+  "TD-21_evidence_requests.xlsx": {
+    "language": "en",
+    "count": 8,
+    "questions": [
+      [
+        "EVD0001001",
+        "Please provide documentation describing the monitoring performed for the AI solution, including frequency, owners, thresholds and escalation criteria."
+      ],
+      [
+        "EVD0001002",
+        "Please provide evidence of user issues or usage trends that led to additional training or guidance during the audit period, where applicable"
+      ],
+      [
+        "EVD0001003",
+        "Please provide a population of changes to the AI solution between 1/1/2026 - 12/31/2026"
+      ],
+      [
+        "EVD0001004",
+        "Please provide evidence of monitoring and review performed during the period, including performance,\nquality, security and bias checks."
+      ],
+      [
+        "EVD0001005",
+        "Provide the approved AI usage policy and the date of its last review."
+      ],
+      [
+        "EVD0001006",
+        "Describe how access to the model administration console is granted and revoked."
+      ],
+      [
+        "EVD0001007",
+        "Please provide the list of third parties that process prompts or outputs."
+      ],
+      [
+        "EVD0001008",
+        "Is human review required before AI output is sent to a customer?"
+      ]
+    ],
+    "note": "index number in column A, id in column B: the client number is the EVD id"
+  },
+  "TD-22_nis2_style_two_systems.xlsx": {
+    "language": "en",
+    "count": 12,
+    "questions": [
+      [
+        "K91.001_P[1]",
+        "the frequency of review and update of the security policy is defined"
+      ],
+      [
+        "K91.001_P[2]",
+        "the events that trigger a review of the security policy are defined"
+      ],
+      [
+        "K91.001_O.1.1.1.1.(a)",
+        "the security policy gives an overview of the security requirements"
+      ],
+      [
+        "K91.001_O.1.1.1.1.(b)",
+        "the security policy describes the controls in place to meet the requirements"
+      ],
+      [
+        "K91.001_O.1.1.1.2.(a)",
+        "the security policy defines the objectives of the program"
+      ],
+      [
+        "K91.002_O.1.2.(a)",
+        "a senior security officer with the mission and resources to run the program is appointed"
+      ],
+      [
+        "K91.002_O.1.2.(b)",
+        "the security officer reports to top management at least yearly"
+      ],
+      [
+        "K92.001_P[1]",
+        "meghatározott azon személyek vagy szerepkörök listája, akik a szabályzatot megkapják"
+      ],
+      [
+        "K92.001_P[2]",
+        "meghatározott a szabályzat felülvizsgálatának gyakorisága"
+      ],
+      [
+        "K92.001_O.2.1.1.(a)",
+        "a hozzáférés-felügyeleti szabályzatot a vezetés jóváhagyta"
+      ],
+      [
+        "K92.001_O.2.1.1.(b)",
+        "a szabályzatot az érintett munkatársakkal megismertették"
+      ],
+      [
+        "K92.002_O.2.1.2.(a)",
+        "a jogosultságokat a legkisebb jogosultság elve szerint osztják ki"
+      ]
+    ],
+    "note": "id in column D (not the section number in C); SYS-B is Hungarian, so the file is mixed; language vote may be en or hu",
+    "must_skip": [
+      "help sheet",
+      "section rows",
+      "merged 'Requirement text' intro"
+    ]
+  },
+  "TD-23_answered_qa.docx": {
+    "language": "en",
+    "count": 7,
+    "questions": [
+      [
+        "1.1",
+        "Please provide the full name of your company"
+      ],
+      [
+        "1.2",
+        "Primary contact (Security/Cyber/IT)"
+      ],
+      [
+        "1.3",
+        "Cyber security certifications held"
+      ],
+      [
+        "1.4",
+        "Background checks on employees prior to joining"
+      ],
+      [
+        "2.1",
+        "Password policies"
+      ],
+      [
+        "2.2",
+        "Is customer data encrypted at rest and in transit?"
+      ],
+      [
+        "2.3",
+        "How long are audit logs retained?"
+      ]
+    ],
+    "must_skip": [
+      "answer paragraphs",
+      "certification table rows",
+      "title, intro"
+    ]
+  },
+  "TD-23_answered_qa.md": {
+    "language": "en",
+    "count": 7,
+    "questions": [
+      [
+        "1.1",
+        "Please provide the full name of your company"
+      ],
+      [
+        "1.2",
+        "Primary contact (Security/Cyber/IT)"
+      ],
+      [
+        "1.3",
+        "Cyber security certifications held"
+      ],
+      [
+        "1.4",
+        "Background checks on employees prior to joining"
+      ],
+      [
+        "2.1",
+        "Password policies"
+      ],
+      [
+        "2.2",
+        "Is customer data encrypted at rest and in transit?"
+      ],
+      [
+        "2.3",
+        "How long are audit logs retained?"
+      ]
+    ],
+    "unsupported_format": true
+  },
+  "TD-24_control_mapping_not_questionnaire.xlsx": {
+    "language": "en",
+    "count": 0,
+    "questions": [],
+    "negative": true,
+    "note": "not a questionnaire: expect 0 questions or a clear message; at most a few rows"
+  },
+  "TD-25_wide_noise_columns.xlsx": {
+    "language": "en",
+    "count": 8,
+    "questions": [
+      [
+        "SEC-01",
+        "Do you enforce multi-factor authentication for all administrator accounts?"
+      ],
+      [
+        "SEC-02",
+        "How often are user access rights reviewed?"
+      ],
+      [
+        "SEC-03",
+        "Describe the process to remove access when an employee leaves."
+      ],
+      [
+        "SEC-04",
+        "Are production networks separated from office networks?"
+      ],
+      [
+        "SEC-05",
+        "Which firewall rules review frequency do you apply?"
+      ],
+      [
+        "SEC-06",
+        "Do you run vulnerability scans at least monthly?"
+      ],
+      [
+        "SEC-07",
+        "Confirm that backups are tested by a restore at least once a year."
+      ],
+      [
+        "SEC-08",
+        "Provide your patching timelines for critical vulnerabilities."
+      ]
+    ],
+    "must_skip": [
+      "title rows 1-3",
+      "header row 5",
+      "total row",
+      "hidden 'lists' sheet",
+      "reviewer-note column (question-like text, not a question)"
+    ],
+    "note": "id in column C (row number in A, key in hidden B), question in F; reviewer notes in L must not become questions"
+  },
+  "TD-26_two_row_header_merged_groups.xlsx": {
+    "language": "en",
+    "count": 6,
+    "questions": [
+      [
+        "Q-01",
+        "Is there an approved information security policy?"
+      ],
+      [
+        "Q-02",
+        "Who owns the risk register?"
+      ],
+      [
+        "Q-03",
+        "Do you assess the security of your own subcontractors?"
+      ],
+      [
+        "Q-04",
+        "Are security clauses part of every supplier contract?"
+      ],
+      [
+        "Q-05",
+        "How do you monitor supplier compliance?"
+      ],
+      [
+        "Q-06",
+        "When was the business continuity plan last tested?"
+      ]
+    ],
+    "note": "number and text in one cell (\"Q-01 Is there…\"); group from merged column A; answers pre-filled"
+  },
+  "TD-27_large_1200q_3sheets.xlsx": {
+    "language": "en",
+    "count": 1200,
+    "questions": [
+      [
+        "R1-0001",
+        "How often do you review network segmentation of remote access (item 1.1)?"
+      ],
+      [
+        "R1-0002",
+        "Who approves patching of customer data exports (item 1.2)?"
+      ],
+      [
+        "R1-0003",
+        "Describe the controls for incident response of source code repositories (item 1.3)?"
+      ],
+      [
+        "R1-0004",
+        "Confirm the owner of asset inventory of privileged accounts (item 1.4)?"
+      ],
+      [
+        "R1-0005",
+        "Are records kept for training of privileged accounts (item 1.5)?"
+      ],
+      [
+        "R1-0006",
+        "Confirm the owner of patching of production databases (item 1.6)?"
+      ],
+      [
+        "R1-0007",
+        "Are records kept for training of customer data exports (item 1.7)?"
+      ],
+      [
+        "R1-0008",
+        "Are records kept for network segmentation of cloud subscriptions (item 1.8)?"
+      ],
+      [
+        "R1-0009",
+        "Describe the controls for asset inventory of third-party connections (item 1.9)?"
+      ],
+      [
+        "R1-0010",
+        "Confirm the owner of logging of service accounts (item 1.10)?"
+      ],
+      [
+        "R1-0011",
+        "Is there a documented process for network segmentation of mobile devices (item 1.11)?"
+      ],
+      [
+        "R1-0012",
+        "Provide evidence of network segmentation of mobile devices (item 1.12)?"
+      ],
+      [
+        "R1-0013",
+        "How often do you review backup of third-party connections (item 1.13)?"
+      ],
+      [
+        "R1-0014",
+        "Are records kept for incident response of laptops (item 1.14)?"
+      ],
+      [
+        "R1-0015",
+        "Confirm the owner of asset inventory of customer data exports (item 1.15)?"
+      ],
+      [
+        "R1-0016",
+        "Are records kept for patching of service accounts (item 1.16)?"
+      ],
+      [
+        "R1-0017",
+        "How often do you review asset inventory of cloud subscriptions (item 1.17)?"
+      ],
+      [
+        "R1-0018",
+        "How often do you review supplier risk of third-party connections (item 1.18)?"
+      ],
+      [
+        "R1-0019",
+        "Are records kept for training of service accounts (item 1.19)?"
+      ],
+      [
+        "R1-0020",
+        "How often do you review training of remote access (item 1.20)?"
+      ],
+      [
+        "R1-0021",
+        "Who approves asset inventory of laptops (item 1.21)?"
+      ],
+      [
+        "R1-0022",
+        "Is there a documented process for training of source code repositories (item 1.22)?"
+      ],
+      [
+        "R1-0023",
+        "Do you monitor change management of third-party connections (item 1.23)?"
+      ],
+      [
+        "R1-0024",
+        "Confirm the owner of access control of production databases (item 1.24)?"
+      ],
+      [
+        "R1-0025",
+        "Are records kept for access control of customer data exports (item 1.25)?"
+      ],
+      [
+        "R1-0026",
+        "Confirm the owner of encryption of remote access (item 1.26)?"
+      ],
+      [
+        "R1-0027",
+        "How often do you review patching of customer data exports (item 1.27)?"
+      ],
+      [
+        "R1-0028",
+        "Confirm the owner of encryption of production databases (item 1.28)?"
+      ],
+      [
+        "R1-0029",
+        "Is there a documented process for network segmentation of laptops (item 1.29)?"
+      ],
+      [
+        "R1-0030",
+        "Confirm the owner of network segmentation of mobile devices (item 1.30)?"
+      ],
+      [
+        "R1-0031",
+        "Who approves encryption of remote access (item 1.31)?"
+      ],
+      [
+        "R1-0032",
+        "How often do you review patching of laptops (item 1.32)?"
+      ],
+      [
+        "R1-0033",
+        "Confirm the owner of supplier risk of laptops (item 1.33)?"
+      ],
+      [
+        "R1-0034",
+        "Do you monitor backup of privileged accounts (item 1.34)?"
+      ],
+      [
+        "R1-0035",
+        "Confirm the owner of physical security of laptops (item 1.35)?"
+      ],
+      [
+        "R1-0036",
+        "How often do you review incident response of privileged accounts (item 1.36)?"
+      ],
+      [
+        "R1-0037",
+        "Provide evidence of physical security of remote access (item 1.37)?"
+      ],
+      [
+        "R1-0038",
+        "Is there a documented process for physical security of source code repositories (item 1.38)?"
+      ],
+      [
+        "R1-0039",
+        "Are records kept for change management of production databases (item 1.39)?"
+      ],
+      [
+        "R1-0040",
+        "Are records kept for supplier risk of source code repositories (item 1.40)?"
+      ],
+      [
+        "R1-0041",
+        "Confirm the owner of asset inventory of third-party connections (item 1.41)?"
+      ],
+      [
+        "R1-0042",
+        "Are records kept for patching of production databases (item 1.42)?"
+      ],
+      [
+        "R1-0043",
+        "Are records kept for patching of cloud subscriptions (item 1.43)?"
+      ],
+      [
+        "R1-0044",
+        "Describe the controls for logging of remote access (item 1.44)?"
+      ],
+      [
+        "R1-0045",
+        "Do you monitor physical security of cloud subscriptions (item 1.45)?"
+      ],
+      [
+        "R1-0046",
+        "Confirm the owner of supplier risk of production databases (item 1.46)?"
+      ],
+      [
+        "R1-0047",
+        "Describe the controls for access control of cloud subscriptions (item 1.47)?"
+      ],
+      [
+        "R1-0048",
+        "Do you monitor backup of remote access (item 1.48)?"
+      ],
+      [
+        "R1-0049",
+        "Who approves encryption of privileged accounts (item 1.49)?"
+      ],
+      [
+        "R1-0050",
+        "Who approves incident response of source code repositories (item 1.50)?"
+      ],
+      [
+        "R1-0051",
+        "Confirm the owner of physical security of mobile devices (item 1.51)?"
+      ],
+      [
+        "R1-0052",
+        "How often do you review encryption of privileged accounts (item 1.52)?"
+      ],
+      [
+        "R1-0053",
+        "How often do you review backup of laptops (item 1.53)?"
+      ],
+      [
+        "R1-0054",
+        "Provide evidence of network segmentation of production databases (item 1.54)?"
+      ],
+      [
+        "R1-0055",
+        "Do you monitor training of cloud subscriptions (item 1.55)?"
+      ],
+      [
+        "R1-0056",
+        "Describe the controls for training of service accounts (item 1.56)?"
+      ],
+      [
+        "R1-0057",
+        "Describe the controls for encryption of source code repositories (item 1.57)?"
+      ],
+      [
+        "R1-0058",
+        "Who approves network segmentation of privileged accounts (item 1.58)?"
+      ],
+      [
+        "R1-0059",
+        "How often do you review logging of customer data exports (item 1.59)?"
+      ],
+      [
+        "R1-0060",
+        "Do you monitor supplier risk of remote access (item 1.60)?"
+      ],
+      [
+        "R1-0061",
+        "Provide evidence of training of service accounts (item 1.61)?"
+      ],
+      [
+        "R1-0062",
+        "Describe the controls for training of customer data exports (item 1.62)?"
+      ],
+      [
+        "R1-0063",
+        "Describe the controls for patching of laptops (item 1.63)?"
+      ],
+      [
+        "R1-0064",
+        "Is there a documented process for backup of service accounts (item 1.64)?"
+      ],
+      [
+        "R1-0065",
+        "Is there a documented process for logging of production databases (item 1.65)?"
+      ],
+      [
+        "R1-0066",
+        "How often do you review change management of cloud subscriptions (item 1.66)?"
+      ],
+      [
+        "R1-0067",
+        "Describe the controls for encryption of laptops (item 1.67)?"
+      ],
+      [
+        "R1-0068",
+        "Who approves patching of cloud subscriptions (item 1.68)?"
+      ],
+      [
+        "R1-0069",
+        "Who approves encryption of cloud subscriptions (item 1.69)?"
+      ],
+      [
+        "R1-0070",
+        "Are records kept for incident response of service accounts (item 1.70)?"
+      ],
+      [
+        "R1-0071",
+        "Confirm the owner of network segmentation of service accounts (item 1.71)?"
+      ],
+      [
+        "R1-0072",
+        "Describe the controls for patching of cloud subscriptions (item 1.72)?"
+      ],
+      [
+        "R1-0073",
+        "Provide evidence of physical security of third-party connections (item 1.73)?"
+      ],
+      [
+        "R1-0074",
+        "Is there a documented process for encryption of cloud subscriptions (item 1.74)?"
+      ],
+      [
+        "R1-0075",
+        "Is there a documented process for change management of customer data exports (item 1.75)?"
+      ],
+      [
+        "R1-0076",
+        "Do you monitor access control of customer data exports (item 1.76)?"
+      ],
+      [
+        "R1-0077",
+        "Are records kept for logging of service accounts (item 1.77)?"
+      ],
+      [
+        "R1-0078",
+        "Describe the controls for network segmentation of service accounts (item 1.78)?"
+      ],
+      [
+        "R1-0079",
+        "How often do you review change management of remote access (item 1.79)?"
+      ],
+      [
+        "R1-0080",
+        "Who approves supplier risk of customer data exports (item 1.80)?"
+      ],
+      [
+        "R1-0081",
+        "Who approves physical security of laptops (item 1.81)?"
+      ],
+      [
+        "R1-0082",
+        "Are records kept for encryption of remote access (item 1.82)?"
+      ],
+      [
+        "R1-0083",
+        "How often do you review patching of third-party connections (item 1.83)?"
+      ],
+      [
+        "R1-0084",
+        "Describe the controls for encryption of production databases (item 1.84)?"
+      ],
+      [
+        "R1-0085",
+        "Is there a documented process for incident response of privileged accounts (item 1.85)?"
+      ],
+      [
+        "R1-0086",
+        "Describe the controls for change management of mobile devices (item 1.86)?"
+      ],
+      [
+        "R1-0087",
+        "Describe the controls for network segmentation of production databases (item 1.87)?"
+      ],
+      [
+        "R1-0088",
+        "How often do you review physical security of laptops (item 1.88)?"
+      ],
+      [
+        "R1-0089",
+        "Who approves supplier risk of service accounts (item 1.89)?"
+      ],
+      [
+        "R1-0090",
+        "Is there a documented process for network segmentation of production databases (item 1.90)?"
+      ],
+      [
+        "R1-0091",
+        "How often do you review change management of source code repositories (item 1.91)?"
+      ],
+      [
+        "R1-0092",
+        "Provide evidence of network segmentation of production databases (item 1.92)?"
+      ],
+      [
+        "R1-0093",
+        "Describe the controls for logging of privileged accounts (item 1.93)?"
+      ],
+      [
+        "R1-0094",
+        "Confirm the owner of backup of privileged accounts (item 1.94)?"
+      ],
+      [
+        "R1-0095",
+        "Do you monitor patching of customer data exports (item 1.95)?"
+      ],
+      [
+        "R1-0096",
+        "Do you monitor change management of mobile devices (item 1.96)?"
+      ],
+      [
+        "R1-0097",
+        "How often do you review network segmentation of privileged accounts (item 1.97)?"
+      ],
+      [
+        "R1-0098",
+        "Who approves physical security of production databases (item 1.98)?"
+      ],
+      [
+        "R1-0099",
+        "Describe the controls for backup of production databases (item 1.99)?"
+      ],
+      [
+        "R1-0100",
+        "Confirm the owner of logging of production databases (item 1.100)?"
+      ],
+      [
+        "R1-0101",
+        "Who approves training of laptops (item 1.101)?"
+      ],
+      [
+        "R1-0102",
+        "Is there a documented process for encryption of service accounts (item 1.102)?"
+      ],
+      [
+        "R1-0103",
+        "How often do you review logging of third-party connections (item 1.103)?"
+      ],
+      [
+        "R1-0104",
+        "Provide evidence of supplier risk of cloud subscriptions (item 1.104)?"
+      ],
+      [
+        "R1-0105",
+        "Is there a documented process for asset inventory of mobile devices (item 1.105)?"
+      ],
+      [
+        "R1-0106",
+        "How often do you review change management of laptops (item 1.106)?"
+      ],
+      [
+        "R1-0107",
+        "Do you monitor asset inventory of source code repositories (item 1.107)?"
+      ],
+      [
+        "R1-0108",
+        "Who approves patching of laptops (item 1.108)?"
+      ],
+      [
+        "R1-0109",
+        "Do you monitor change management of customer data exports (item 1.109)?"
+      ],
+      [
+        "R1-0110",
+        "Are records kept for logging of third-party connections (item 1.110)?"
+      ],
+      [
+        "R1-0111",
+        "Provide evidence of physical security of customer data exports (item 1.111)?"
+      ],
+      [
+        "R1-0112",
+        "Provide evidence of physical security of source code repositories (item 1.112)?"
+      ],
+      [
+        "R1-0113",
+        "Describe the controls for asset inventory of customer data exports (item 1.113)?"
+      ],
+      [
+        "R1-0114",
+        "Describe the controls for patching of service accounts (item 1.114)?"
+      ],
+      [
+        "R1-0115",
+        "Who approves supplier risk of privileged accounts (item 1.115)?"
+      ],
+      [
+        "R1-0116",
+        "Describe the controls for incident response of production databases (item 1.116)?"
+      ],
+      [
+        "R1-0117",
+        "Are records kept for encryption of production databases (item 1.117)?"
+      ],
+      [
+        "R1-0118",
+        "How often do you review patching of production databases (item 1.118)?"
+      ],
+      [
+        "R1-0119",
+        "Are records kept for patching of privileged accounts (item 1.119)?"
+      ],
+      [
+        "R1-0120",
+        "Provide evidence of network segmentation of third-party connections (item 1.120)?"
+      ],
+      [
+        "R1-0121",
+        "Do you monitor network segmentation of mobile devices (item 1.121)?"
+      ],
+      [
+        "R1-0122",
+        "Confirm the owner of asset inventory of customer data exports (item 1.122)?"
+      ],
+      [
+        "R1-0123",
+        "How often do you review access control of third-party connections (item 1.123)?"
+      ],
+      [
+        "R1-0124",
+        "Confirm the owner of supplier risk of customer data exports (item 1.124)?"
+      ],
+      [
+        "R1-0125",
+        "Who approves incident response of laptops (item 1.125)?"
+      ],
+      [
+        "R1-0126",
+        "Are records kept for logging of privileged accounts (item 1.126)?"
+      ],
+      [
+        "R1-0127",
+        "Are records kept for training of customer data exports (item 1.127)?"
+      ],
+      [
+        "R1-0128",
+        "Describe the controls for change management of source code repositories (item 1.128)?"
+      ],
+      [
+        "R1-0129",
+        "Do you monitor training of source code repositories (item 1.129)?"
+      ],
+      [
+        "R1-0130",
+        "Is there a documented process for network segmentation of production databases (item 1.130)?"
+      ],
+      [
+        "R1-0131",
+        "Do you monitor access control of remote access (item 1.131)?"
+      ],
+      [
+        "R1-0132",
+        "Provide evidence of logging of third-party connections (item 1.132)?"
+      ],
+      [
+        "R1-0133",
+        "Provide evidence of backup of service accounts (item 1.133)?"
+      ],
+      [
+        "R1-0134",
+        "How often do you review supplier risk of service accounts (item 1.134)?"
+      ],
+      [
+        "R1-0135",
+        "Is there a documented process for change management of service accounts (item 1.135)?"
+      ],
+      [
+        "R1-0136",
+        "Provide evidence of encryption of customer data exports (item 1.136)?"
+      ],
+      [
+        "R1-0137",
+        "How often do you review supplier risk of service accounts (item 1.137)?"
+      ],
+      [
+        "R1-0138",
+        "Who approves physical security of service accounts (item 1.138)?"
+      ],
+      [
+        "R1-0139",
+        "Do you monitor patching of remote access (item 1.139)?"
+      ],
+      [
+        "R1-0140",
+        "How often do you review network segmentation of laptops (item 1.140)?"
+      ],
+      [
+        "R1-0141",
+        "Confirm the owner of backup of production databases (item 1.141)?"
+      ],
+      [
+        "R1-0142",
+        "Is there a documented process for change management of source code repositories (item 1.142)?"
+      ],
+      [
+        "R1-0143",
+        "Is there a documented process for backup of mobile devices (item 1.143)?"
+      ],
+      [
+        "R1-0144",
+        "Confirm the owner of encryption of mobile devices (item 1.144)?"
+      ],
+      [
+        "R1-0145",
+        "How often do you review incident response of third-party connections (item 1.145)?"
+      ],
+      [
+        "R1-0146",
+        "Is there a documented process for training of privileged accounts (item 1.146)?"
+      ],
+      [
+        "R1-0147",
+        "Do you monitor training of third-party connections (item 1.147)?"
+      ],
+      [
+        "R1-0148",
+        "Provide evidence of patching of customer data exports (item 1.148)?"
+      ],
+      [
+        "R1-0149",
+        "Who approves supplier risk of cloud subscriptions (item 1.149)?"
+      ],
+      [
+        "R1-0150",
+        "Confirm the owner of change management of mobile devices (item 1.150)?"
+      ],
+      [
+        "R1-0151",
+        "Is there a documented process for physical security of mobile devices (item 1.151)?"
+      ],
+      [
+        "R1-0152",
+        "Who approves access control of laptops (item 1.152)?"
+      ],
+      [
+        "R1-0153",
+        "Is there a documented process for physical security of mobile devices (item 1.153)?"
+      ],
+      [
+        "R1-0154",
+        "Are records kept for encryption of source code repositories (item 1.154)?"
+      ],
+      [
+        "R1-0155",
+        "Describe the controls for network segmentation of customer data exports (item 1.155)?"
+      ],
+      [
+        "R1-0156",
+        "Are records kept for logging of third-party connections (item 1.156)?"
+      ],
+      [
+        "R1-0157",
+        "Do you monitor logging of cloud subscriptions (item 1.157)?"
+      ],
+      [
+        "R1-0158",
+        "Who approves network segmentation of production databases (item 1.158)?"
+      ],
+      [
+        "R1-0159",
+        "Confirm the owner of logging of mobile devices (item 1.159)?"
+      ],
+      [
+        "R1-0160",
+        "How often do you review access control of laptops (item 1.160)?"
+      ],
+      [
+        "R1-0161",
+        "Provide evidence of incident response of privileged accounts (item 1.161)?"
+      ],
+      [
+        "R1-0162",
+        "Do you monitor training of customer data exports (item 1.162)?"
+      ],
+      [
+        "R1-0163",
+        "Provide evidence of change management of customer data exports (item 1.163)?"
+      ],
+      [
+        "R1-0164",
+        "Do you monitor encryption of cloud subscriptions (item 1.164)?"
+      ],
+      [
+        "R1-0165",
+        "Who approves backup of third-party connections (item 1.165)?"
+      ],
+      [
+        "R1-0166",
+        "Confirm the owner of backup of privileged accounts (item 1.166)?"
+      ],
+      [
+        "R1-0167",
+        "Describe the controls for encryption of remote access (item 1.167)?"
+      ],
+      [
+        "R1-0168",
+        "Are records kept for physical security of remote access (item 1.168)?"
+      ],
+      [
+        "R1-0169",
+        "Confirm the owner of logging of production databases (item 1.169)?"
+      ],
+      [
+        "R1-0170",
+        "Confirm the owner of supplier risk of third-party connections (item 1.170)?"
+      ],
+      [
+        "R1-0171",
+        "Provide evidence of access control of source code repositories (item 1.171)?"
+      ],
+      [
+        "R1-0172",
+        "Do you monitor supplier risk of laptops (item 1.172)?"
+      ],
+      [
+        "R1-0173",
+        "Provide evidence of supplier risk of third-party connections (item 1.173)?"
+      ],
+      [
+        "R1-0174",
+        "Is there a documented process for patching of service accounts (item 1.174)?"
+      ],
+      [
+        "R1-0175",
+        "How often do you review physical security of remote access (item 1.175)?"
+      ],
+      [
+        "R1-0176",
+        "How often do you review supplier risk of service accounts (item 1.176)?"
+      ],
+      [
+        "R1-0177",
+        "Do you monitor change management of privileged accounts (item 1.177)?"
+      ],
+      [
+        "R1-0178",
+        "Confirm the owner of incident response of laptops (item 1.178)?"
+      ],
+      [
+        "R1-0179",
+        "Do you monitor supplier risk of remote access (item 1.179)?"
+      ],
+      [
+        "R1-0180",
+        "Provide evidence of asset inventory of laptops (item 1.180)?"
+      ],
+      [
+        "R1-0181",
+        "Is there a documented process for access control of source code repositories (item 1.181)?"
+      ],
+      [
+        "R1-0182",
+        "Do you monitor encryption of customer data exports (item 1.182)?"
+      ],
+      [
+        "R1-0183",
+        "Confirm the owner of encryption of production databases (item 1.183)?"
+      ],
+      [
+        "R1-0184",
+        "Do you monitor patching of privileged accounts (item 1.184)?"
+      ],
+      [
+        "R1-0185",
+        "How often do you review change management of remote access (item 1.185)?"
+      ],
+      [
+        "R1-0186",
+        "How often do you review supplier risk of remote access (item 1.186)?"
+      ],
+      [
+        "R1-0187",
+        "Do you monitor physical security of privileged accounts (item 1.187)?"
+      ],
+      [
+        "R1-0188",
+        "Provide evidence of logging of mobile devices (item 1.188)?"
+      ],
+      [
+        "R1-0189",
+        "Provide evidence of backup of source code repositories (item 1.189)?"
+      ],
+      [
+        "R1-0190",
+        "Provide evidence of change management of production databases (item 1.190)?"
+      ],
+      [
+        "R1-0191",
+        "Describe the controls for incident response of privileged accounts (item 1.191)?"
+      ],
+      [
+        "R1-0192",
+        "Is there a documented process for encryption of laptops (item 1.192)?"
+      ],
+      [
+        "R1-0193",
+        "Describe the controls for supplier risk of source code repositories (item 1.193)?"
+      ],
+      [
+        "R1-0194",
+        "Provide evidence of physical security of source code repositories (item 1.194)?"
+      ],
+      [
+        "R1-0195",
+        "Describe the controls for network segmentation of cloud subscriptions (item 1.195)?"
+      ],
+      [
+        "R1-0196",
+        "Is there a documented process for backup of privileged accounts (item 1.196)?"
+      ],
+      [
+        "R1-0197",
+        "Do you monitor logging of production databases (item 1.197)?"
+      ],
+      [
+        "R1-0198",
+        "Do you monitor physical security of cloud subscriptions (item 1.198)?"
+      ],
+      [
+        "R1-0199",
+        "Do you monitor change management of remote access (item 1.199)?"
+      ],
+      [
+        "R1-0200",
+        "Confirm the owner of change management of service accounts (item 1.200)?"
+      ],
+      [
+        "R1-0201",
+        "Describe the controls for change management of mobile devices (item 1.201)?"
+      ],
+      [
+        "R1-0202",
+        "Are records kept for training of mobile devices (item 1.202)?"
+      ],
+      [
+        "R1-0203",
+        "Describe the controls for incident response of privileged accounts (item 1.203)?"
+      ],
+      [
+        "R1-0204",
+        "How often do you review change management of cloud subscriptions (item 1.204)?"
+      ],
+      [
+        "R1-0205",
+        "Describe the controls for backup of source code repositories (item 1.205)?"
+      ],
+      [
+        "R1-0206",
+        "Do you monitor encryption of laptops (item 1.206)?"
+      ],
+      [
+        "R1-0207",
+        "Do you monitor backup of service accounts (item 1.207)?"
+      ],
+      [
+        "R1-0208",
+        "How often do you review change management of laptops (item 1.208)?"
+      ],
+      [
+        "R1-0209",
+        "Are records kept for physical security of mobile devices (item 1.209)?"
+      ],
+      [
+        "R1-0210",
+        "Are records kept for access control of laptops (item 1.210)?"
+      ],
+      [
+        "R1-0211",
+        "Describe the controls for encryption of remote access (item 1.211)?"
+      ],
+      [
+        "R1-0212",
+        "Do you monitor change management of cloud subscriptions (item 1.212)?"
+      ],
+      [
+        "R1-0213",
+        "Do you monitor supplier risk of cloud subscriptions (item 1.213)?"
+      ],
+      [
+        "R1-0214",
+        "Provide evidence of training of service accounts (item 1.214)?"
+      ],
+      [
+        "R1-0215",
+        "How often do you review training of remote access (item 1.215)?"
+      ],
+      [
+        "R1-0216",
+        "Is there a documented process for access control of source code repositories (item 1.216)?"
+      ],
+      [
+        "R1-0217",
+        "Provide evidence of supplier risk of customer data exports (item 1.217)?"
+      ],
+      [
+        "R1-0218",
+        "Confirm the owner of access control of remote access (item 1.218)?"
+      ],
+      [
+        "R1-0219",
+        "Is there a documented process for patching of third-party connections (item 1.219)?"
+      ],
+      [
+        "R1-0220",
+        "Do you monitor supplier risk of laptops (item 1.220)?"
+      ],
+      [
+        "R1-0221",
+        "Describe the controls for physical security of cloud subscriptions (item 1.221)?"
+      ],
+      [
+        "R1-0222",
+        "Provide evidence of supplier risk of cloud subscriptions (item 1.222)?"
+      ],
+      [
+        "R1-0223",
+        "How often do you review access control of privileged accounts (item 1.223)?"
+      ],
+      [
+        "R1-0224",
+        "Describe the controls for asset inventory of remote access (item 1.224)?"
+      ],
+      [
+        "R1-0225",
+        "Is there a documented process for backup of source code repositories (item 1.225)?"
+      ],
+      [
+        "R1-0226",
+        "Are records kept for supplier risk of cloud subscriptions (item 1.226)?"
+      ],
+      [
+        "R1-0227",
+        "How often do you review physical security of production databases (item 1.227)?"
+      ],
+      [
+        "R1-0228",
+        "Provide evidence of backup of third-party connections (item 1.228)?"
+      ],
+      [
+        "R1-0229",
+        "How often do you review asset inventory of mobile devices (item 1.229)?"
+      ],
+      [
+        "R1-0230",
+        "Is there a documented process for training of service accounts (item 1.230)?"
+      ],
+      [
+        "R1-0231",
+        "How often do you review change management of third-party connections (item 1.231)?"
+      ],
+      [
+        "R1-0232",
+        "Do you monitor incident response of laptops (item 1.232)?"
+      ],
+      [
+        "R1-0233",
+        "Is there a documented process for encryption of third-party connections (item 1.233)?"
+      ],
+      [
+        "R1-0234",
+        "Provide evidence of physical security of mobile devices (item 1.234)?"
+      ],
+      [
+        "R1-0235",
+        "Who approves logging of remote access (item 1.235)?"
+      ],
+      [
+        "R1-0236",
+        "Is there a documented process for access control of customer data exports (item 1.236)?"
+      ],
+      [
+        "R1-0237",
+        "Who approves training of remote access (item 1.237)?"
+      ],
+      [
+        "R1-0238",
+        "Describe the controls for training of production databases (item 1.238)?"
+      ],
+      [
+        "R1-0239",
+        "Describe the controls for network segmentation of remote access (item 1.239)?"
+      ],
+      [
+        "R1-0240",
+        "Are records kept for supplier risk of mobile devices (item 1.240)?"
+      ],
+      [
+        "R1-0241",
+        "Confirm the owner of incident response of source code repositories (item 1.241)?"
+      ],
+      [
+        "R1-0242",
+        "Describe the controls for logging of laptops (item 1.242)?"
+      ],
+      [
+        "R1-0243",
+        "Are records kept for backup of cloud subscriptions (item 1.243)?"
+      ],
+      [
+        "R1-0244",
+        "Who approves access control of laptops (item 1.244)?"
+      ],
+      [
+        "R1-0245",
+        "Provide evidence of access control of mobile devices (item 1.245)?"
+      ],
+      [
+        "R1-0246",
+        "Is there a documented process for access control of mobile devices (item 1.246)?"
+      ],
+      [
+        "R1-0247",
+        "Confirm the owner of training of laptops (item 1.247)?"
+      ],
+      [
+        "R1-0248",
+        "Describe the controls for change management of cloud subscriptions (item 1.248)?"
+      ],
+      [
+        "R1-0249",
+        "Is there a documented process for network segmentation of laptops (item 1.249)?"
+      ],
+      [
+        "R1-0250",
+        "Describe the controls for encryption of production databases (item 1.250)?"
+      ],
+      [
+        "R1-0251",
+        "Are records kept for asset inventory of mobile devices (item 1.251)?"
+      ],
+      [
+        "R1-0252",
+        "Describe the controls for asset inventory of production databases (item 1.252)?"
+      ],
+      [
+        "R1-0253",
+        "How often do you review change management of service accounts (item 1.253)?"
+      ],
+      [
+        "R1-0254",
+        "Is there a documented process for backup of laptops (item 1.254)?"
+      ],
+      [
+        "R1-0255",
+        "Describe the controls for physical security of customer data exports (item 1.255)?"
+      ],
+      [
+        "R1-0256",
+        "Who approves asset inventory of production databases (item 1.256)?"
+      ],
+      [
+        "R1-0257",
+        "Are records kept for incident response of production databases (item 1.257)?"
+      ],
+      [
+        "R1-0258",
+        "How often do you review asset inventory of laptops (item 1.258)?"
+      ],
+      [
+        "R1-0259",
+        "Who approves change management of mobile devices (item 1.259)?"
+      ],
+      [
+        "R1-0260",
+        "Confirm the owner of backup of service accounts (item 1.260)?"
+      ],
+      [
+        "R1-0261",
+        "Confirm the owner of change management of privileged accounts (item 1.261)?"
+      ],
+      [
+        "R1-0262",
+        "How often do you review training of production databases (item 1.262)?"
+      ],
+      [
+        "R1-0263",
+        "Describe the controls for network segmentation of production databases (item 1.263)?"
+      ],
+      [
+        "R1-0264",
+        "Do you monitor patching of service accounts (item 1.264)?"
+      ],
+      [
+        "R1-0265",
+        "Is there a documented process for logging of production databases (item 1.265)?"
+      ],
+      [
+        "R1-0266",
+        "Provide evidence of backup of mobile devices (item 1.266)?"
+      ],
+      [
+        "R1-0267",
+        "Describe the controls for supplier risk of source code repositories (item 1.267)?"
+      ],
+      [
+        "R1-0268",
+        "Confirm the owner of encryption of service accounts (item 1.268)?"
+      ],
+      [
+        "R1-0269",
+        "Provide evidence of training of source code repositories (item 1.269)?"
+      ],
+      [
+        "R1-0270",
+        "Confirm the owner of change management of cloud subscriptions (item 1.270)?"
+      ],
+      [
+        "R1-0271",
+        "Provide evidence of change management of customer data exports (item 1.271)?"
+      ],
+      [
+        "R1-0272",
+        "Provide evidence of training of customer data exports (item 1.272)?"
+      ],
+      [
+        "R1-0273",
+        "Do you monitor physical security of privileged accounts (item 1.273)?"
+      ],
+      [
+        "R1-0274",
+        "Is there a documented process for physical security of production databases (item 1.274)?"
+      ],
+      [
+        "R1-0275",
+        "How often do you review network segmentation of service accounts (item 1.275)?"
+      ],
+      [
+        "R1-0276",
+        "Who approves training of privileged accounts (item 1.276)?"
+      ],
+      [
+        "R1-0277",
+        "Is there a documented process for backup of source code repositories (item 1.277)?"
+      ],
+      [
+        "R1-0278",
+        "Is there a documented process for encryption of privileged accounts (item 1.278)?"
+      ],
+      [
+        "R1-0279",
+        "Confirm the owner of patching of customer data exports (item 1.279)?"
+      ],
+      [
+        "R1-0280",
+        "Who approves training of cloud subscriptions (item 1.280)?"
+      ],
+      [
+        "R1-0281",
+        "Are records kept for change management of third-party connections (item 1.281)?"
+      ],
+      [
+        "R1-0282",
+        "Are records kept for training of mobile devices (item 1.282)?"
+      ],
+      [
+        "R1-0283",
+        "Do you monitor change management of customer data exports (item 1.283)?"
+      ],
+      [
+        "R1-0284",
+        "Confirm the owner of incident response of privileged accounts (item 1.284)?"
+      ],
+      [
+        "R1-0285",
+        "Do you monitor supplier risk of mobile devices (item 1.285)?"
+      ],
+      [
+        "R1-0286",
+        "Are records kept for supplier risk of customer data exports (item 1.286)?"
+      ],
+      [
+        "R1-0287",
+        "Who approves physical security of service accounts (item 1.287)?"
+      ],
+      [
+        "R1-0288",
+        "Are records kept for encryption of mobile devices (item 1.288)?"
+      ],
+      [
+        "R1-0289",
+        "Do you monitor network segmentation of privileged accounts (item 1.289)?"
+      ],
+      [
+        "R1-0290",
+        "Describe the controls for supplier risk of remote access (item 1.290)?"
+      ],
+      [
+        "R1-0291",
+        "Describe the controls for backup of production databases (item 1.291)?"
+      ],
+      [
+        "R1-0292",
+        "Confirm the owner of supplier risk of remote access (item 1.292)?"
+      ],
+      [
+        "R1-0293",
+        "How often do you review access control of privileged accounts (item 1.293)?"
+      ],
+      [
+        "R1-0294",
+        "Is there a documented process for training of service accounts (item 1.294)?"
+      ],
+      [
+        "R1-0295",
+        "Confirm the owner of logging of production databases (item 1.295)?"
+      ],
+      [
+        "R1-0296",
+        "Are records kept for training of privileged accounts (item 1.296)?"
+      ],
+      [
+        "R1-0297",
+        "Is there a documented process for training of mobile devices (item 1.297)?"
+      ],
+      [
+        "R1-0298",
+        "Who approves encryption of production databases (item 1.298)?"
+      ],
+      [
+        "R1-0299",
+        "Confirm the owner of training of laptops (item 1.299)?"
+      ],
+      [
+        "R1-0300",
+        "Who approves supplier risk of remote access (item 1.300)?"
+      ],
+      [
+        "R1-0301",
+        "Provide evidence of access control of customer data exports (item 1.301)?"
+      ],
+      [
+        "R1-0302",
+        "Who approves physical security of third-party connections (item 1.302)?"
+      ],
+      [
+        "R1-0303",
+        "Describe the controls for supplier risk of service accounts (item 1.303)?"
+      ],
+      [
+        "R1-0304",
+        "Do you monitor training of source code repositories (item 1.304)?"
+      ],
+      [
+        "R1-0305",
+        "How often do you review asset inventory of mobile devices (item 1.305)?"
+      ],
+      [
+        "R1-0306",
+        "Describe the controls for asset inventory of laptops (item 1.306)?"
+      ],
+      [
+        "R1-0307",
+        "Describe the controls for supplier risk of remote access (item 1.307)?"
+      ],
+      [
+        "R1-0308",
+        "Describe the controls for change management of service accounts (item 1.308)?"
+      ],
+      [
+        "R1-0309",
+        "Confirm the owner of backup of service accounts (item 1.309)?"
+      ],
+      [
+        "R1-0310",
+        "Confirm the owner of incident response of privileged accounts (item 1.310)?"
+      ],
+      [
+        "R1-0311",
+        "Who approves asset inventory of remote access (item 1.311)?"
+      ],
+      [
+        "R1-0312",
+        "Describe the controls for network segmentation of laptops (item 1.312)?"
+      ],
+      [
+        "R1-0313",
+        "Do you monitor logging of mobile devices (item 1.313)?"
+      ],
+      [
+        "R1-0314",
+        "Describe the controls for network segmentation of source code repositories (item 1.314)?"
+      ],
+      [
+        "R1-0315",
+        "Provide evidence of training of source code repositories (item 1.315)?"
+      ],
+      [
+        "R1-0316",
+        "Describe the controls for access control of customer data exports (item 1.316)?"
+      ],
+      [
+        "R1-0317",
+        "Describe the controls for backup of mobile devices (item 1.317)?"
+      ],
+      [
+        "R1-0318",
+        "Do you monitor access control of laptops (item 1.318)?"
+      ],
+      [
+        "R1-0319",
+        "Are records kept for encryption of remote access (item 1.319)?"
+      ],
+      [
+        "R1-0320",
+        "Describe the controls for backup of third-party connections (item 1.320)?"
+      ],
+      [
+        "R1-0321",
+        "Provide evidence of training of production databases (item 1.321)?"
+      ],
+      [
+        "R1-0322",
+        "How often do you review physical security of service accounts (item 1.322)?"
+      ],
+      [
+        "R1-0323",
+        "Who approves asset inventory of production databases (item 1.323)?"
+      ],
+      [
+        "R1-0324",
+        "Confirm the owner of training of laptops (item 1.324)?"
+      ],
+      [
+        "R1-0325",
+        "Describe the controls for incident response of third-party connections (item 1.325)?"
+      ],
+      [
+        "R1-0326",
+        "Describe the controls for network segmentation of third-party connections (item 1.326)?"
+      ],
+      [
+        "R1-0327",
+        "Confirm the owner of logging of service accounts (item 1.327)?"
+      ],
+      [
+        "R1-0328",
+        "Confirm the owner of patching of privileged accounts (item 1.328)?"
+      ],
+      [
+        "R1-0329",
+        "Confirm the owner of patching of production databases (item 1.329)?"
+      ],
+      [
+        "R1-0330",
+        "Do you monitor supplier risk of production databases (item 1.330)?"
+      ],
+      [
+        "R1-0331",
+        "Describe the controls for network segmentation of production databases (item 1.331)?"
+      ],
+      [
+        "R1-0332",
+        "Who approves network segmentation of production databases (item 1.332)?"
+      ],
+      [
+        "R1-0333",
+        "Provide evidence of access control of remote access (item 1.333)?"
+      ],
+      [
+        "R1-0334",
+        "Do you monitor network segmentation of source code repositories (item 1.334)?"
+      ],
+      [
+        "R1-0335",
+        "Provide evidence of backup of cloud subscriptions (item 1.335)?"
+      ],
+      [
+        "R1-0336",
+        "Describe the controls for change management of mobile devices (item 1.336)?"
+      ],
+      [
+        "R1-0337",
+        "Describe the controls for supplier risk of third-party connections (item 1.337)?"
+      ],
+      [
+        "R1-0338",
+        "How often do you review training of remote access (item 1.338)?"
+      ],
+      [
+        "R1-0339",
+        "Provide evidence of logging of production databases (item 1.339)?"
+      ],
+      [
+        "R1-0340",
+        "Who approves change management of source code repositories (item 1.340)?"
+      ],
+      [
+        "R1-0341",
+        "How often do you review change management of customer data exports (item 1.341)?"
+      ],
+      [
+        "R1-0342",
+        "How often do you review training of production databases (item 1.342)?"
+      ],
+      [
+        "R1-0343",
+        "Is there a documented process for backup of mobile devices (item 1.343)?"
+      ],
+      [
+        "R1-0344",
+        "How often do you review access control of production databases (item 1.344)?"
+      ],
+      [
+        "R1-0345",
+        "Describe the controls for encryption of remote access (item 1.345)?"
+      ],
+      [
+        "R1-0346",
+        "Provide evidence of patching of cloud subscriptions (item 1.346)?"
+      ],
+      [
+        "R1-0347",
+        "How often do you review physical security of source code repositories (item 1.347)?"
+      ],
+      [
+        "R1-0348",
+        "Do you monitor logging of customer data exports (item 1.348)?"
+      ],
+      [
+        "R1-0349",
+        "Describe the controls for incident response of production databases (item 1.349)?"
+      ],
+      [
+        "R1-0350",
+        "Do you monitor encryption of customer data exports (item 1.350)?"
+      ],
+      [
+        "R1-0351",
+        "Do you monitor access control of laptops (item 1.351)?"
+      ],
+      [
+        "R1-0352",
+        "Are records kept for supplier risk of cloud subscriptions (item 1.352)?"
+      ],
+      [
+        "R1-0353",
+        "Confirm the owner of backup of cloud subscriptions (item 1.353)?"
+      ],
+      [
+        "R1-0354",
+        "How often do you review patching of source code repositories (item 1.354)?"
+      ],
+      [
+        "R1-0355",
+        "Confirm the owner of physical security of source code repositories (item 1.355)?"
+      ],
+      [
+        "R1-0356",
+        "Is there a documented process for change management of third-party connections (item 1.356)?"
+      ],
+      [
+        "R1-0357",
+        "Provide evidence of asset inventory of customer data exports (item 1.357)?"
+      ],
+      [
+        "R1-0358",
+        "Are records kept for network segmentation of customer data exports (item 1.358)?"
+      ],
+      [
+        "R1-0359",
+        "Confirm the owner of encryption of laptops (item 1.359)?"
+      ],
+      [
+        "R1-0360",
+        "Describe the controls for network segmentation of third-party connections (item 1.360)?"
+      ],
+      [
+        "R1-0361",
+        "Who approves backup of production databases (item 1.361)?"
+      ],
+      [
+        "R1-0362",
+        "Who approves asset inventory of production databases (item 1.362)?"
+      ],
+      [
+        "R1-0363",
+        "Provide evidence of change management of production databases (item 1.363)?"
+      ],
+      [
+        "R1-0364",
+        "Who approves incident response of production databases (item 1.364)?"
+      ],
+      [
+        "R1-0365",
+        "How often do you review patching of third-party connections (item 1.365)?"
+      ],
+      [
+        "R1-0366",
+        "Confirm the owner of change management of customer data exports (item 1.366)?"
+      ],
+      [
+        "R1-0367",
+        "Are records kept for asset inventory of third-party connections (item 1.367)?"
+      ],
+      [
+        "R1-0368",
+        "Confirm the owner of patching of remote access (item 1.368)?"
+      ],
+      [
+        "R1-0369",
+        "Provide evidence of training of remote access (item 1.369)?"
+      ],
+      [
+        "R1-0370",
+        "Confirm the owner of access control of service accounts (item 1.370)?"
+      ],
+      [
+        "R1-0371",
+        "Are records kept for change management of laptops (item 1.371)?"
+      ],
+      [
+        "R1-0372",
+        "Confirm the owner of training of privileged accounts (item 1.372)?"
+      ],
+      [
+        "R1-0373",
+        "Who approves change management of third-party connections (item 1.373)?"
+      ],
+      [
+        "R1-0374",
+        "Who approves incident response of mobile devices (item 1.374)?"
+      ],
+      [
+        "R1-0375",
+        "Do you monitor patching of privileged accounts (item 1.375)?"
+      ],
+      [
+        "R1-0376",
+        "Confirm the owner of asset inventory of production databases (item 1.376)?"
+      ],
+      [
+        "R1-0377",
+        "Do you monitor access control of laptops (item 1.377)?"
+      ],
+      [
+        "R1-0378",
+        "Confirm the owner of access control of production databases (item 1.378)?"
+      ],
+      [
+        "R1-0379",
+        "Provide evidence of network segmentation of cloud subscriptions (item 1.379)?"
+      ],
+      [
+        "R1-0380",
+        "How often do you review backup of mobile devices (item 1.380)?"
+      ],
+      [
+        "R1-0381",
+        "Do you monitor encryption of remote access (item 1.381)?"
+      ],
+      [
+        "R1-0382",
+        "Confirm the owner of logging of remote access (item 1.382)?"
+      ],
+      [
+        "R1-0383",
+        "How often do you review supplier risk of production databases (item 1.383)?"
+      ],
+      [
+        "R1-0384",
+        "Do you monitor change management of customer data exports (item 1.384)?"
+      ],
+      [
+        "R1-0385",
+        "Provide evidence of change management of third-party connections (item 1.385)?"
+      ],
+      [
+        "R1-0386",
+        "Is there a documented process for supplier risk of source code repositories (item 1.386)?"
+      ],
+      [
+        "R1-0387",
+        "Provide evidence of incident response of third-party connections (item 1.387)?"
+      ],
+      [
+        "R1-0388",
+        "How often do you review physical security of third-party connections (item 1.388)?"
+      ],
+      [
+        "R1-0389",
+        "Provide evidence of logging of third-party connections (item 1.389)?"
+      ],
+      [
+        "R1-0390",
+        "Describe the controls for logging of remote access (item 1.390)?"
+      ],
+      [
+        "R1-0391",
+        "Do you monitor change management of third-party connections (item 1.391)?"
+      ],
+      [
+        "R1-0392",
+        "Is there a documented process for logging of third-party connections (item 1.392)?"
+      ],
+      [
+        "R1-0393",
+        "How often do you review logging of privileged accounts (item 1.393)?"
+      ],
+      [
+        "R1-0394",
+        "Provide evidence of encryption of privileged accounts (item 1.394)?"
+      ],
+      [
+        "R1-0395",
+        "Are records kept for change management of service accounts (item 1.395)?"
+      ],
+      [
+        "R1-0396",
+        "Are records kept for asset inventory of production databases (item 1.396)?"
+      ],
+      [
+        "R1-0397",
+        "Confirm the owner of patching of cloud subscriptions (item 1.397)?"
+      ],
+      [
+        "R1-0398",
+        "Confirm the owner of incident response of service accounts (item 1.398)?"
+      ],
+      [
+        "R1-0399",
+        "How often do you review patching of mobile devices (item 1.399)?"
+      ],
+      [
+        "R1-0400",
+        "Is there a documented process for incident response of laptops (item 1.400)?"
+      ],
+      [
+        "R2-0001",
+        "Is there a documented process for network segmentation of privileged accounts (item 2.1)?"
+      ],
+      [
+        "R2-0002",
+        "Provide evidence of incident response of remote access (item 2.2)?"
+      ],
+      [
+        "R2-0003",
+        "How often do you review training of cloud subscriptions (item 2.3)?"
+      ],
+      [
+        "R2-0004",
+        "How often do you review logging of third-party connections (item 2.4)?"
+      ],
+      [
+        "R2-0005",
+        "Are records kept for network segmentation of source code repositories (item 2.5)?"
+      ],
+      [
+        "R2-0006",
+        "Who approves supplier risk of remote access (item 2.6)?"
+      ],
+      [
+        "R2-0007",
+        "Who approves training of privileged accounts (item 2.7)?"
+      ],
+      [
+        "R2-0008",
+        "Confirm the owner of training of privileged accounts (item 2.8)?"
+      ],
+      [
+        "R2-0009",
+        "Are records kept for logging of remote access (item 2.9)?"
+      ],
+      [
+        "R2-0010",
+        "Describe the controls for change management of cloud subscriptions (item 2.10)?"
+      ],
+      [
+        "R2-0011",
+        "Do you monitor supplier risk of cloud subscriptions (item 2.11)?"
+      ],
+      [
+        "R2-0012",
+        "Describe the controls for physical security of cloud subscriptions (item 2.12)?"
+      ],
+      [
+        "R2-0013",
+        "Confirm the owner of backup of mobile devices (item 2.13)?"
+      ],
+      [
+        "R2-0014",
+        "How often do you review change management of service accounts (item 2.14)?"
+      ],
+      [
+        "R2-0015",
+        "Is there a documented process for patching of laptops (item 2.15)?"
+      ],
+      [
+        "R2-0016",
+        "Are records kept for training of customer data exports (item 2.16)?"
+      ],
+      [
+        "R2-0017",
+        "Confirm the owner of incident response of source code repositories (item 2.17)?"
+      ],
+      [
+        "R2-0018",
+        "Do you monitor physical security of laptops (item 2.18)?"
+      ],
+      [
+        "R2-0019",
+        "Describe the controls for physical security of remote access (item 2.19)?"
+      ],
+      [
+        "R2-0020",
+        "How often do you review physical security of mobile devices (item 2.20)?"
+      ],
+      [
+        "R2-0021",
+        "Describe the controls for patching of mobile devices (item 2.21)?"
+      ],
+      [
+        "R2-0022",
+        "Describe the controls for encryption of mobile devices (item 2.22)?"
+      ],
+      [
+        "R2-0023",
+        "Confirm the owner of backup of privileged accounts (item 2.23)?"
+      ],
+      [
+        "R2-0024",
+        "Provide evidence of patching of source code repositories (item 2.24)?"
+      ],
+      [
+        "R2-0025",
+        "Is there a documented process for training of third-party connections (item 2.25)?"
+      ],
+      [
+        "R2-0026",
+        "Describe the controls for change management of laptops (item 2.26)?"
+      ],
+      [
+        "R2-0027",
+        "Provide evidence of physical security of service accounts (item 2.27)?"
+      ],
+      [
+        "R2-0028",
+        "Describe the controls for physical security of laptops (item 2.28)?"
+      ],
+      [
+        "R2-0029",
+        "Provide evidence of change management of customer data exports (item 2.29)?"
+      ],
+      [
+        "R2-0030",
+        "Is there a documented process for physical security of privileged accounts (item 2.30)?"
+      ],
+      [
+        "R2-0031",
+        "Is there a documented process for backup of remote access (item 2.31)?"
+      ],
+      [
+        "R2-0032",
+        "Are records kept for training of remote access (item 2.32)?"
+      ],
+      [
+        "R2-0033",
+        "How often do you review logging of third-party connections (item 2.33)?"
+      ],
+      [
+        "R2-0034",
+        "Is there a documented process for patching of source code repositories (item 2.34)?"
+      ],
+      [
+        "R2-0035",
+        "Who approves change management of privileged accounts (item 2.35)?"
+      ],
+      [
+        "R2-0036",
+        "Provide evidence of backup of service accounts (item 2.36)?"
+      ],
+      [
+        "R2-0037",
+        "Are records kept for asset inventory of cloud subscriptions (item 2.37)?"
+      ],
+      [
+        "R2-0038",
+        "Provide evidence of physical security of source code repositories (item 2.38)?"
+      ],
+      [
+        "R2-0039",
+        "Confirm the owner of patching of production databases (item 2.39)?"
+      ],
+      [
+        "R2-0040",
+        "Do you monitor encryption of cloud subscriptions (item 2.40)?"
+      ],
+      [
+        "R2-0041",
+        "Do you monitor encryption of privileged accounts (item 2.41)?"
+      ],
+      [
+        "R2-0042",
+        "How often do you review patching of privileged accounts (item 2.42)?"
+      ],
+      [
+        "R2-0043",
+        "Confirm the owner of incident response of privileged accounts (item 2.43)?"
+      ],
+      [
+        "R2-0044",
+        "Are records kept for network segmentation of laptops (item 2.44)?"
+      ],
+      [
+        "R2-0045",
+        "Provide evidence of change management of customer data exports (item 2.45)?"
+      ],
+      [
+        "R2-0046",
+        "Do you monitor network segmentation of third-party connections (item 2.46)?"
+      ],
+      [
+        "R2-0047",
+        "Do you monitor encryption of remote access (item 2.47)?"
+      ],
+      [
+        "R2-0048",
+        "Do you monitor access control of privileged accounts (item 2.48)?"
+      ],
+      [
+        "R2-0049",
+        "Describe the controls for training of third-party connections (item 2.49)?"
+      ],
+      [
+        "R2-0050",
+        "How often do you review change management of third-party connections (item 2.50)?"
+      ],
+      [
+        "R2-0051",
+        "Are records kept for physical security of source code repositories (item 2.51)?"
+      ],
+      [
+        "R2-0052",
+        "Confirm the owner of supplier risk of service accounts (item 2.52)?"
+      ],
+      [
+        "R2-0053",
+        "Confirm the owner of asset inventory of mobile devices (item 2.53)?"
+      ],
+      [
+        "R2-0054",
+        "Describe the controls for patching of source code repositories (item 2.54)?"
+      ],
+      [
+        "R2-0055",
+        "Provide evidence of backup of cloud subscriptions (item 2.55)?"
+      ],
+      [
+        "R2-0056",
+        "Confirm the owner of supplier risk of remote access (item 2.56)?"
+      ],
+      [
+        "R2-0057",
+        "Provide evidence of network segmentation of privileged accounts (item 2.57)?"
+      ],
+      [
+        "R2-0058",
+        "Confirm the owner of physical security of service accounts (item 2.58)?"
+      ],
+      [
+        "R2-0059",
+        "Is there a documented process for supplier risk of cloud subscriptions (item 2.59)?"
+      ],
+      [
+        "R2-0060",
+        "Who approves change management of service accounts (item 2.60)?"
+      ],
+      [
+        "R2-0061",
+        "How often do you review access control of source code repositories (item 2.61)?"
+      ],
+      [
+        "R2-0062",
+        "Who approves patching of source code repositories (item 2.62)?"
+      ],
+      [
+        "R2-0063",
+        "Provide evidence of training of laptops (item 2.63)?"
+      ],
+      [
+        "R2-0064",
+        "Describe the controls for training of cloud subscriptions (item 2.64)?"
+      ],
+      [
+        "R2-0065",
+        "Is there a documented process for training of privileged accounts (item 2.65)?"
+      ],
+      [
+        "R2-0066",
+        "Do you monitor incident response of service accounts (item 2.66)?"
+      ],
+      [
+        "R2-0067",
+        "Who approves supplier risk of service accounts (item 2.67)?"
+      ],
+      [
+        "R2-0068",
+        "Do you monitor incident response of customer data exports (item 2.68)?"
+      ],
+      [
+        "R2-0069",
+        "Is there a documented process for incident response of service accounts (item 2.69)?"
+      ],
+      [
+        "R2-0070",
+        "Do you monitor encryption of cloud subscriptions (item 2.70)?"
+      ],
+      [
+        "R2-0071",
+        "Describe the controls for change management of source code repositories (item 2.71)?"
+      ],
+      [
+        "R2-0072",
+        "Do you monitor physical security of customer data exports (item 2.72)?"
+      ],
+      [
+        "R2-0073",
+        "Do you monitor patching of remote access (item 2.73)?"
+      ],
+      [
+        "R2-0074",
+        "Is there a documented process for access control of cloud subscriptions (item 2.74)?"
+      ],
+      [
+        "R2-0075",
+        "Who approves incident response of source code repositories (item 2.75)?"
+      ],
+      [
+        "R2-0076",
+        "Describe the controls for backup of customer data exports (item 2.76)?"
+      ],
+      [
+        "R2-0077",
+        "Are records kept for encryption of source code repositories (item 2.77)?"
+      ],
+      [
+        "R2-0078",
+        "Describe the controls for change management of laptops (item 2.78)?"
+      ],
+      [
+        "R2-0079",
+        "Who approves access control of remote access (item 2.79)?"
+      ],
+      [
+        "R2-0080",
+        "Provide evidence of network segmentation of service accounts (item 2.80)?"
+      ],
+      [
+        "R2-0081",
+        "Provide evidence of asset inventory of third-party connections (item 2.81)?"
+      ],
+      [
+        "R2-0082",
+        "Do you monitor change management of service accounts (item 2.82)?"
+      ],
+      [
+        "R2-0083",
+        "Are records kept for network segmentation of remote access (item 2.83)?"
+      ],
+      [
+        "R2-0084",
+        "Describe the controls for backup of service accounts (item 2.84)?"
+      ],
+      [
+        "R2-0085",
+        "Are records kept for incident response of remote access (item 2.85)?"
+      ],
+      [
+        "R2-0086",
+        "Describe the controls for encryption of third-party connections (item 2.86)?"
+      ],
+      [
+        "R2-0087",
+        "Is there a documented process for training of privileged accounts (item 2.87)?"
+      ],
+      [
+        "R2-0088",
+        "Who approves backup of service accounts (item 2.88)?"
+      ],
+      [
+        "R2-0089",
+        "Provide evidence of asset inventory of customer data exports (item 2.89)?"
+      ],
+      [
+        "R2-0090",
+        "Are records kept for training of service accounts (item 2.90)?"
+      ],
+      [
+        "R2-0091",
+        "Is there a documented process for supplier risk of privileged accounts (item 2.91)?"
+      ],
+      [
+        "R2-0092",
+        "How often do you review patching of production databases (item 2.92)?"
+      ],
+      [
+        "R2-0093",
+        "How often do you review incident response of service accounts (item 2.93)?"
+      ],
+      [
+        "R2-0094",
+        "Who approves change management of cloud subscriptions (item 2.94)?"
+      ],
+      [
+        "R2-0095",
+        "Describe the controls for physical security of remote access (item 2.95)?"
+      ],
+      [
+        "R2-0096",
+        "Who approves asset inventory of service accounts (item 2.96)?"
+      ],
+      [
+        "R2-0097",
+        "Do you monitor logging of source code repositories (item 2.97)?"
+      ],
+      [
+        "R2-0098",
+        "How often do you review access control of source code repositories (item 2.98)?"
+      ],
+      [
+        "R2-0099",
+        "Describe the controls for training of mobile devices (item 2.99)?"
+      ],
+      [
+        "R2-0100",
+        "Are records kept for physical security of mobile devices (item 2.100)?"
+      ],
+      [
+        "R2-0101",
+        "Are records kept for access control of service accounts (item 2.101)?"
+      ],
+      [
+        "R2-0102",
+        "Is there a documented process for access control of service accounts (item 2.102)?"
+      ],
+      [
+        "R2-0103",
+        "Who approves network segmentation of service accounts (item 2.103)?"
+      ],
+      [
+        "R2-0104",
+        "Is there a documented process for patching of source code repositories (item 2.104)?"
+      ],
+      [
+        "R2-0105",
+        "Do you monitor asset inventory of customer data exports (item 2.105)?"
+      ],
+      [
+        "R2-0106",
+        "Who approves patching of laptops (item 2.106)?"
+      ],
+      [
+        "R2-0107",
+        "Describe the controls for logging of third-party connections (item 2.107)?"
+      ],
+      [
+        "R2-0108",
+        "Is there a documented process for encryption of laptops (item 2.108)?"
+      ],
+      [
+        "R2-0109",
+        "Who approves encryption of laptops (item 2.109)?"
+      ],
+      [
+        "R2-0110",
+        "How often do you review asset inventory of privileged accounts (item 2.110)?"
+      ],
+      [
+        "R2-0111",
+        "Describe the controls for backup of laptops (item 2.111)?"
+      ],
+      [
+        "R2-0112",
+        "Describe the controls for supplier risk of laptops (item 2.112)?"
+      ],
+      [
+        "R2-0113",
+        "Describe the controls for training of privileged accounts (item 2.113)?"
+      ],
+      [
+        "R2-0114",
+        "Who approves logging of source code repositories (item 2.114)?"
+      ],
+      [
+        "R2-0115",
+        "Confirm the owner of encryption of privileged accounts (item 2.115)?"
+      ],
+      [
+        "R2-0116",
+        "Describe the controls for network segmentation of mobile devices (item 2.116)?"
+      ],
+      [
+        "R2-0117",
+        "Are records kept for backup of source code repositories (item 2.117)?"
+      ],
+      [
+        "R2-0118",
+        "Describe the controls for asset inventory of customer data exports (item 2.118)?"
+      ],
+      [
+        "R2-0119",
+        "Confirm the owner of change management of third-party connections (item 2.119)?"
+      ],
+      [
+        "R2-0120",
+        "Who approves training of third-party connections (item 2.120)?"
+      ],
+      [
+        "R2-0121",
+        "How often do you review change management of source code repositories (item 2.121)?"
+      ],
+      [
+        "R2-0122",
+        "Provide evidence of physical security of customer data exports (item 2.122)?"
+      ],
+      [
+        "R2-0123",
+        "How often do you review incident response of third-party connections (item 2.123)?"
+      ],
+      [
+        "R2-0124",
+        "Confirm the owner of network segmentation of cloud subscriptions (item 2.124)?"
+      ],
+      [
+        "R2-0125",
+        "Who approves network segmentation of production databases (item 2.125)?"
+      ],
+      [
+        "R2-0126",
+        "Confirm the owner of backup of customer data exports (item 2.126)?"
+      ],
+      [
+        "R2-0127",
+        "Who approves patching of cloud subscriptions (item 2.127)?"
+      ],
+      [
+        "R2-0128",
+        "Is there a documented process for training of remote access (item 2.128)?"
+      ],
+      [
+        "R2-0129",
+        "Do you monitor access control of production databases (item 2.129)?"
+      ],
+      [
+        "R2-0130",
+        "Are records kept for asset inventory of production databases (item 2.130)?"
+      ],
+      [
+        "R2-0131",
+        "How often do you review access control of production databases (item 2.131)?"
+      ],
+      [
+        "R2-0132",
+        "Describe the controls for change management of source code repositories (item 2.132)?"
+      ],
+      [
+        "R2-0133",
+        "Confirm the owner of network segmentation of customer data exports (item 2.133)?"
+      ],
+      [
+        "R2-0134",
+        "Describe the controls for backup of mobile devices (item 2.134)?"
+      ],
+      [
+        "R2-0135",
+        "Confirm the owner of change management of service accounts (item 2.135)?"
+      ],
+      [
+        "R2-0136",
+        "Are records kept for backup of source code repositories (item 2.136)?"
+      ],
+      [
+        "R2-0137",
+        "Confirm the owner of backup of cloud subscriptions (item 2.137)?"
+      ],
+      [
+        "R2-0138",
+        "Do you monitor physical security of customer data exports (item 2.138)?"
+      ],
+      [
+        "R2-0139",
+        "How often do you review supplier risk of cloud subscriptions (item 2.139)?"
+      ],
+      [
+        "R2-0140",
+        "Do you monitor supplier risk of customer data exports (item 2.140)?"
+      ],
+      [
+        "R2-0141",
+        "Who approves asset inventory of cloud subscriptions (item 2.141)?"
+      ],
+      [
+        "R2-0142",
+        "Is there a documented process for change management of laptops (item 2.142)?"
+      ],
+      [
+        "R2-0143",
+        "Provide evidence of asset inventory of remote access (item 2.143)?"
+      ],
+      [
+        "R2-0144",
+        "Describe the controls for logging of customer data exports (item 2.144)?"
+      ],
+      [
+        "R2-0145",
+        "How often do you review training of production databases (item 2.145)?"
+      ],
+      [
+        "R2-0146",
+        "Confirm the owner of backup of laptops (item 2.146)?"
+      ],
+      [
+        "R2-0147",
+        "Who approves backup of mobile devices (item 2.147)?"
+      ],
+      [
+        "R2-0148",
+        "Do you monitor asset inventory of cloud subscriptions (item 2.148)?"
+      ],
+      [
+        "R2-0149",
+        "Describe the controls for asset inventory of service accounts (item 2.149)?"
+      ],
+      [
+        "R2-0150",
+        "Is there a documented process for encryption of source code repositories (item 2.150)?"
+      ],
+      [
+        "R2-0151",
+        "Do you monitor asset inventory of laptops (item 2.151)?"
+      ],
+      [
+        "R2-0152",
+        "Confirm the owner of supplier risk of third-party connections (item 2.152)?"
+      ],
+      [
+        "R2-0153",
+        "How often do you review network segmentation of cloud subscriptions (item 2.153)?"
+      ],
+      [
+        "R2-0154",
+        "Are records kept for change management of laptops (item 2.154)?"
+      ],
+      [
+        "R2-0155",
+        "Do you monitor physical security of customer data exports (item 2.155)?"
+      ],
+      [
+        "R2-0156",
+        "How often do you review patching of remote access (item 2.156)?"
+      ],
+      [
+        "R2-0157",
+        "Confirm the owner of change management of service accounts (item 2.157)?"
+      ],
+      [
+        "R2-0158",
+        "Provide evidence of access control of source code repositories (item 2.158)?"
+      ],
+      [
+        "R2-0159",
+        "How often do you review asset inventory of third-party connections (item 2.159)?"
+      ],
+      [
+        "R2-0160",
+        "Do you monitor encryption of production databases (item 2.160)?"
+      ],
+      [
+        "R2-0161",
+        "Do you monitor change management of customer data exports (item 2.161)?"
+      ],
+      [
+        "R2-0162",
+        "Is there a documented process for patching of mobile devices (item 2.162)?"
+      ],
+      [
+        "R2-0163",
+        "How often do you review logging of source code repositories (item 2.163)?"
+      ],
+      [
+        "R2-0164",
+        "Who approves training of privileged accounts (item 2.164)?"
+      ],
+      [
+        "R2-0165",
+        "Are records kept for training of privileged accounts (item 2.165)?"
+      ],
+      [
+        "R2-0166",
+        "Are records kept for change management of privileged accounts (item 2.166)?"
+      ],
+      [
+        "R2-0167",
+        "Is there a documented process for training of customer data exports (item 2.167)?"
+      ],
+      [
+        "R2-0168",
+        "Provide evidence of patching of customer data exports (item 2.168)?"
+      ],
+      [
+        "R2-0169",
+        "Do you monitor incident response of production databases (item 2.169)?"
+      ],
+      [
+        "R2-0170",
+        "Do you monitor patching of privileged accounts (item 2.170)?"
+      ],
+      [
+        "R2-0171",
+        "Confirm the owner of physical security of service accounts (item 2.171)?"
+      ],
+      [
+        "R2-0172",
+        "How often do you review network segmentation of cloud subscriptions (item 2.172)?"
+      ],
+      [
+        "R2-0173",
+        "Who approves change management of third-party connections (item 2.173)?"
+      ],
+      [
+        "R2-0174",
+        "How often do you review backup of service accounts (item 2.174)?"
+      ],
+      [
+        "R2-0175",
+        "Provide evidence of encryption of service accounts (item 2.175)?"
+      ],
+      [
+        "R2-0176",
+        "Who approves patching of laptops (item 2.176)?"
+      ],
+      [
+        "R2-0177",
+        "Describe the controls for change management of cloud subscriptions (item 2.177)?"
+      ],
+      [
+        "R2-0178",
+        "Is there a documented process for incident response of mobile devices (item 2.178)?"
+      ],
+      [
+        "R2-0179",
+        "Describe the controls for logging of privileged accounts (item 2.179)?"
+      ],
+      [
+        "R2-0180",
+        "Is there a documented process for backup of customer data exports (item 2.180)?"
+      ],
+      [
+        "R2-0181",
+        "Who approves backup of customer data exports (item 2.181)?"
+      ],
+      [
+        "R2-0182",
+        "Are records kept for incident response of third-party connections (item 2.182)?"
+      ],
+      [
+        "R2-0183",
+        "Confirm the owner of backup of cloud subscriptions (item 2.183)?"
+      ],
+      [
+        "R2-0184",
+        "Confirm the owner of supplier risk of customer data exports (item 2.184)?"
+      ],
+      [
+        "R2-0185",
+        "Describe the controls for logging of third-party connections (item 2.185)?"
+      ],
+      [
+        "R2-0186",
+        "Confirm the owner of network segmentation of remote access (item 2.186)?"
+      ],
+      [
+        "R2-0187",
+        "How often do you review supplier risk of remote access (item 2.187)?"
+      ],
+      [
+        "R2-0188",
+        "Describe the controls for supplier risk of production databases (item 2.188)?"
+      ],
+      [
+        "R2-0189",
+        "Are records kept for asset inventory of cloud subscriptions (item 2.189)?"
+      ],
+      [
+        "R2-0190",
+        "Are records kept for supplier risk of service accounts (item 2.190)?"
+      ],
+      [
+        "R2-0191",
+        "Who approves backup of customer data exports (item 2.191)?"
+      ],
+      [
+        "R2-0192",
+        "Is there a documented process for incident response of third-party connections (item 2.192)?"
+      ],
+      [
+        "R2-0193",
+        "Describe the controls for supplier risk of third-party connections (item 2.193)?"
+      ],
+      [
+        "R2-0194",
+        "How often do you review access control of third-party connections (item 2.194)?"
+      ],
+      [
+        "R2-0195",
+        "Who approves encryption of remote access (item 2.195)?"
+      ],
+      [
+        "R2-0196",
+        "Are records kept for network segmentation of customer data exports (item 2.196)?"
+      ],
+      [
+        "R2-0197",
+        "Are records kept for incident response of remote access (item 2.197)?"
+      ],
+      [
+        "R2-0198",
+        "Confirm the owner of patching of laptops (item 2.198)?"
+      ],
+      [
+        "R2-0199",
+        "Is there a documented process for incident response of production databases (item 2.199)?"
+      ],
+      [
+        "R2-0200",
+        "Confirm the owner of network segmentation of cloud subscriptions (item 2.200)?"
+      ],
+      [
+        "R2-0201",
+        "How often do you review patching of cloud subscriptions (item 2.201)?"
+      ],
+      [
+        "R2-0202",
+        "Provide evidence of asset inventory of remote access (item 2.202)?"
+      ],
+      [
+        "R2-0203",
+        "Is there a documented process for logging of laptops (item 2.203)?"
+      ],
+      [
+        "R2-0204",
+        "How often do you review network segmentation of privileged accounts (item 2.204)?"
+      ],
+      [
+        "R2-0205",
+        "Confirm the owner of training of cloud subscriptions (item 2.205)?"
+      ],
+      [
+        "R2-0206",
+        "Describe the controls for incident response of mobile devices (item 2.206)?"
+      ],
+      [
+        "R2-0207",
+        "Confirm the owner of logging of mobile devices (item 2.207)?"
+      ],
+      [
+        "R2-0208",
+        "Do you monitor training of mobile devices (item 2.208)?"
+      ],
+      [
+        "R2-0209",
+        "Describe the controls for patching of privileged accounts (item 2.209)?"
+      ],
+      [
+        "R2-0210",
+        "How often do you review training of privileged accounts (item 2.210)?"
+      ],
+      [
+        "R2-0211",
+        "Provide evidence of patching of third-party connections (item 2.211)?"
+      ],
+      [
+        "R2-0212",
+        "Who approves encryption of cloud subscriptions (item 2.212)?"
+      ],
+      [
+        "R2-0213",
+        "How often do you review training of privileged accounts (item 2.213)?"
+      ],
+      [
+        "R2-0214",
+        "Is there a documented process for patching of remote access (item 2.214)?"
+      ],
+      [
+        "R2-0215",
+        "Confirm the owner of supplier risk of third-party connections (item 2.215)?"
+      ],
+      [
+        "R2-0216",
+        "Confirm the owner of encryption of laptops (item 2.216)?"
+      ],
+      [
+        "R2-0217",
+        "How often do you review supplier risk of customer data exports (item 2.217)?"
+      ],
+      [
+        "R2-0218",
+        "How often do you review supplier risk of privileged accounts (item 2.218)?"
+      ],
+      [
+        "R2-0219",
+        "Who approves change management of service accounts (item 2.219)?"
+      ],
+      [
+        "R2-0220",
+        "Provide evidence of access control of privileged accounts (item 2.220)?"
+      ],
+      [
+        "R2-0221",
+        "Confirm the owner of patching of privileged accounts (item 2.221)?"
+      ],
+      [
+        "R2-0222",
+        "Who approves incident response of service accounts (item 2.222)?"
+      ],
+      [
+        "R2-0223",
+        "Confirm the owner of training of source code repositories (item 2.223)?"
+      ],
+      [
+        "R2-0224",
+        "Describe the controls for encryption of privileged accounts (item 2.224)?"
+      ],
+      [
+        "R2-0225",
+        "Is there a documented process for backup of privileged accounts (item 2.225)?"
+      ],
+      [
+        "R2-0226",
+        "Confirm the owner of backup of third-party connections (item 2.226)?"
+      ],
+      [
+        "R2-0227",
+        "Describe the controls for supplier risk of privileged accounts (item 2.227)?"
+      ],
+      [
+        "R2-0228",
+        "How often do you review encryption of mobile devices (item 2.228)?"
+      ],
+      [
+        "R2-0229",
+        "Are records kept for encryption of mobile devices (item 2.229)?"
+      ],
+      [
+        "R2-0230",
+        "Confirm the owner of encryption of source code repositories (item 2.230)?"
+      ],
+      [
+        "R2-0231",
+        "Do you monitor physical security of laptops (item 2.231)?"
+      ],
+      [
+        "R2-0232",
+        "Are records kept for patching of source code repositories (item 2.232)?"
+      ],
+      [
+        "R2-0233",
+        "Provide evidence of change management of production databases (item 2.233)?"
+      ],
+      [
+        "R2-0234",
+        "How often do you review patching of source code repositories (item 2.234)?"
+      ],
+      [
+        "R2-0235",
+        "How often do you review network segmentation of mobile devices (item 2.235)?"
+      ],
+      [
+        "R2-0236",
+        "Provide evidence of physical security of customer data exports (item 2.236)?"
+      ],
+      [
+        "R2-0237",
+        "Provide evidence of patching of service accounts (item 2.237)?"
+      ],
+      [
+        "R2-0238",
+        "Are records kept for supplier risk of production databases (item 2.238)?"
+      ],
+      [
+        "R2-0239",
+        "Provide evidence of asset inventory of third-party connections (item 2.239)?"
+      ],
+      [
+        "R2-0240",
+        "Describe the controls for training of production databases (item 2.240)?"
+      ],
+      [
+        "R2-0241",
+        "Is there a documented process for network segmentation of source code repositories (item 2.241)?"
+      ],
+      [
+        "R2-0242",
+        "Do you monitor change management of source code repositories (item 2.242)?"
+      ],
+      [
+        "R2-0243",
+        "Confirm the owner of asset inventory of production databases (item 2.243)?"
+      ],
+      [
+        "R2-0244",
+        "Are records kept for supplier risk of third-party connections (item 2.244)?"
+      ],
+      [
+        "R2-0245",
+        "Describe the controls for physical security of mobile devices (item 2.245)?"
+      ],
+      [
+        "R2-0246",
+        "Describe the controls for incident response of customer data exports (item 2.246)?"
+      ],
+      [
+        "R2-0247",
+        "Who approves change management of service accounts (item 2.247)?"
+      ],
+      [
+        "R2-0248",
+        "Are records kept for training of production databases (item 2.248)?"
+      ],
+      [
+        "R2-0249",
+        "Is there a documented process for logging of laptops (item 2.249)?"
+      ],
+      [
+        "R2-0250",
+        "Confirm the owner of network segmentation of source code repositories (item 2.250)?"
+      ],
+      [
+        "R2-0251",
+        "Do you monitor supplier risk of service accounts (item 2.251)?"
+      ],
+      [
+        "R2-0252",
+        "How often do you review patching of source code repositories (item 2.252)?"
+      ],
+      [
+        "R2-0253",
+        "Describe the controls for asset inventory of service accounts (item 2.253)?"
+      ],
+      [
+        "R2-0254",
+        "Confirm the owner of training of privileged accounts (item 2.254)?"
+      ],
+      [
+        "R2-0255",
+        "Who approves network segmentation of source code repositories (item 2.255)?"
+      ],
+      [
+        "R2-0256",
+        "Is there a documented process for physical security of production databases (item 2.256)?"
+      ],
+      [
+        "R2-0257",
+        "Who approves backup of privileged accounts (item 2.257)?"
+      ],
+      [
+        "R2-0258",
+        "How often do you review backup of remote access (item 2.258)?"
+      ],
+      [
+        "R2-0259",
+        "Are records kept for network segmentation of third-party connections (item 2.259)?"
+      ],
+      [
+        "R2-0260",
+        "How often do you review supplier risk of privileged accounts (item 2.260)?"
+      ],
+      [
+        "R2-0261",
+        "Describe the controls for backup of service accounts (item 2.261)?"
+      ],
+      [
+        "R2-0262",
+        "Are records kept for asset inventory of customer data exports (item 2.262)?"
+      ],
+      [
+        "R2-0263",
+        "How often do you review encryption of laptops (item 2.263)?"
+      ],
+      [
+        "R2-0264",
+        "Provide evidence of access control of cloud subscriptions (item 2.264)?"
+      ],
+      [
+        "R2-0265",
+        "Confirm the owner of network segmentation of customer data exports (item 2.265)?"
+      ],
+      [
+        "R2-0266",
+        "Who approves logging of production databases (item 2.266)?"
+      ],
+      [
+        "R2-0267",
+        "Are records kept for incident response of cloud subscriptions (item 2.267)?"
+      ],
+      [
+        "R2-0268",
+        "Confirm the owner of supplier risk of customer data exports (item 2.268)?"
+      ],
+      [
+        "R2-0269",
+        "Is there a documented process for access control of source code repositories (item 2.269)?"
+      ],
+      [
+        "R2-0270",
+        "How often do you review encryption of privileged accounts (item 2.270)?"
+      ],
+      [
+        "R2-0271",
+        "Are records kept for training of source code repositories (item 2.271)?"
+      ],
+      [
+        "R2-0272",
+        "Confirm the owner of logging of remote access (item 2.272)?"
+      ],
+      [
+        "R2-0273",
+        "Is there a documented process for access control of mobile devices (item 2.273)?"
+      ],
+      [
+        "R2-0274",
+        "How often do you review network segmentation of mobile devices (item 2.274)?"
+      ],
+      [
+        "R2-0275",
+        "Are records kept for backup of mobile devices (item 2.275)?"
+      ],
+      [
+        "R2-0276",
+        "Are records kept for asset inventory of source code repositories (item 2.276)?"
+      ],
+      [
+        "R2-0277",
+        "Is there a documented process for supplier risk of third-party connections (item 2.277)?"
+      ],
+      [
+        "R2-0278",
+        "Are records kept for incident response of service accounts (item 2.278)?"
+      ],
+      [
+        "R2-0279",
+        "Provide evidence of incident response of privileged accounts (item 2.279)?"
+      ],
+      [
+        "R2-0280",
+        "Provide evidence of patching of third-party connections (item 2.280)?"
+      ],
+      [
+        "R2-0281",
+        "Confirm the owner of encryption of customer data exports (item 2.281)?"
+      ],
+      [
+        "R2-0282",
+        "Confirm the owner of supplier risk of laptops (item 2.282)?"
+      ],
+      [
+        "R2-0283",
+        "Is there a documented process for asset inventory of service accounts (item 2.283)?"
+      ],
+      [
+        "R2-0284",
+        "Is there a documented process for logging of laptops (item 2.284)?"
+      ],
+      [
+        "R2-0285",
+        "Who approves training of third-party connections (item 2.285)?"
+      ],
+      [
+        "R2-0286",
+        "Describe the controls for patching of third-party connections (item 2.286)?"
+      ],
+      [
+        "R2-0287",
+        "Provide evidence of supplier risk of customer data exports (item 2.287)?"
+      ],
+      [
+        "R2-0288",
+        "Confirm the owner of patching of production databases (item 2.288)?"
+      ],
+      [
+        "R2-0289",
+        "How often do you review network segmentation of service accounts (item 2.289)?"
+      ],
+      [
+        "R2-0290",
+        "Provide evidence of access control of production databases (item 2.290)?"
+      ],
+      [
+        "R2-0291",
+        "Provide evidence of logging of production databases (item 2.291)?"
+      ],
+      [
+        "R2-0292",
+        "Provide evidence of access control of customer data exports (item 2.292)?"
+      ],
+      [
+        "R2-0293",
+        "Provide evidence of incident response of customer data exports (item 2.293)?"
+      ],
+      [
+        "R2-0294",
+        "Confirm the owner of encryption of cloud subscriptions (item 2.294)?"
+      ],
+      [
+        "R2-0295",
+        "How often do you review training of source code repositories (item 2.295)?"
+      ],
+      [
+        "R2-0296",
+        "Are records kept for training of customer data exports (item 2.296)?"
+      ],
+      [
+        "R2-0297",
+        "Describe the controls for incident response of customer data exports (item 2.297)?"
+      ],
+      [
+        "R2-0298",
+        "Are records kept for training of remote access (item 2.298)?"
+      ],
+      [
+        "R2-0299",
+        "Describe the controls for patching of mobile devices (item 2.299)?"
+      ],
+      [
+        "R2-0300",
+        "Who approves network segmentation of cloud subscriptions (item 2.300)?"
+      ],
+      [
+        "R2-0301",
+        "Is there a documented process for incident response of third-party connections (item 2.301)?"
+      ],
+      [
+        "R2-0302",
+        "Provide evidence of change management of production databases (item 2.302)?"
+      ],
+      [
+        "R2-0303",
+        "Is there a documented process for physical security of customer data exports (item 2.303)?"
+      ],
+      [
+        "R2-0304",
+        "Confirm the owner of supplier risk of mobile devices (item 2.304)?"
+      ],
+      [
+        "R2-0305",
+        "Provide evidence of physical security of production databases (item 2.305)?"
+      ],
+      [
+        "R2-0306",
+        "Confirm the owner of supplier risk of production databases (item 2.306)?"
+      ],
+      [
+        "R2-0307",
+        "Is there a documented process for supplier risk of production databases (item 2.307)?"
+      ],
+      [
+        "R2-0308",
+        "How often do you review patching of cloud subscriptions (item 2.308)?"
+      ],
+      [
+        "R2-0309",
+        "Describe the controls for training of cloud subscriptions (item 2.309)?"
+      ],
+      [
+        "R2-0310",
+        "Is there a documented process for incident response of mobile devices (item 2.310)?"
+      ],
+      [
+        "R2-0311",
+        "Is there a documented process for training of cloud subscriptions (item 2.311)?"
+      ],
+      [
+        "R2-0312",
+        "Confirm the owner of logging of third-party connections (item 2.312)?"
+      ],
+      [
+        "R2-0313",
+        "How often do you review network segmentation of third-party connections (item 2.313)?"
+      ],
+      [
+        "R2-0314",
+        "Confirm the owner of physical security of mobile devices (item 2.314)?"
+      ],
+      [
+        "R2-0315",
+        "Describe the controls for logging of third-party connections (item 2.315)?"
+      ],
+      [
+        "R2-0316",
+        "Who approves encryption of mobile devices (item 2.316)?"
+      ],
+      [
+        "R2-0317",
+        "Provide evidence of patching of customer data exports (item 2.317)?"
+      ],
+      [
+        "R2-0318",
+        "Are records kept for supplier risk of privileged accounts (item 2.318)?"
+      ],
+      [
+        "R2-0319",
+        "Confirm the owner of supplier risk of service accounts (item 2.319)?"
+      ],
+      [
+        "R2-0320",
+        "Are records kept for asset inventory of remote access (item 2.320)?"
+      ],
+      [
+        "R2-0321",
+        "Confirm the owner of asset inventory of production databases (item 2.321)?"
+      ],
+      [
+        "R2-0322",
+        "Provide evidence of logging of production databases (item 2.322)?"
+      ],
+      [
+        "R2-0323",
+        "Are records kept for physical security of production databases (item 2.323)?"
+      ],
+      [
+        "R2-0324",
+        "Provide evidence of logging of laptops (item 2.324)?"
+      ],
+      [
+        "R2-0325",
+        "Provide evidence of backup of cloud subscriptions (item 2.325)?"
+      ],
+      [
+        "R2-0326",
+        "Confirm the owner of encryption of remote access (item 2.326)?"
+      ],
+      [
+        "R2-0327",
+        "How often do you review logging of source code repositories (item 2.327)?"
+      ],
+      [
+        "R2-0328",
+        "Do you monitor asset inventory of laptops (item 2.328)?"
+      ],
+      [
+        "R2-0329",
+        "Who approves change management of remote access (item 2.329)?"
+      ],
+      [
+        "R2-0330",
+        "Confirm the owner of network segmentation of remote access (item 2.330)?"
+      ],
+      [
+        "R2-0331",
+        "Are records kept for access control of service accounts (item 2.331)?"
+      ],
+      [
+        "R2-0332",
+        "Who approves logging of service accounts (item 2.332)?"
+      ],
+      [
+        "R2-0333",
+        "Are records kept for asset inventory of remote access (item 2.333)?"
+      ],
+      [
+        "R2-0334",
+        "Who approves patching of third-party connections (item 2.334)?"
+      ],
+      [
+        "R2-0335",
+        "How often do you review supplier risk of service accounts (item 2.335)?"
+      ],
+      [
+        "R2-0336",
+        "Are records kept for backup of source code repositories (item 2.336)?"
+      ],
+      [
+        "R2-0337",
+        "Do you monitor backup of privileged accounts (item 2.337)?"
+      ],
+      [
+        "R2-0338",
+        "Confirm the owner of change management of laptops (item 2.338)?"
+      ],
+      [
+        "R2-0339",
+        "Who approves physical security of privileged accounts (item 2.339)?"
+      ],
+      [
+        "R2-0340",
+        "Who approves training of remote access (item 2.340)?"
+      ],
+      [
+        "R2-0341",
+        "Are records kept for supplier risk of mobile devices (item 2.341)?"
+      ],
+      [
+        "R2-0342",
+        "Describe the controls for change management of third-party connections (item 2.342)?"
+      ],
+      [
+        "R2-0343",
+        "Confirm the owner of incident response of laptops (item 2.343)?"
+      ],
+      [
+        "R2-0344",
+        "Describe the controls for incident response of customer data exports (item 2.344)?"
+      ],
+      [
+        "R2-0345",
+        "Who approves network segmentation of mobile devices (item 2.345)?"
+      ],
+      [
+        "R2-0346",
+        "How often do you review physical security of service accounts (item 2.346)?"
+      ],
+      [
+        "R2-0347",
+        "Who approves change management of privileged accounts (item 2.347)?"
+      ],
+      [
+        "R2-0348",
+        "Confirm the owner of asset inventory of source code repositories (item 2.348)?"
+      ],
+      [
+        "R2-0349",
+        "Confirm the owner of incident response of customer data exports (item 2.349)?"
+      ],
+      [
+        "R2-0350",
+        "Is there a documented process for access control of source code repositories (item 2.350)?"
+      ],
+      [
+        "R2-0351",
+        "Describe the controls for physical security of customer data exports (item 2.351)?"
+      ],
+      [
+        "R2-0352",
+        "Describe the controls for change management of remote access (item 2.352)?"
+      ],
+      [
+        "R2-0353",
+        "How often do you review patching of third-party connections (item 2.353)?"
+      ],
+      [
+        "R2-0354",
+        "Do you monitor change management of remote access (item 2.354)?"
+      ],
+      [
+        "R2-0355",
+        "Is there a documented process for asset inventory of service accounts (item 2.355)?"
+      ],
+      [
+        "R2-0356",
+        "Describe the controls for change management of service accounts (item 2.356)?"
+      ],
+      [
+        "R2-0357",
+        "Provide evidence of change management of cloud subscriptions (item 2.357)?"
+      ],
+      [
+        "R2-0358",
+        "How often do you review backup of privileged accounts (item 2.358)?"
+      ],
+      [
+        "R2-0359",
+        "How often do you review change management of privileged accounts (item 2.359)?"
+      ],
+      [
+        "R2-0360",
+        "Is there a documented process for encryption of source code repositories (item 2.360)?"
+      ],
+      [
+        "R2-0361",
+        "Is there a documented process for change management of production databases (item 2.361)?"
+      ],
+      [
+        "R2-0362",
+        "Provide evidence of physical security of laptops (item 2.362)?"
+      ],
+      [
+        "R2-0363",
+        "Provide evidence of change management of customer data exports (item 2.363)?"
+      ],
+      [
+        "R2-0364",
+        "Are records kept for network segmentation of service accounts (item 2.364)?"
+      ],
+      [
+        "R2-0365",
+        "Are records kept for access control of privileged accounts (item 2.365)?"
+      ],
+      [
+        "R2-0366",
+        "Who approves patching of privileged accounts (item 2.366)?"
+      ],
+      [
+        "R2-0367",
+        "Do you monitor supplier risk of cloud subscriptions (item 2.367)?"
+      ],
+      [
+        "R2-0368",
+        "Describe the controls for patching of service accounts (item 2.368)?"
+      ],
+      [
+        "R2-0369",
+        "Provide evidence of supplier risk of source code repositories (item 2.369)?"
+      ],
+      [
+        "R2-0370",
+        "How often do you review change management of laptops (item 2.370)?"
+      ],
+      [
+        "R2-0371",
+        "Provide evidence of change management of laptops (item 2.371)?"
+      ],
+      [
+        "R2-0372",
+        "Is there a documented process for asset inventory of cloud subscriptions (item 2.372)?"
+      ],
+      [
+        "R2-0373",
+        "Confirm the owner of training of source code repositories (item 2.373)?"
+      ],
+      [
+        "R2-0374",
+        "Who approves asset inventory of service accounts (item 2.374)?"
+      ],
+      [
+        "R2-0375",
+        "Describe the controls for encryption of cloud subscriptions (item 2.375)?"
+      ],
+      [
+        "R2-0376",
+        "Confirm the owner of access control of service accounts (item 2.376)?"
+      ],
+      [
+        "R2-0377",
+        "Do you monitor logging of production databases (item 2.377)?"
+      ],
+      [
+        "R2-0378",
+        "How often do you review patching of cloud subscriptions (item 2.378)?"
+      ],
+      [
+        "R2-0379",
+        "Provide evidence of patching of production databases (item 2.379)?"
+      ],
+      [
+        "R2-0380",
+        "Who approves incident response of production databases (item 2.380)?"
+      ],
+      [
+        "R2-0381",
+        "Do you monitor supplier risk of customer data exports (item 2.381)?"
+      ],
+      [
+        "R2-0382",
+        "Are records kept for change management of privileged accounts (item 2.382)?"
+      ],
+      [
+        "R2-0383",
+        "Do you monitor network segmentation of third-party connections (item 2.383)?"
+      ],
+      [
+        "R2-0384",
+        "Do you monitor physical security of cloud subscriptions (item 2.384)?"
+      ],
+      [
+        "R2-0385",
+        "Provide evidence of logging of third-party connections (item 2.385)?"
+      ],
+      [
+        "R2-0386",
+        "Provide evidence of network segmentation of service accounts (item 2.386)?"
+      ],
+      [
+        "R2-0387",
+        "Describe the controls for incident response of third-party connections (item 2.387)?"
+      ],
+      [
+        "R2-0388",
+        "Confirm the owner of network segmentation of cloud subscriptions (item 2.388)?"
+      ],
+      [
+        "R2-0389",
+        "Who approves access control of remote access (item 2.389)?"
+      ],
+      [
+        "R2-0390",
+        "Describe the controls for backup of mobile devices (item 2.390)?"
+      ],
+      [
+        "R2-0391",
+        "Confirm the owner of patching of cloud subscriptions (item 2.391)?"
+      ],
+      [
+        "R2-0392",
+        "Who approves encryption of remote access (item 2.392)?"
+      ],
+      [
+        "R2-0393",
+        "How often do you review incident response of laptops (item 2.393)?"
+      ],
+      [
+        "R2-0394",
+        "Provide evidence of change management of cloud subscriptions (item 2.394)?"
+      ],
+      [
+        "R2-0395",
+        "Is there a documented process for access control of privileged accounts (item 2.395)?"
+      ],
+      [
+        "R2-0396",
+        "Do you monitor training of mobile devices (item 2.396)?"
+      ],
+      [
+        "R2-0397",
+        "Describe the controls for supplier risk of remote access (item 2.397)?"
+      ],
+      [
+        "R2-0398",
+        "Confirm the owner of backup of customer data exports (item 2.398)?"
+      ],
+      [
+        "R2-0399",
+        "Do you monitor training of mobile devices (item 2.399)?"
+      ],
+      [
+        "R2-0400",
+        "Are records kept for access control of customer data exports (item 2.400)?"
+      ],
+      [
+        "R2-0401",
+        "Who approves training of third-party connections (item 2.401)?"
+      ],
+      [
+        "R2-0402",
+        "Confirm the owner of physical security of cloud subscriptions (item 2.402)?"
+      ],
+      [
+        "R2-0403",
+        "Is there a documented process for access control of mobile devices (item 2.403)?"
+      ],
+      [
+        "R2-0404",
+        "Is there a documented process for training of cloud subscriptions (item 2.404)?"
+      ],
+      [
+        "R2-0405",
+        "Is there a documented process for logging of service accounts (item 2.405)?"
+      ],
+      [
+        "R2-0406",
+        "Is there a documented process for change management of customer data exports (item 2.406)?"
+      ],
+      [
+        "R2-0407",
+        "Describe the controls for backup of remote access (item 2.407)?"
+      ],
+      [
+        "R2-0408",
+        "Describe the controls for network segmentation of remote access (item 2.408)?"
+      ],
+      [
+        "R2-0409",
+        "Who approves access control of mobile devices (item 2.409)?"
+      ],
+      [
+        "R2-0410",
+        "How often do you review backup of mobile devices (item 2.410)?"
+      ],
+      [
+        "R2-0411",
+        "Provide evidence of supplier risk of customer data exports (item 2.411)?"
+      ],
+      [
+        "R2-0412",
+        "Is there a documented process for supplier risk of mobile devices (item 2.412)?"
+      ],
+      [
+        "R2-0413",
+        "How often do you review backup of production databases (item 2.413)?"
+      ],
+      [
+        "R2-0414",
+        "Confirm the owner of backup of service accounts (item 2.414)?"
+      ],
+      [
+        "R2-0415",
+        "Do you monitor logging of customer data exports (item 2.415)?"
+      ],
+      [
+        "R2-0416",
+        "Is there a documented process for physical security of mobile devices (item 2.416)?"
+      ],
+      [
+        "R2-0417",
+        "Are records kept for incident response of mobile devices (item 2.417)?"
+      ],
+      [
+        "R2-0418",
+        "Who approves access control of mobile devices (item 2.418)?"
+      ],
+      [
+        "R2-0419",
+        "Are records kept for physical security of service accounts (item 2.419)?"
+      ],
+      [
+        "R2-0420",
+        "Confirm the owner of backup of third-party connections (item 2.420)?"
+      ],
+      [
+        "R2-0421",
+        "Who approves physical security of production databases (item 2.421)?"
+      ],
+      [
+        "R2-0422",
+        "Are records kept for backup of cloud subscriptions (item 2.422)?"
+      ],
+      [
+        "R2-0423",
+        "Provide evidence of supplier risk of privileged accounts (item 2.423)?"
+      ],
+      [
+        "R2-0424",
+        "Are records kept for network segmentation of customer data exports (item 2.424)?"
+      ],
+      [
+        "R2-0425",
+        "Do you monitor network segmentation of laptops (item 2.425)?"
+      ],
+      [
+        "R2-0426",
+        "Provide evidence of backup of customer data exports (item 2.426)?"
+      ],
+      [
+        "R2-0427",
+        "Describe the controls for network segmentation of cloud subscriptions (item 2.427)?"
+      ],
+      [
+        "R2-0428",
+        "Are records kept for backup of customer data exports (item 2.428)?"
+      ],
+      [
+        "R2-0429",
+        "Provide evidence of backup of mobile devices (item 2.429)?"
+      ],
+      [
+        "R2-0430",
+        "Provide evidence of physical security of privileged accounts (item 2.430)?"
+      ],
+      [
+        "R2-0431",
+        "Describe the controls for backup of cloud subscriptions (item 2.431)?"
+      ],
+      [
+        "R2-0432",
+        "Do you monitor change management of service accounts (item 2.432)?"
+      ],
+      [
+        "R2-0433",
+        "Provide evidence of encryption of service accounts (item 2.433)?"
+      ],
+      [
+        "R2-0434",
+        "Provide evidence of access control of laptops (item 2.434)?"
+      ],
+      [
+        "R2-0435",
+        "Do you monitor access control of customer data exports (item 2.435)?"
+      ],
+      [
+        "R2-0436",
+        "Provide evidence of physical security of privileged accounts (item 2.436)?"
+      ],
+      [
+        "R2-0437",
+        "Provide evidence of access control of customer data exports (item 2.437)?"
+      ],
+      [
+        "R2-0438",
+        "Confirm the owner of supplier risk of laptops (item 2.438)?"
+      ],
+      [
+        "R2-0439",
+        "Describe the controls for encryption of laptops (item 2.439)?"
+      ],
+      [
+        "R2-0440",
+        "Is there a documented process for patching of cloud subscriptions (item 2.440)?"
+      ],
+      [
+        "R2-0441",
+        "Are records kept for access control of mobile devices (item 2.441)?"
+      ],
+      [
+        "R2-0442",
+        "How often do you review incident response of source code repositories (item 2.442)?"
+      ],
+      [
+        "R2-0443",
+        "How often do you review asset inventory of mobile devices (item 2.443)?"
+      ],
+      [
+        "R2-0444",
+        "Describe the controls for change management of source code repositories (item 2.444)?"
+      ],
+      [
+        "R2-0445",
+        "Do you monitor incident response of remote access (item 2.445)?"
+      ],
+      [
+        "R2-0446",
+        "Describe the controls for asset inventory of production databases (item 2.446)?"
+      ],
+      [
+        "R2-0447",
+        "Who approves access control of mobile devices (item 2.447)?"
+      ],
+      [
+        "R2-0448",
+        "Who approves patching of laptops (item 2.448)?"
+      ],
+      [
+        "R2-0449",
+        "Are records kept for training of remote access (item 2.449)?"
+      ],
+      [
+        "R2-0450",
+        "Confirm the owner of training of source code repositories (item 2.450)?"
+      ],
+      [
+        "R2-0451",
+        "Are records kept for encryption of laptops (item 2.451)?"
+      ],
+      [
+        "R2-0452",
+        "Provide evidence of incident response of production databases (item 2.452)?"
+      ],
+      [
+        "R2-0453",
+        "Do you monitor supplier risk of remote access (item 2.453)?"
+      ],
+      [
+        "R2-0454",
+        "Who approves encryption of service accounts (item 2.454)?"
+      ],
+      [
+        "R2-0455",
+        "Who approves access control of privileged accounts (item 2.455)?"
+      ],
+      [
+        "R2-0456",
+        "Provide evidence of change management of source code repositories (item 2.456)?"
+      ],
+      [
+        "R2-0457",
+        "Do you monitor patching of service accounts (item 2.457)?"
+      ],
+      [
+        "R2-0458",
+        "Who approves network segmentation of mobile devices (item 2.458)?"
+      ],
+      [
+        "R2-0459",
+        "Is there a documented process for backup of production databases (item 2.459)?"
+      ],
+      [
+        "R2-0460",
+        "Are records kept for patching of mobile devices (item 2.460)?"
+      ],
+      [
+        "R2-0461",
+        "Is there a documented process for encryption of service accounts (item 2.461)?"
+      ],
+      [
+        "R2-0462",
+        "Do you monitor supplier risk of mobile devices (item 2.462)?"
+      ],
+      [
+        "R2-0463",
+        "Provide evidence of network segmentation of privileged accounts (item 2.463)?"
+      ],
+      [
+        "R2-0464",
+        "How often do you review logging of third-party connections (item 2.464)?"
+      ],
+      [
+        "R2-0465",
+        "Who approves encryption of source code repositories (item 2.465)?"
+      ],
+      [
+        "R2-0466",
+        "Do you monitor training of third-party connections (item 2.466)?"
+      ],
+      [
+        "R2-0467",
+        "Do you monitor training of mobile devices (item 2.467)?"
+      ],
+      [
+        "R2-0468",
+        "Is there a documented process for access control of privileged accounts (item 2.468)?"
+      ],
+      [
+        "R2-0469",
+        "Describe the controls for training of service accounts (item 2.469)?"
+      ],
+      [
+        "R2-0470",
+        "Provide evidence of supplier risk of laptops (item 2.470)?"
+      ],
+      [
+        "R2-0471",
+        "Confirm the owner of asset inventory of third-party connections (item 2.471)?"
+      ],
+      [
+        "R2-0472",
+        "Confirm the owner of incident response of mobile devices (item 2.472)?"
+      ],
+      [
+        "R2-0473",
+        "Provide evidence of change management of remote access (item 2.473)?"
+      ],
+      [
+        "R2-0474",
+        "Provide evidence of asset inventory of source code repositories (item 2.474)?"
+      ],
+      [
+        "R2-0475",
+        "Confirm the owner of logging of laptops (item 2.475)?"
+      ],
+      [
+        "R2-0476",
+        "Describe the controls for change management of remote access (item 2.476)?"
+      ],
+      [
+        "R2-0477",
+        "Is there a documented process for supplier risk of remote access (item 2.477)?"
+      ],
+      [
+        "R2-0478",
+        "Do you monitor training of production databases (item 2.478)?"
+      ],
+      [
+        "R2-0479",
+        "Who approves physical security of customer data exports (item 2.479)?"
+      ],
+      [
+        "R2-0480",
+        "Provide evidence of encryption of source code repositories (item 2.480)?"
+      ],
+      [
+        "R2-0481",
+        "Provide evidence of encryption of customer data exports (item 2.481)?"
+      ],
+      [
+        "R2-0482",
+        "Are records kept for physical security of remote access (item 2.482)?"
+      ],
+      [
+        "R2-0483",
+        "How often do you review logging of mobile devices (item 2.483)?"
+      ],
+      [
+        "R2-0484",
+        "Describe the controls for supplier risk of production databases (item 2.484)?"
+      ],
+      [
+        "R2-0485",
+        "How often do you review access control of cloud subscriptions (item 2.485)?"
+      ],
+      [
+        "R2-0486",
+        "Provide evidence of supplier risk of privileged accounts (item 2.486)?"
+      ],
+      [
+        "R2-0487",
+        "Is there a documented process for change management of mobile devices (item 2.487)?"
+      ],
+      [
+        "R2-0488",
+        "Who approves logging of mobile devices (item 2.488)?"
+      ],
+      [
+        "R2-0489",
+        "Are records kept for training of customer data exports (item 2.489)?"
+      ],
+      [
+        "R2-0490",
+        "Is there a documented process for incident response of production databases (item 2.490)?"
+      ],
+      [
+        "R2-0491",
+        "Confirm the owner of logging of customer data exports (item 2.491)?"
+      ],
+      [
+        "R2-0492",
+        "Are records kept for network segmentation of cloud subscriptions (item 2.492)?"
+      ],
+      [
+        "R2-0493",
+        "Are records kept for patching of third-party connections (item 2.493)?"
+      ],
+      [
+        "R2-0494",
+        "Is there a documented process for supplier risk of mobile devices (item 2.494)?"
+      ],
+      [
+        "R2-0495",
+        "Do you monitor encryption of customer data exports (item 2.495)?"
+      ],
+      [
+        "R2-0496",
+        "Describe the controls for access control of privileged accounts (item 2.496)?"
+      ],
+      [
+        "R2-0497",
+        "Describe the controls for incident response of service accounts (item 2.497)?"
+      ],
+      [
+        "R2-0498",
+        "Confirm the owner of change management of laptops (item 2.498)?"
+      ],
+      [
+        "R2-0499",
+        "Describe the controls for patching of third-party connections (item 2.499)?"
+      ],
+      [
+        "R2-0500",
+        "Describe the controls for training of remote access (item 2.500)?"
+      ],
+      [
+        "R3-0001",
+        "Provide evidence of encryption of mobile devices (item 3.1)?"
+      ],
+      [
+        "R3-0002",
+        "Do you monitor access control of production databases (item 3.2)?"
+      ],
+      [
+        "R3-0003",
+        "Is there a documented process for encryption of privileged accounts (item 3.3)?"
+      ],
+      [
+        "R3-0004",
+        "Who approves physical security of third-party connections (item 3.4)?"
+      ],
+      [
+        "R3-0005",
+        "Is there a documented process for patching of source code repositories (item 3.5)?"
+      ],
+      [
+        "R3-0006",
+        "Who approves access control of customer data exports (item 3.6)?"
+      ],
+      [
+        "R3-0007",
+        "Who approves training of production databases (item 3.7)?"
+      ],
+      [
+        "R3-0008",
+        "Are records kept for training of third-party connections (item 3.8)?"
+      ],
+      [
+        "R3-0009",
+        "Provide evidence of logging of mobile devices (item 3.9)?"
+      ],
+      [
+        "R3-0010",
+        "Describe the controls for network segmentation of customer data exports (item 3.10)?"
+      ],
+      [
+        "R3-0011",
+        "Are records kept for asset inventory of customer data exports (item 3.11)?"
+      ],
+      [
+        "R3-0012",
+        "Are records kept for incident response of service accounts (item 3.12)?"
+      ],
+      [
+        "R3-0013",
+        "Confirm the owner of logging of mobile devices (item 3.13)?"
+      ],
+      [
+        "R3-0014",
+        "Do you monitor asset inventory of source code repositories (item 3.14)?"
+      ],
+      [
+        "R3-0015",
+        "Do you monitor encryption of mobile devices (item 3.15)?"
+      ],
+      [
+        "R3-0016",
+        "Do you monitor supplier risk of remote access (item 3.16)?"
+      ],
+      [
+        "R3-0017",
+        "Are records kept for network segmentation of remote access (item 3.17)?"
+      ],
+      [
+        "R3-0018",
+        "Is there a documented process for access control of third-party connections (item 3.18)?"
+      ],
+      [
+        "R3-0019",
+        "Are records kept for physical security of service accounts (item 3.19)?"
+      ],
+      [
+        "R3-0020",
+        "Confirm the owner of backup of source code repositories (item 3.20)?"
+      ],
+      [
+        "R3-0021",
+        "Who approves encryption of source code repositories (item 3.21)?"
+      ],
+      [
+        "R3-0022",
+        "Confirm the owner of backup of source code repositories (item 3.22)?"
+      ],
+      [
+        "R3-0023",
+        "Is there a documented process for change management of privileged accounts (item 3.23)?"
+      ],
+      [
+        "R3-0024",
+        "Confirm the owner of change management of production databases (item 3.24)?"
+      ],
+      [
+        "R3-0025",
+        "Who approves patching of cloud subscriptions (item 3.25)?"
+      ],
+      [
+        "R3-0026",
+        "Provide evidence of access control of laptops (item 3.26)?"
+      ],
+      [
+        "R3-0027",
+        "How often do you review access control of source code repositories (item 3.27)?"
+      ],
+      [
+        "R3-0028",
+        "Are records kept for asset inventory of third-party connections (item 3.28)?"
+      ],
+      [
+        "R3-0029",
+        "Describe the controls for change management of laptops (item 3.29)?"
+      ],
+      [
+        "R3-0030",
+        "Confirm the owner of network segmentation of mobile devices (item 3.30)?"
+      ],
+      [
+        "R3-0031",
+        "Is there a documented process for change management of service accounts (item 3.31)?"
+      ],
+      [
+        "R3-0032",
+        "Are records kept for encryption of third-party connections (item 3.32)?"
+      ],
+      [
+        "R3-0033",
+        "How often do you review asset inventory of remote access (item 3.33)?"
+      ],
+      [
+        "R3-0034",
+        "Confirm the owner of asset inventory of laptops (item 3.34)?"
+      ],
+      [
+        "R3-0035",
+        "Provide evidence of incident response of remote access (item 3.35)?"
+      ],
+      [
+        "R3-0036",
+        "Is there a documented process for access control of mobile devices (item 3.36)?"
+      ],
+      [
+        "R3-0037",
+        "How often do you review network segmentation of production databases (item 3.37)?"
+      ],
+      [
+        "R3-0038",
+        "Provide evidence of access control of cloud subscriptions (item 3.38)?"
+      ],
+      [
+        "R3-0039",
+        "Describe the controls for asset inventory of remote access (item 3.39)?"
+      ],
+      [
+        "R3-0040",
+        "Provide evidence of physical security of service accounts (item 3.40)?"
+      ],
+      [
+        "R3-0041",
+        "Who approves network segmentation of source code repositories (item 3.41)?"
+      ],
+      [
+        "R3-0042",
+        "Is there a documented process for backup of privileged accounts (item 3.42)?"
+      ],
+      [
+        "R3-0043",
+        "Confirm the owner of supplier risk of privileged accounts (item 3.43)?"
+      ],
+      [
+        "R3-0044",
+        "Provide evidence of physical security of remote access (item 3.44)?"
+      ],
+      [
+        "R3-0045",
+        "How often do you review training of service accounts (item 3.45)?"
+      ],
+      [
+        "R3-0046",
+        "Provide evidence of encryption of privileged accounts (item 3.46)?"
+      ],
+      [
+        "R3-0047",
+        "How often do you review logging of third-party connections (item 3.47)?"
+      ],
+      [
+        "R3-0048",
+        "Who approves backup of mobile devices (item 3.48)?"
+      ],
+      [
+        "R3-0049",
+        "Describe the controls for network segmentation of customer data exports (item 3.49)?"
+      ],
+      [
+        "R3-0050",
+        "Who approves logging of third-party connections (item 3.50)?"
+      ],
+      [
+        "R3-0051",
+        "Are records kept for change management of service accounts (item 3.51)?"
+      ],
+      [
+        "R3-0052",
+        "Do you monitor patching of service accounts (item 3.52)?"
+      ],
+      [
+        "R3-0053",
+        "Do you monitor access control of service accounts (item 3.53)?"
+      ],
+      [
+        "R3-0054",
+        "Are records kept for backup of source code repositories (item 3.54)?"
+      ],
+      [
+        "R3-0055",
+        "Do you monitor patching of service accounts (item 3.55)?"
+      ],
+      [
+        "R3-0056",
+        "Confirm the owner of logging of source code repositories (item 3.56)?"
+      ],
+      [
+        "R3-0057",
+        "Are records kept for physical security of laptops (item 3.57)?"
+      ],
+      [
+        "R3-0058",
+        "Provide evidence of network segmentation of laptops (item 3.58)?"
+      ],
+      [
+        "R3-0059",
+        "Who approves network segmentation of privileged accounts (item 3.59)?"
+      ],
+      [
+        "R3-0060",
+        "Describe the controls for asset inventory of privileged accounts (item 3.60)?"
+      ],
+      [
+        "R3-0061",
+        "Describe the controls for change management of service accounts (item 3.61)?"
+      ],
+      [
+        "R3-0062",
+        "Confirm the owner of backup of cloud subscriptions (item 3.62)?"
+      ],
+      [
+        "R3-0063",
+        "Provide evidence of access control of third-party connections (item 3.63)?"
+      ],
+      [
+        "R3-0064",
+        "Do you monitor supplier risk of privileged accounts (item 3.64)?"
+      ],
+      [
+        "R3-0065",
+        "Describe the controls for asset inventory of production databases (item 3.65)?"
+      ],
+      [
+        "R3-0066",
+        "How often do you review physical security of production databases (item 3.66)?"
+      ],
+      [
+        "R3-0067",
+        "Provide evidence of incident response of production databases (item 3.67)?"
+      ],
+      [
+        "R3-0068",
+        "Provide evidence of access control of privileged accounts (item 3.68)?"
+      ],
+      [
+        "R3-0069",
+        "Is there a documented process for encryption of mobile devices (item 3.69)?"
+      ],
+      [
+        "R3-0070",
+        "Confirm the owner of incident response of production databases (item 3.70)?"
+      ],
+      [
+        "R3-0071",
+        "Do you monitor logging of service accounts (item 3.71)?"
+      ],
+      [
+        "R3-0072",
+        "Who approves physical security of privileged accounts (item 3.72)?"
+      ],
+      [
+        "R3-0073",
+        "Provide evidence of logging of production databases (item 3.73)?"
+      ],
+      [
+        "R3-0074",
+        "Describe the controls for training of mobile devices (item 3.74)?"
+      ],
+      [
+        "R3-0075",
+        "How often do you review training of source code repositories (item 3.75)?"
+      ],
+      [
+        "R3-0076",
+        "Are records kept for access control of cloud subscriptions (item 3.76)?"
+      ],
+      [
+        "R3-0077",
+        "Who approves change management of cloud subscriptions (item 3.77)?"
+      ],
+      [
+        "R3-0078",
+        "Do you monitor asset inventory of mobile devices (item 3.78)?"
+      ],
+      [
+        "R3-0079",
+        "Is there a documented process for network segmentation of privileged accounts (item 3.79)?"
+      ],
+      [
+        "R3-0080",
+        "How often do you review physical security of privileged accounts (item 3.80)?"
+      ],
+      [
+        "R3-0081",
+        "Do you monitor encryption of third-party connections (item 3.81)?"
+      ],
+      [
+        "R3-0082",
+        "Describe the controls for change management of remote access (item 3.82)?"
+      ],
+      [
+        "R3-0083",
+        "Confirm the owner of asset inventory of production databases (item 3.83)?"
+      ],
+      [
+        "R3-0084",
+        "Confirm the owner of backup of cloud subscriptions (item 3.84)?"
+      ],
+      [
+        "R3-0085",
+        "Who approves patching of third-party connections (item 3.85)?"
+      ],
+      [
+        "R3-0086",
+        "Who approves logging of mobile devices (item 3.86)?"
+      ],
+      [
+        "R3-0087",
+        "Confirm the owner of asset inventory of cloud subscriptions (item 3.87)?"
+      ],
+      [
+        "R3-0088",
+        "Are records kept for training of source code repositories (item 3.88)?"
+      ],
+      [
+        "R3-0089",
+        "Do you monitor patching of customer data exports (item 3.89)?"
+      ],
+      [
+        "R3-0090",
+        "Are records kept for asset inventory of third-party connections (item 3.90)?"
+      ],
+      [
+        "R3-0091",
+        "Who approves incident response of service accounts (item 3.91)?"
+      ],
+      [
+        "R3-0092",
+        "Are records kept for training of source code repositories (item 3.92)?"
+      ],
+      [
+        "R3-0093",
+        "Are records kept for network segmentation of third-party connections (item 3.93)?"
+      ],
+      [
+        "R3-0094",
+        "Confirm the owner of supplier risk of source code repositories (item 3.94)?"
+      ],
+      [
+        "R3-0095",
+        "Is there a documented process for backup of production databases (item 3.95)?"
+      ],
+      [
+        "R3-0096",
+        "Do you monitor patching of mobile devices (item 3.96)?"
+      ],
+      [
+        "R3-0097",
+        "Confirm the owner of network segmentation of source code repositories (item 3.97)?"
+      ],
+      [
+        "R3-0098",
+        "Who approves logging of privileged accounts (item 3.98)?"
+      ],
+      [
+        "R3-0099",
+        "Are records kept for supplier risk of remote access (item 3.99)?"
+      ],
+      [
+        "R3-0100",
+        "How often do you review access control of service accounts (item 3.100)?"
+      ],
+      [
+        "R3-0101",
+        "Confirm the owner of incident response of source code repositories (item 3.101)?"
+      ],
+      [
+        "R3-0102",
+        "Describe the controls for network segmentation of third-party connections (item 3.102)?"
+      ],
+      [
+        "R3-0103",
+        "Describe the controls for training of source code repositories (item 3.103)?"
+      ],
+      [
+        "R3-0104",
+        "How often do you review physical security of production databases (item 3.104)?"
+      ],
+      [
+        "R3-0105",
+        "Is there a documented process for encryption of customer data exports (item 3.105)?"
+      ],
+      [
+        "R3-0106",
+        "Are records kept for backup of source code repositories (item 3.106)?"
+      ],
+      [
+        "R3-0107",
+        "Who approves supplier risk of third-party connections (item 3.107)?"
+      ],
+      [
+        "R3-0108",
+        "Describe the controls for network segmentation of laptops (item 3.108)?"
+      ],
+      [
+        "R3-0109",
+        "How often do you review supplier risk of laptops (item 3.109)?"
+      ],
+      [
+        "R3-0110",
+        "Do you monitor change management of source code repositories (item 3.110)?"
+      ],
+      [
+        "R3-0111",
+        "Describe the controls for physical security of customer data exports (item 3.111)?"
+      ],
+      [
+        "R3-0112",
+        "Is there a documented process for supplier risk of laptops (item 3.112)?"
+      ],
+      [
+        "R3-0113",
+        "Are records kept for access control of cloud subscriptions (item 3.113)?"
+      ],
+      [
+        "R3-0114",
+        "Do you monitor physical security of privileged accounts (item 3.114)?"
+      ],
+      [
+        "R3-0115",
+        "Confirm the owner of backup of source code repositories (item 3.115)?"
+      ],
+      [
+        "R3-0116",
+        "Who approves access control of privileged accounts (item 3.116)?"
+      ],
+      [
+        "R3-0117",
+        "Is there a documented process for patching of cloud subscriptions (item 3.117)?"
+      ],
+      [
+        "R3-0118",
+        "Describe the controls for patching of laptops (item 3.118)?"
+      ],
+      [
+        "R3-0119",
+        "Confirm the owner of logging of source code repositories (item 3.119)?"
+      ],
+      [
+        "R3-0120",
+        "Confirm the owner of supplier risk of cloud subscriptions (item 3.120)?"
+      ],
+      [
+        "R3-0121",
+        "Confirm the owner of logging of production databases (item 3.121)?"
+      ],
+      [
+        "R3-0122",
+        "Are records kept for network segmentation of customer data exports (item 3.122)?"
+      ],
+      [
+        "R3-0123",
+        "Provide evidence of encryption of source code repositories (item 3.123)?"
+      ],
+      [
+        "R3-0124",
+        "How often do you review change management of third-party connections (item 3.124)?"
+      ],
+      [
+        "R3-0125",
+        "Who approves incident response of cloud subscriptions (item 3.125)?"
+      ],
+      [
+        "R3-0126",
+        "Is there a documented process for encryption of third-party connections (item 3.126)?"
+      ],
+      [
+        "R3-0127",
+        "Is there a documented process for access control of customer data exports (item 3.127)?"
+      ],
+      [
+        "R3-0128",
+        "Are records kept for encryption of cloud subscriptions (item 3.128)?"
+      ],
+      [
+        "R3-0129",
+        "Who approves backup of laptops (item 3.129)?"
+      ],
+      [
+        "R3-0130",
+        "How often do you review training of remote access (item 3.130)?"
+      ],
+      [
+        "R3-0131",
+        "Confirm the owner of network segmentation of cloud subscriptions (item 3.131)?"
+      ],
+      [
+        "R3-0132",
+        "Who approves logging of remote access (item 3.132)?"
+      ],
+      [
+        "R3-0133",
+        "Are records kept for physical security of cloud subscriptions (item 3.133)?"
+      ],
+      [
+        "R3-0134",
+        "How often do you review backup of remote access (item 3.134)?"
+      ],
+      [
+        "R3-0135",
+        "Who approves physical security of customer data exports (item 3.135)?"
+      ],
+      [
+        "R3-0136",
+        "Do you monitor patching of customer data exports (item 3.136)?"
+      ],
+      [
+        "R3-0137",
+        "How often do you review encryption of mobile devices (item 3.137)?"
+      ],
+      [
+        "R3-0138",
+        "Is there a documented process for encryption of customer data exports (item 3.138)?"
+      ],
+      [
+        "R3-0139",
+        "Describe the controls for backup of third-party connections (item 3.139)?"
+      ],
+      [
+        "R3-0140",
+        "Do you monitor supplier risk of remote access (item 3.140)?"
+      ],
+      [
+        "R3-0141",
+        "Describe the controls for access control of laptops (item 3.141)?"
+      ],
+      [
+        "R3-0142",
+        "Do you monitor physical security of production databases (item 3.142)?"
+      ],
+      [
+        "R3-0143",
+        "Provide evidence of patching of mobile devices (item 3.143)?"
+      ],
+      [
+        "R3-0144",
+        "Are records kept for network segmentation of production databases (item 3.144)?"
+      ],
+      [
+        "R3-0145",
+        "Who approves encryption of privileged accounts (item 3.145)?"
+      ],
+      [
+        "R3-0146",
+        "How often do you review incident response of customer data exports (item 3.146)?"
+      ],
+      [
+        "R3-0147",
+        "Confirm the owner of encryption of source code repositories (item 3.147)?"
+      ],
+      [
+        "R3-0148",
+        "Are records kept for change management of mobile devices (item 3.148)?"
+      ],
+      [
+        "R3-0149",
+        "Provide evidence of backup of remote access (item 3.149)?"
+      ],
+      [
+        "R3-0150",
+        "Describe the controls for backup of source code repositories (item 3.150)?"
+      ],
+      [
+        "R3-0151",
+        "How often do you review supplier risk of production databases (item 3.151)?"
+      ],
+      [
+        "R3-0152",
+        "Provide evidence of asset inventory of service accounts (item 3.152)?"
+      ],
+      [
+        "R3-0153",
+        "Provide evidence of incident response of third-party connections (item 3.153)?"
+      ],
+      [
+        "R3-0154",
+        "Provide evidence of change management of privileged accounts (item 3.154)?"
+      ],
+      [
+        "R3-0155",
+        "Confirm the owner of patching of source code repositories (item 3.155)?"
+      ],
+      [
+        "R3-0156",
+        "Provide evidence of access control of production databases (item 3.156)?"
+      ],
+      [
+        "R3-0157",
+        "Is there a documented process for encryption of source code repositories (item 3.157)?"
+      ],
+      [
+        "R3-0158",
+        "Describe the controls for asset inventory of laptops (item 3.158)?"
+      ],
+      [
+        "R3-0159",
+        "Do you monitor incident response of cloud subscriptions (item 3.159)?"
+      ],
+      [
+        "R3-0160",
+        "Who approves encryption of customer data exports (item 3.160)?"
+      ],
+      [
+        "R3-0161",
+        "Is there a documented process for training of remote access (item 3.161)?"
+      ],
+      [
+        "R3-0162",
+        "Provide evidence of incident response of source code repositories (item 3.162)?"
+      ],
+      [
+        "R3-0163",
+        "Confirm the owner of backup of customer data exports (item 3.163)?"
+      ],
+      [
+        "R3-0164",
+        "Provide evidence of supplier risk of mobile devices (item 3.164)?"
+      ],
+      [
+        "R3-0165",
+        "How often do you review patching of cloud subscriptions (item 3.165)?"
+      ],
+      [
+        "R3-0166",
+        "Confirm the owner of change management of mobile devices (item 3.166)?"
+      ],
+      [
+        "R3-0167",
+        "Who approves network segmentation of source code repositories (item 3.167)?"
+      ],
+      [
+        "R3-0168",
+        "Provide evidence of incident response of customer data exports (item 3.168)?"
+      ],
+      [
+        "R3-0169",
+        "Who approves physical security of privileged accounts (item 3.169)?"
+      ],
+      [
+        "R3-0170",
+        "Who approves supplier risk of cloud subscriptions (item 3.170)?"
+      ],
+      [
+        "R3-0171",
+        "How often do you review patching of service accounts (item 3.171)?"
+      ],
+      [
+        "R3-0172",
+        "Do you monitor physical security of privileged accounts (item 3.172)?"
+      ],
+      [
+        "R3-0173",
+        "Is there a documented process for supplier risk of service accounts (item 3.173)?"
+      ],
+      [
+        "R3-0174",
+        "How often do you review physical security of privileged accounts (item 3.174)?"
+      ],
+      [
+        "R3-0175",
+        "Are records kept for physical security of service accounts (item 3.175)?"
+      ],
+      [
+        "R3-0176",
+        "Do you monitor asset inventory of source code repositories (item 3.176)?"
+      ],
+      [
+        "R3-0177",
+        "Is there a documented process for logging of service accounts (item 3.177)?"
+      ],
+      [
+        "R3-0178",
+        "How often do you review backup of source code repositories (item 3.178)?"
+      ],
+      [
+        "R3-0179",
+        "Provide evidence of incident response of cloud subscriptions (item 3.179)?"
+      ],
+      [
+        "R3-0180",
+        "Is there a documented process for change management of source code repositories (item 3.180)?"
+      ],
+      [
+        "R3-0181",
+        "Who approves patching of mobile devices (item 3.181)?"
+      ],
+      [
+        "R3-0182",
+        "Who approves network segmentation of third-party connections (item 3.182)?"
+      ],
+      [
+        "R3-0183",
+        "How often do you review logging of production databases (item 3.183)?"
+      ],
+      [
+        "R3-0184",
+        "Provide evidence of asset inventory of service accounts (item 3.184)?"
+      ],
+      [
+        "R3-0185",
+        "Confirm the owner of patching of remote access (item 3.185)?"
+      ],
+      [
+        "R3-0186",
+        "Provide evidence of patching of customer data exports (item 3.186)?"
+      ],
+      [
+        "R3-0187",
+        "Who approves change management of third-party connections (item 3.187)?"
+      ],
+      [
+        "R3-0188",
+        "Do you monitor patching of remote access (item 3.188)?"
+      ],
+      [
+        "R3-0189",
+        "Do you monitor supplier risk of laptops (item 3.189)?"
+      ],
+      [
+        "R3-0190",
+        "Provide evidence of patching of laptops (item 3.190)?"
+      ],
+      [
+        "R3-0191",
+        "Provide evidence of change management of privileged accounts (item 3.191)?"
+      ],
+      [
+        "R3-0192",
+        "Provide evidence of network segmentation of service accounts (item 3.192)?"
+      ],
+      [
+        "R3-0193",
+        "Describe the controls for incident response of privileged accounts (item 3.193)?"
+      ],
+      [
+        "R3-0194",
+        "How often do you review training of mobile devices (item 3.194)?"
+      ],
+      [
+        "R3-0195",
+        "Provide evidence of patching of service accounts (item 3.195)?"
+      ],
+      [
+        "R3-0196",
+        "Are records kept for backup of cloud subscriptions (item 3.196)?"
+      ],
+      [
+        "R3-0197",
+        "Do you monitor backup of third-party connections (item 3.197)?"
+      ],
+      [
+        "R3-0198",
+        "Who approves network segmentation of cloud subscriptions (item 3.198)?"
+      ],
+      [
+        "R3-0199",
+        "Confirm the owner of access control of service accounts (item 3.199)?"
+      ],
+      [
+        "R3-0200",
+        "Provide evidence of asset inventory of source code repositories (item 3.200)?"
+      ],
+      [
+        "R3-0201",
+        "Do you monitor logging of production databases (item 3.201)?"
+      ],
+      [
+        "R3-0202",
+        "Describe the controls for encryption of customer data exports (item 3.202)?"
+      ],
+      [
+        "R3-0203",
+        "Confirm the owner of change management of third-party connections (item 3.203)?"
+      ],
+      [
+        "R3-0204",
+        "Provide evidence of asset inventory of privileged accounts (item 3.204)?"
+      ],
+      [
+        "R3-0205",
+        "Provide evidence of logging of source code repositories (item 3.205)?"
+      ],
+      [
+        "R3-0206",
+        "Describe the controls for access control of cloud subscriptions (item 3.206)?"
+      ],
+      [
+        "R3-0207",
+        "Are records kept for encryption of service accounts (item 3.207)?"
+      ],
+      [
+        "R3-0208",
+        "Describe the controls for asset inventory of cloud subscriptions (item 3.208)?"
+      ],
+      [
+        "R3-0209",
+        "Is there a documented process for supplier risk of remote access (item 3.209)?"
+      ],
+      [
+        "R3-0210",
+        "How often do you review logging of service accounts (item 3.210)?"
+      ],
+      [
+        "R3-0211",
+        "Who approves encryption of laptops (item 3.211)?"
+      ],
+      [
+        "R3-0212",
+        "Are records kept for change management of laptops (item 3.212)?"
+      ],
+      [
+        "R3-0213",
+        "Do you monitor backup of mobile devices (item 3.213)?"
+      ],
+      [
+        "R3-0214",
+        "Are records kept for encryption of remote access (item 3.214)?"
+      ],
+      [
+        "R3-0215",
+        "Is there a documented process for supplier risk of service accounts (item 3.215)?"
+      ],
+      [
+        "R3-0216",
+        "Confirm the owner of change management of third-party connections (item 3.216)?"
+      ],
+      [
+        "R3-0217",
+        "Who approves access control of production databases (item 3.217)?"
+      ],
+      [
+        "R3-0218",
+        "Provide evidence of supplier risk of production databases (item 3.218)?"
+      ],
+      [
+        "R3-0219",
+        "Describe the controls for physical security of laptops (item 3.219)?"
+      ],
+      [
+        "R3-0220",
+        "Confirm the owner of change management of laptops (item 3.220)?"
+      ],
+      [
+        "R3-0221",
+        "Is there a documented process for training of customer data exports (item 3.221)?"
+      ],
+      [
+        "R3-0222",
+        "How often do you review backup of mobile devices (item 3.222)?"
+      ],
+      [
+        "R3-0223",
+        "How often do you review backup of remote access (item 3.223)?"
+      ],
+      [
+        "R3-0224",
+        "How often do you review encryption of remote access (item 3.224)?"
+      ],
+      [
+        "R3-0225",
+        "Describe the controls for backup of cloud subscriptions (item 3.225)?"
+      ],
+      [
+        "R3-0226",
+        "Are records kept for logging of privileged accounts (item 3.226)?"
+      ],
+      [
+        "R3-0227",
+        "Are records kept for change management of privileged accounts (item 3.227)?"
+      ],
+      [
+        "R3-0228",
+        "Do you monitor supplier risk of privileged accounts (item 3.228)?"
+      ],
+      [
+        "R3-0229",
+        "Provide evidence of physical security of privileged accounts (item 3.229)?"
+      ],
+      [
+        "R3-0230",
+        "Describe the controls for change management of source code repositories (item 3.230)?"
+      ],
+      [
+        "R3-0231",
+        "Confirm the owner of backup of remote access (item 3.231)?"
+      ],
+      [
+        "R3-0232",
+        "Confirm the owner of incident response of privileged accounts (item 3.232)?"
+      ],
+      [
+        "R3-0233",
+        "Who approves incident response of production databases (item 3.233)?"
+      ],
+      [
+        "R3-0234",
+        "Who approves supplier risk of service accounts (item 3.234)?"
+      ],
+      [
+        "R3-0235",
+        "Provide evidence of patching of privileged accounts (item 3.235)?"
+      ],
+      [
+        "R3-0236",
+        "How often do you review asset inventory of service accounts (item 3.236)?"
+      ],
+      [
+        "R3-0237",
+        "How often do you review backup of laptops (item 3.237)?"
+      ],
+      [
+        "R3-0238",
+        "How often do you review incident response of source code repositories (item 3.238)?"
+      ],
+      [
+        "R3-0239",
+        "How often do you review training of third-party connections (item 3.239)?"
+      ],
+      [
+        "R3-0240",
+        "Describe the controls for supplier risk of cloud subscriptions (item 3.240)?"
+      ],
+      [
+        "R3-0241",
+        "Who approves supplier risk of remote access (item 3.241)?"
+      ],
+      [
+        "R3-0242",
+        "Who approves logging of mobile devices (item 3.242)?"
+      ],
+      [
+        "R3-0243",
+        "Are records kept for asset inventory of service accounts (item 3.243)?"
+      ],
+      [
+        "R3-0244",
+        "Are records kept for physical security of privileged accounts (item 3.244)?"
+      ],
+      [
+        "R3-0245",
+        "Provide evidence of patching of production databases (item 3.245)?"
+      ],
+      [
+        "R3-0246",
+        "Do you monitor patching of service accounts (item 3.246)?"
+      ],
+      [
+        "R3-0247",
+        "Are records kept for patching of service accounts (item 3.247)?"
+      ],
+      [
+        "R3-0248",
+        "Confirm the owner of backup of mobile devices (item 3.248)?"
+      ],
+      [
+        "R3-0249",
+        "Confirm the owner of patching of production databases (item 3.249)?"
+      ],
+      [
+        "R3-0250",
+        "Who approves change management of production databases (item 3.250)?"
+      ],
+      [
+        "R3-0251",
+        "Confirm the owner of supplier risk of laptops (item 3.251)?"
+      ],
+      [
+        "R3-0252",
+        "Is there a documented process for access control of privileged accounts (item 3.252)?"
+      ],
+      [
+        "R3-0253",
+        "Are records kept for change management of service accounts (item 3.253)?"
+      ],
+      [
+        "R3-0254",
+        "Provide evidence of supplier risk of third-party connections (item 3.254)?"
+      ],
+      [
+        "R3-0255",
+        "Is there a documented process for encryption of customer data exports (item 3.255)?"
+      ],
+      [
+        "R3-0256",
+        "Provide evidence of supplier risk of third-party connections (item 3.256)?"
+      ],
+      [
+        "R3-0257",
+        "Describe the controls for supplier risk of third-party connections (item 3.257)?"
+      ],
+      [
+        "R3-0258",
+        "Is there a documented process for patching of service accounts (item 3.258)?"
+      ],
+      [
+        "R3-0259",
+        "Do you monitor supplier risk of third-party connections (item 3.259)?"
+      ],
+      [
+        "R3-0260",
+        "Provide evidence of encryption of customer data exports (item 3.260)?"
+      ],
+      [
+        "R3-0261",
+        "Describe the controls for training of source code repositories (item 3.261)?"
+      ],
+      [
+        "R3-0262",
+        "Are records kept for incident response of production databases (item 3.262)?"
+      ],
+      [
+        "R3-0263",
+        "Describe the controls for backup of privileged accounts (item 3.263)?"
+      ],
+      [
+        "R3-0264",
+        "Are records kept for asset inventory of third-party connections (item 3.264)?"
+      ],
+      [
+        "R3-0265",
+        "Provide evidence of encryption of laptops (item 3.265)?"
+      ],
+      [
+        "R3-0266",
+        "Do you monitor asset inventory of remote access (item 3.266)?"
+      ],
+      [
+        "R3-0267",
+        "Who approves patching of customer data exports (item 3.267)?"
+      ],
+      [
+        "R3-0268",
+        "Is there a documented process for logging of mobile devices (item 3.268)?"
+      ],
+      [
+        "R3-0269",
+        "Describe the controls for physical security of source code repositories (item 3.269)?"
+      ],
+      [
+        "R3-0270",
+        "Is there a documented process for logging of remote access (item 3.270)?"
+      ],
+      [
+        "R3-0271",
+        "Do you monitor incident response of service accounts (item 3.271)?"
+      ],
+      [
+        "R3-0272",
+        "How often do you review patching of production databases (item 3.272)?"
+      ],
+      [
+        "R3-0273",
+        "Confirm the owner of logging of source code repositories (item 3.273)?"
+      ],
+      [
+        "R3-0274",
+        "Who approves patching of remote access (item 3.274)?"
+      ],
+      [
+        "R3-0275",
+        "Describe the controls for asset inventory of laptops (item 3.275)?"
+      ],
+      [
+        "R3-0276",
+        "Are records kept for backup of production databases (item 3.276)?"
+      ],
+      [
+        "R3-0277",
+        "Are records kept for asset inventory of remote access (item 3.277)?"
+      ],
+      [
+        "R3-0278",
+        "Confirm the owner of network segmentation of mobile devices (item 3.278)?"
+      ],
+      [
+        "R3-0279",
+        "Who approves backup of remote access (item 3.279)?"
+      ],
+      [
+        "R3-0280",
+        "Do you monitor asset inventory of production databases (item 3.280)?"
+      ],
+      [
+        "R3-0281",
+        "Do you monitor physical security of laptops (item 3.281)?"
+      ],
+      [
+        "R3-0282",
+        "Confirm the owner of training of cloud subscriptions (item 3.282)?"
+      ],
+      [
+        "R3-0283",
+        "Is there a documented process for supplier risk of remote access (item 3.283)?"
+      ],
+      [
+        "R3-0284",
+        "Describe the controls for change management of mobile devices (item 3.284)?"
+      ],
+      [
+        "R3-0285",
+        "Do you monitor asset inventory of customer data exports (item 3.285)?"
+      ],
+      [
+        "R3-0286",
+        "Provide evidence of incident response of laptops (item 3.286)?"
+      ],
+      [
+        "R3-0287",
+        "Is there a documented process for training of remote access (item 3.287)?"
+      ],
+      [
+        "R3-0288",
+        "How often do you review incident response of customer data exports (item 3.288)?"
+      ],
+      [
+        "R3-0289",
+        "Do you monitor encryption of remote access (item 3.289)?"
+      ],
+      [
+        "R3-0290",
+        "How often do you review network segmentation of laptops (item 3.290)?"
+      ],
+      [
+        "R3-0291",
+        "How often do you review logging of source code repositories (item 3.291)?"
+      ],
+      [
+        "R3-0292",
+        "How often do you review network segmentation of third-party connections (item 3.292)?"
+      ],
+      [
+        "R3-0293",
+        "Provide evidence of incident response of customer data exports (item 3.293)?"
+      ],
+      [
+        "R3-0294",
+        "Do you monitor physical security of laptops (item 3.294)?"
+      ],
+      [
+        "R3-0295",
+        "Are records kept for asset inventory of customer data exports (item 3.295)?"
+      ],
+      [
+        "R3-0296",
+        "Do you monitor training of mobile devices (item 3.296)?"
+      ],
+      [
+        "R3-0297",
+        "Describe the controls for change management of customer data exports (item 3.297)?"
+      ],
+      [
+        "R3-0298",
+        "How often do you review network segmentation of laptops (item 3.298)?"
+      ],
+      [
+        "R3-0299",
+        "Describe the controls for training of mobile devices (item 3.299)?"
+      ],
+      [
+        "R3-0300",
+        "Describe the controls for backup of remote access (item 3.300)?"
+      ]
+    ],
+    "note": "AC7 large file: section rows every 25 rows; guideline about 15 min for 3,400 rows"
+  },
+  "TD-28_evidence_id_col_a.xlsx": {
+    "language": "en",
+    "count": 7,
+    "questions": [
+      [
+        "E-01",
+        "Please provide the approved AI usage policy and the date of its last review."
+      ],
+      [
+        "E-02",
+        "Please provide a population of changes to the AI solution during the audit period."
+      ],
+      [
+        "E-03",
+        "Describe how access to the model administration console is granted and revoked."
+      ],
+      [
+        "E-04",
+        "Please provide evidence of monitoring and review performed during the audit period, including performance, security and bias checks."
+      ],
+      [
+        "E-05",
+        "Please provide the list of third parties that process prompts or outputs."
+      ],
+      [
+        "E-06",
+        "Please provide evidence of monitoring and review performed during the audit period, including performance, security and bias checks where applicable."
+      ],
+      [
+        "E-07",
+        "please provide the approved AI usage policy and the date of its last review"
+      ]
+    ],
+    "duplicates": {
+      "exact": [
+        "E-07"
+      ],
+      "near": [
+        "E-06"
+      ],
+      "never": [
+        "E-02",
+        "E-03",
+        "E-05"
+      ]
+    }
+  },
+  "TD-28b_evidence_screenshot.png": {
+    "language": "en",
+    "count": 7,
+    "path": "vision",
+    "questions": [
+      [
+        "E-01",
+        "Please provide the approved AI usage policy and the date of its last review."
+      ],
+      [
+        "E-02",
+        "Please provide a population of changes to the AI solution during the audit period."
+      ],
+      [
+        "E-03",
+        "Describe how access to the model administration console is granted and revoked."
+      ],
+      [
+        "E-04",
+        "Please provide evidence of monitoring and review performed during the audit period, including performance, security"
+      ],
+      [
+        "E-05",
+        "Please provide the list of third parties that process prompts or outputs."
+      ],
+      [
+        "E-06",
+        "Please provide evidence of monitoring and review performed during the audit period, including performance, security"
+      ],
+      [
+        "E-07",
+        "please provide the approved AI usage policy and the date of its last review"
+      ]
+    ]
+  }
+}
