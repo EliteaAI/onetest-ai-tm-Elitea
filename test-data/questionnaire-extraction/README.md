@@ -1,6 +1,6 @@
 # Questionnaire extraction test data (#7361)
 
-Used by ELITEA-5504..5522. Every file is synthetic, except the Brind files (client data, not committed: ask the QA team for `TD-01s_brind_short_3sheets.xlsx` and `Brind adatfeltöltő v3.1.xlsx`).
+Used by ELITEA-5504..5523. Every file is synthetic, except the Brind files (client data, not committed: ask the QA team for `TD-01s_brind_short_3sheets.xlsx` and `Brind adatfeltöltő v3.1.xlsx`).
 
 The expected questions (number + text, language, count) of each file are in `EXPECTED.json`. A file passes when at least 95% of its numbers and texts match.
 
@@ -23,6 +23,7 @@ The expected questions (number + text, language, count) of each file are in `EXP
 | `TD-26_two_row_header_merged_groups.xlsx` | Two header rows, merged group cells, "Q-01 text" in one cell, pre-filled answers | 6 (Q-01 …) | 5522 |
 | `TD-28_evidence_id_col_a.xlsx` | Evidence request list with the id in column A, an exact (E-07) and a near-duplicate (E-06) | 7 (E-01 …) | 5511, 5514 |
 | `TD-28b_evidence_screenshot.png` | The same table as a screenshot (row number + id + request) | 7 | 5508 |
+| `TD-29_merged_context_cell.xlsx` | One merged context cell per 5 questions, left (column B) and right (column E) of the questions | 30, each with its block context | 5523 |
 | `TD-27_large_1200q_3sheets.xlsx` | 1,200 questions in 3 sheets, section rows, noise columns | 1,200 (R1-0001 …) | 5513 |
 | `TD-01s_brind_short_3sheets.xlsx` (not committed) | Help sheet + EPAM 76, AACS 85, CCTV 65; numbers in column D, texts in column E | 226 | 5512 |
 
@@ -38,4 +39,4 @@ The expected questions (number + text, language, count) of each file are in `EXP
 
 ## Regenerating
 
-`make_td20_26.py`, `make_td27_large.py` and `make_td28.py` rebuild TD-20..TD-28 in this folder and update `EXPECTED.json` (needs `openpyxl` and `python-docx`). The layouts copy real questionnaires (an automotive ISA workbook, an audit evidence list, a NIS2 workbook, an answered vendor Q&A, a control-area mapping); every text is invented.
+`make_td20_26.py`, `make_td27_large.py`, `make_td28.py` and `make_td29.py` rebuild TD-20..TD-29 in this folder and update `EXPECTED.json` (needs `openpyxl` and `python-docx`). The layouts copy real questionnaires (an automotive ISA workbook, an audit evidence list, a NIS2 workbook, an answered vendor Q&A, a control-area mapping); every text is invented.
