@@ -5434,5 +5434,164 @@
         "please provide the approved AI usage policy and the date of its last review"
       ]
     ]
+  },
+  "TD-29_merged_context_cell.xlsx": {
+    "language": "en",
+    "count": 30,
+    "questions": [
+      [
+        "C-1",
+        "Which Azure region hosts production data?"
+      ],
+      [
+        "C-2",
+        "Is a secondary region used for disaster recovery?"
+      ],
+      [
+        "C-3",
+        "Who can access the Azure subscription?"
+      ],
+      [
+        "C-4",
+        "How are Azure resources backed up?"
+      ],
+      [
+        "C-5",
+        "Is customer data stored outside the EU?"
+      ],
+      [
+        "A-1",
+        "Which model provider processes the prompts?"
+      ],
+      [
+        "A-2",
+        "Are prompts used to train the model?"
+      ],
+      [
+        "A-3",
+        "How long are prompts and outputs retained?"
+      ],
+      [
+        "A-4",
+        "Can customers switch the AI features off?"
+      ],
+      [
+        "A-5",
+        "Is a human always in the loop before output is sent?"
+      ],
+      [
+        "S-1",
+        "Which countries is support given from?"
+      ],
+      [
+        "S-2",
+        "Do support engineers access customer data?"
+      ],
+      [
+        "S-3",
+        "How is support access logged?"
+      ],
+      [
+        "S-4",
+        "What is the response time for a critical ticket?"
+      ],
+      [
+        "S-5",
+        "Is support subcontracted?"
+      ],
+      [
+        "RC-1",
+        "Which Azure region hosts production data?"
+      ],
+      [
+        "RC-2",
+        "Is a secondary region used for disaster recovery?"
+      ],
+      [
+        "RC-3",
+        "Who can access the Azure subscription?"
+      ],
+      [
+        "RC-4",
+        "How are Azure resources backed up?"
+      ],
+      [
+        "RC-5",
+        "Is customer data stored outside the EU?"
+      ],
+      [
+        "RA-1",
+        "Which model provider processes the prompts?"
+      ],
+      [
+        "RA-2",
+        "Are prompts used to train the model?"
+      ],
+      [
+        "RA-3",
+        "How long are prompts and outputs retained?"
+      ],
+      [
+        "RA-4",
+        "Can customers switch the AI features off?"
+      ],
+      [
+        "RA-5",
+        "Is a human always in the loop before output is sent?"
+      ],
+      [
+        "RS-1",
+        "Which countries is support given from?"
+      ],
+      [
+        "RS-2",
+        "Do support engineers access customer data?"
+      ],
+      [
+        "RS-3",
+        "How is support access logged?"
+      ],
+      [
+        "RS-4",
+        "What is the response time for a critical ticket?"
+      ],
+      [
+        "RS-5",
+        "Is support subcontracted?"
+      ]
+    ],
+    "context": {
+      "C-1": "Cloud hosting: the service runs in the vendor's own Azure tenant in the EU (West Europe). Customer data never leaves the EU.",
+      "C-2": "Cloud hosting: the service runs in the vendor's own Azure tenant in the EU (West Europe). Customer data never leaves the EU.",
+      "C-3": "Cloud hosting: the service runs in the vendor's own Azure tenant in the EU (West Europe). Customer data never leaves the EU.",
+      "C-4": "Cloud hosting: the service runs in the vendor's own Azure tenant in the EU (West Europe). Customer data never leaves the EU.",
+      "C-5": "Cloud hosting: the service runs in the vendor's own Azure tenant in the EU (West Europe). Customer data never leaves the EU.",
+      "A-1": "AI features: the product sends prompts to a large language model to draft answers. Users review every draft.",
+      "A-2": "AI features: the product sends prompts to a large language model to draft answers. Users review every draft.",
+      "A-3": "AI features: the product sends prompts to a large language model to draft answers. Users review every draft.",
+      "A-4": "AI features: the product sends prompts to a large language model to draft answers. Users review every draft.",
+      "A-5": "AI features: the product sends prompts to a large language model to draft answers. Users review every draft.",
+      "S-1": "Support: support is given by the vendor's own staff in two locations, 8x5.",
+      "S-2": "Support: support is given by the vendor's own staff in two locations, 8x5.",
+      "S-3": "Support: support is given by the vendor's own staff in two locations, 8x5.",
+      "S-4": "Support: support is given by the vendor's own staff in two locations, 8x5.",
+      "S-5": "Support: support is given by the vendor's own staff in two locations, 8x5.",
+      "RC-1": "Cloud hosting: the service runs in the vendor's own Azure tenant in the EU (West Europe). Customer data never leaves the EU.",
+      "RC-2": "Cloud hosting: the service runs in the vendor's own Azure tenant in the EU (West Europe). Customer data never leaves the EU.",
+      "RC-3": "Cloud hosting: the service runs in the vendor's own Azure tenant in the EU (West Europe). Customer data never leaves the EU.",
+      "RC-4": "Cloud hosting: the service runs in the vendor's own Azure tenant in the EU (West Europe). Customer data never leaves the EU.",
+      "RC-5": "Cloud hosting: the service runs in the vendor's own Azure tenant in the EU (West Europe). Customer data never leaves the EU.",
+      "RA-1": "AI features: the product sends prompts to a large language model to draft answers. Users review every draft.",
+      "RA-2": "AI features: the product sends prompts to a large language model to draft answers. Users review every draft.",
+      "RA-3": "AI features: the product sends prompts to a large language model to draft answers. Users review every draft.",
+      "RA-4": "AI features: the product sends prompts to a large language model to draft answers. Users review every draft.",
+      "RA-5": "AI features: the product sends prompts to a large language model to draft answers. Users review every draft.",
+      "RS-1": "Support: support is given by the vendor's own staff in two locations, 8x5.",
+      "RS-2": "Support: support is given by the vendor's own staff in two locations, 8x5.",
+      "RS-3": "Support: support is given by the vendor's own staff in two locations, 8x5.",
+      "RS-4": "Support: support is given by the vendor's own staff in two locations, 8x5.",
+      "RS-5": "Support: support is given by the vendor's own staff in two locations, 8x5."
+    },
+    "note": "each question must carry the merged context of its block as file_context"
   }
 }
