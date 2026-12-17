@@ -4,7 +4,8 @@ The context cases (ELITEA-5544..5552) use one small synthetic file. Cases 5544-5
 
 | File | Rows | Used by |
 |---|---|---|
-| `TD-30_context_levels.xlsx` | 4 questions in 2 sheets | 5547-5549, 5551 (any small file for 5552) |
+| `TD-30_context_levels.xlsx` | 4 questions in 2 sheets | 5547, 5549, 5551 (any small file for 5552) |
+| `TD-31_context_each_level.xlsx` | 9 questions in 2 sheets, column C = file context | 5548 (build with `python make_td31.py`) |
 
 TD-30 questions:
 
@@ -27,3 +28,21 @@ Contexts to create (the texts give different answers, so you can tell which leve
 Use a source that does not mention these names or teams, so each answer can come only from a context (Suggested, `context_only`, no reference).
 
 Note: the extraction may give generated numbers (gen-1 … gen-4) instead of G-1 …; find the rows by their text.
+
+## TD-31 (ELITEA-5548)
+
+One made-up fact per level, and four conflicts. The contexts and the run text are in the case.
+
+| Sheet | No | Question | Expected |
+|---|---|---|---|
+| General | L-Q | parking app code name | KESTREL (question) |
+| General | L-R | visitor Wi-Fi name | MANGO-GUEST (run) |
+| General | L-O | visitor badge colour | teal (overall) |
+| General | L-F | meeting room booking | 3 days (file, column C) |
+| General | C-3 | staff gym name | Core Studio (run beats overall) |
+| General | C-4 | fire drill weekday | Monday (overall beats file "Thursday") |
+| Facilities | L-G | server room floor | 7 (group) |
+| Facilities | C-1 | staff canteen name | Blue Heron (question beats group, run, overall) |
+| Facilities | C-2 | bike room name | Spoke Garage (group beats run, overall) |
+
+Note: a fact a source document states beats every context. With TD-30 on Jira Cloud CRM, "What is our company name?" is answered EPAM from CRM-4, which says so.
