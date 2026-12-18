@@ -1,0 +1,35 @@
+state:
+  input:
+    type: str
+  messages:
+    type: list
+entry_point: List
+nodes:
+  - id: List
+    type: toolkit
+    input: []
+    input_mapping:
+      bucket_name:
+        type: fixed
+        value: qa-cv
+    output:
+      - messages
+    structured_output: false
+    tool: list_files
+    toolkit_name: QA-CV-Artifact
+    transition: Ask
+  - id: Ask
+    type: agent
+    input:
+      - input
+    input_mapping:
+      chat_history:
+        type: fixed
+        value: []
+      task:
+        type: fstring
+        value: '{input}'
+    output:
+      - messages
+    tool: QA-CV-Agent
+    transition: END
