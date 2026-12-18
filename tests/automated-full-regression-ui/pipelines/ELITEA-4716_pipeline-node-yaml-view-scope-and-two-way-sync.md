@@ -72,4 +72,4 @@ The node YAML tab is scoped to one node, matches the page Yaml, and stays in syn
 - Node YAML includes other nodes or pipeline-level keys.
 - Any edit does not propagate, or the unknown key is stripped.
 
-**Notes:** Renaming a node does not update other nodes' references — enhancement EliteaAI/elitea_issues#7408, out of scope for this case.
+**Notes:** Renaming a node updates other nodes' references (EliteaAI/elitea_issues#7408, R-2.0.9). This is checked in the rename-references cases, not here.
