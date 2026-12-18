@@ -21,7 +21,7 @@ requirements: [EliteaAI/elitea_issues#7158]
 - Save disabled while any error is shown
 - Invalid YAML: inline error, nothing applied, page Yaml unaffected
 - Fix / Discard YAML Changes on Flow switch and on panel close
-- Known: elitea_issues#7408 — renaming does not update other nodes' references (enhancement, out of scope)
+- Renaming via `id` also updates other nodes' references (elitea_issues#7408, R-2.0.9)
 - See ELITEA-4717 for the main flow
 
 ## Preconditions
@@ -46,7 +46,7 @@ requirements: [EliteaAI/elitea_issues#7158]
 | 7 | Click **Fix**. | Modal closes; stays in YAML with the error shown. |
 | 8 | Click ✕ to close the panel. | The same modal appears. |
 | 9 | Click **Discard YAML Changes**. | The node YAML reverts to the last valid version; no partial changes. |
-| 10 | After the rename in step 1, observe the edge from Code Node. | Known: elitea_issues#7408 — references in other nodes are not updated (connection disappears until reselected). Not a failure of this case. |
+| 10 | After the rename in step 1, observe the edge from Code Node. | The edge is kept and Code Node now points to `LLM renamed` (references are updated, elitea_issues#7408). |
 
 ## Expected Final State
 

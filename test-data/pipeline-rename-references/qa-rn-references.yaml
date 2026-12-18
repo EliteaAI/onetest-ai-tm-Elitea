@@ -1,0 +1,84 @@
+state:
+  input:
+    type: str
+  messages:
+    type: list
+  category:
+    type: str
+entry_point: Classify
+interrupt_before:
+  - Summarize
+interrupt_after:
+  - Summarize
+nodes:
+  - id: Classify
+    type: llm
+    input:
+      - input
+    input_mapping:
+      chat_history:
+        type: fixed
+        value: []
+      system:
+        type: fixed
+        value: Answer with one word, summary or other.
+      task:
+        type: fstring
+        value: '{input}'
+    output:
+      - category
+    structured_output: false
+    transition: Route
+  - id: Route
+    type: router
+    condition: |
+      {% if 'summary' in category|lower %}
+      Summarize
+      {% else %}
+      Decide
+      {% endif %}
+    default_output: Summarize
+    input:
+      - category
+    routes:
+      - Summarize
+      - Decide
+  - id: Decide
+    type: decision
+    description: Go to Summarize when the input is plain text, otherwise go to Review.
+    nodes:
+      - Summarize
+      - Review
+    default_output: Summarize
+    input:
+      - input
+  - id: Review
+    type: hitl
+    user_message:
+      type: fixed
+      value: Approve the summary?
+    routes:
+      approve: Summarize
+      edit: Summarize
+      reject: END
+    edit_state_key: input
+    input:
+      - input
+  - id: Summarize
+    type: llm
+    input:
+      - input
+    input_mapping:
+      chat_history:
+        type: fixed
+        value: []
+      system:
+        type: fixed
+        value: Summarize the text in one sentence.
+      task:
+        type: fstring
+        value: '{input}'
+    output:
+      - messages
+    structured_output: false
+    transition: END
