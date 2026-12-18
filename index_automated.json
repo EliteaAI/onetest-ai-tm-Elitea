@@ -16323,11 +16323,14 @@
       "owner": "",
       "tags": [
         "feat:backup-restore",
+        "feat:skills",
         "regression",
-        "r-2.0.8"
+        "r-2.0.8",
+        "r-2.0.9"
       ],
       "requirements": [
-        "EliteaAI/elitea_issues#6907"
+        "EliteaAI/elitea_issues#6907",
+        "EliteaAI/elitea_issues#7477"
       ],
       "automation_test_id": [],
       "targets": [],
@@ -16347,11 +16350,14 @@
       "owner": "",
       "tags": [
         "feat:backup-restore",
+        "feat:skills",
         "regression",
-        "r-2.0.8"
+        "r-2.0.8",
+        "r-2.0.9"
       ],
       "requirements": [
-        "EliteaAI/elitea_issues#6907"
+        "EliteaAI/elitea_issues#6907",
+        "EliteaAI/elitea_issues#7477"
       ],
       "automation_test_id": [],
       "targets": [],
@@ -16530,6 +16536,84 @@
       "dependencies": [],
       "known_issues": [],
       "path": "tests/automated-full-regression-ui/settings/backup-restore/ELITEA-4627_regression-viewer-has-no-backuprestore-access-editor-can-onl.md"
+    },
+    {
+      "id": "ELITEA-5558",
+      "title": "[Regression] Skill attachments round trip into another project keeps files, script execution and instructions",
+      "status": "draft",
+      "execution_type": "manual",
+      "type": "regression",
+      "priority": "critical",
+      "size": "",
+      "module": "project-backup-restore",
+      "owner": "",
+      "tags": [
+        "feat:skills",
+        "feat:backup-restore",
+        "regression",
+        "r-2.0.9"
+      ],
+      "requirements": [
+        "EliteaAI/elitea_issues#7477",
+        "EliteaAI/elitea_issues#7722"
+      ],
+      "automation_test_id": [],
+      "targets": [],
+      "dependencies": [],
+      "known_issues": [],
+      "path": "tests/automated-full-regression-ui/settings/backup-restore/ELITEA-5558_regression-skill-attachments-round-trip-into-another-project.md"
+    },
+    {
+      "id": "ELITEA-5559",
+      "title": "[Regression] Restore without skill attachments reports them missing with a clear message, and a later restore with attachments fills them in",
+      "status": "draft",
+      "execution_type": "manual",
+      "type": "regression",
+      "priority": "high",
+      "size": "",
+      "module": "project-backup-restore",
+      "owner": "",
+      "tags": [
+        "feat:skills",
+        "feat:backup-restore",
+        "regression",
+        "r-2.0.9"
+      ],
+      "requirements": [
+        "EliteaAI/elitea_issues#7477",
+        "EliteaAI/elitea_issues#7726"
+      ],
+      "automation_test_id": [],
+      "targets": [],
+      "dependencies": [],
+      "known_issues": [],
+      "path": "tests/automated-full-regression-ui/settings/backup-restore/ELITEA-5559_regression-restore-without-skill-attachments-reports-them-mi.md"
+    },
+    {
+      "id": "ELITEA-5560",
+      "title": "[Regression] Merge restore of a backup with schedules completes and restores the schedules",
+      "status": "draft",
+      "execution_type": "manual",
+      "type": "regression",
+      "priority": "critical",
+      "size": "",
+      "module": "project-backup-restore",
+      "owner": "",
+      "tags": [
+        "feat:skills",
+        "feat:backup-restore",
+        "regression",
+        "r-2.0.9"
+      ],
+      "requirements": [
+        "EliteaAI/elitea_issues#7477",
+        "EliteaAI/elitea_issues#7801"
+      ],
+      "automation_test_id": [],
+      "targets": [],
+      "dependencies": [],
+      "known_issues": [],
+      "path": "tests/automated-full-regression-ui/settings/backup-restore/ELITEA-5560_regression-merge-restore-of-a-backup-with-schedules-complete.md"
     },
     {
       "id": "ELITEA-4656",
