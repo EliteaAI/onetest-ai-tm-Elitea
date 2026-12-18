@@ -24,6 +24,9 @@ requirements: [EliteaAI/elitea_issues#6907, EliteaAI/elitea_issues#7477]
   - **File 4:** in Project A, import a skill from a ZIP with attached files, then back up with **"Do not
     include chats"** + **"Include attachments"**. With backup encryption off this is a plain `.zip`.
 
+### Test Data
+File 4 uses a skill with attached files from `test-data/backup-restore-skill-files/` in this repo (see its `README.md`). **Example:** import `backup-check-skill.zip`; then N = 4, and the step 5 line reads `Skill attachments: 4 total, 0 present, 4 uploaded, 0 missing`.
+
 ### Steps
 | # | Action | Expected Result |
 |---|---|---|

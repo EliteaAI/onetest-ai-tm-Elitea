@@ -19,6 +19,9 @@ requirements: [EliteaAI/elitea_issues#6907, EliteaAI/elitea_issues#7477]
   conversations) at the time of this test.
 - Project A has no skills with attached files (no skill imported from a ZIP).
 
+### Test Data
+Skill attachments section only: no data needed (Project A must have **no** skill with attached files). For the opposite case, see ELITEA-5553 and the test data folder `test-data/backup-restore-skill-files/`.
+
 ### Steps
 | # | Action | Expected Result |
 |---|---|---|

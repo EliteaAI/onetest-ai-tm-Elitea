@@ -16,27 +16,33 @@ requirements: [EliteaAI/elitea_issues#7477, EliteaAI/elitea_issues#7722]
 
 ### Preconditions
 - User is logged in to `{{base_url}}` as a project admin.
-- Project A, File W and File N as in ELITEA-5553 (both taken from Project A).
+- **Project A:** a team project whose skills have attached files, and an agent that uses them. Example setup:
+  "Source project setup (Project A)" in the test data README.
+- Two backups of Project A, made as in "Backups made from Project A" in the README (or ELITEA-5553 steps 6–7):
+  - **File W:** "Include attachments";
+  - **File N:** "Do not include attachments".
 
 ### Test Data
-| Variant | Backup | Expected skill line |
-|---|---|---|
-| With skill attachments | File W | `5 total, 5 present, 0 uploaded, 0 missing` |
-| Without skill attachments | File N | `5 total, 5 present, 0 uploaded, 0 missing` (the content is still stored in Project A) |
+Folder: `test-data/backup-restore-skill-files/` in this repo (see its `README.md`).
+
+| Variant | Backup | Expected skill line (generic) | Example |
+|---|---|---|---|
+| With skill attachments | File W | `N total, N present, 0 uploaded, 0 missing` | `5 total, 5 present, 0 uploaded, 0 missing` |
+| Without skill attachments | File N | `N total, N present, 0 uploaded, 0 missing` (the content is still stored in Project A) | `5 total, 5 present, 0 uploaded, 0 missing` |
 
 ### Steps
 | # | Action | Expected Result |
 |---|---|---|
 | 1 | In Project A, open **Restore from the Backup** and choose **File W**. | No foreign-data notice, and no merge warning. |
-| 2 | Tick **"Replace existing data - do not merge"**. Select **"Do not restore chats"**. Leave **Preview only** ticked and click **Preview**. | **"Dry run finished"**. Chat tables are listed as skipped. **"Skill attachments: 5 total, 5 present, 0 uploaded, 0 missing"**. |
+| 2 | Tick **"Replace existing data - do not merge"**. Select **"Do not restore chats"**. Leave **Preview only** ticked and click **Preview**. | **"Dry run finished"**. The chat tables are listed as skipped. **"Skill attachments: N total, N present, 0 uploaded, 0 missing"**. |
 | 3 | Untick **Preview only** and click **Restore**. | **"Restore applied"** with the same skill line. No toast. |
-| 4 | Open `backup-check-skill` → `scripts/word_stats.py`, then look at its instructions. | The file opens. The instructions are unchanged, not `***REDACTED***` (#7722). |
-| 5 | Repeat steps 1–4 with **File N**. | Same results: 5 present, 0 uploaded, 0 missing. No toast. Files open, and the instructions are unchanged. |
-| 6 | Run the agent with the run prompt. | Same answer as the baseline. |
+| 4 | Open a skill with files → open its script file, then look at its instructions. | The file opens. The instructions are unchanged and not `***REDACTED***` (#7722). **Example:** `backup-check-skill` → `scripts/word_stats.py`. |
+| 5 | Repeat steps 1–4 with **File N**. | Same results: N present, 0 uploaded, 0 missing. No toast. The files open and the instructions are unchanged. |
+| 6 | In a new chat with the agent, send the run prompt. | The answer matches the baseline. **Example:** see "Expected answer" in the README. |
 
 ### Expected Final State
 Restoring a project from its own backup, with or without skill attachments, changes nothing in its skills.
 
 ### Pass/Fail Criteria
-**Pass:** Both variants report 5 present / 0 uploaded / 0 missing. Files open, and the instructions are identical to before the restore.
+**Pass:** Both variants report N present / 0 uploaded / 0 missing. Files open, and the instructions are identical to before the restore.
 **Fail:** Any file reported missing or uploaded, a file unreadable after the restore, or the instructions changed or redacted.

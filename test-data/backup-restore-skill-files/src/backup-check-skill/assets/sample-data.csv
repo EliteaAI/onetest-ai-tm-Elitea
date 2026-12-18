@@ -1,0 +1,6 @@
+task,owner,points
+write checklist,qa,10
+create backup,qa,20
+restore backup,qa,30
+open skill files,qa,40
+run agent,qa,50

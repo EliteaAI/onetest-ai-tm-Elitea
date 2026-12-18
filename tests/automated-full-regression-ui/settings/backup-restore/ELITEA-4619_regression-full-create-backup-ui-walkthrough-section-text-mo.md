@@ -19,6 +19,9 @@ requirements: [EliteaAI/elitea_issues#6907, EliteaAI/elitea_issues#7477]
   message).
 - Project A also has 1 skill imported from a ZIP with attached files.
 
+### Test Data
+The skill with attached files comes from `test-data/backup-restore-skill-files/` in this repo (see its `README.md`); the chat attachment can be any file. **Example:** import `backup-check-skill.zip` (N = 4) and attach `chat-attachment-7477.txt`; the step 2 count line then reads `4 attached files · ~<size>`.
+
 ### Steps
 | # | Action | Expected Result |
 |---|---|---|

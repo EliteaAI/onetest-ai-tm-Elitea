@@ -20,6 +20,9 @@ requirements: [EliteaAI/elitea_issues#6907, EliteaAI/elitea_issues#7477]
   a ZIP with attached files, and the backup uses **"Include attachments"**.
 - A second, brand-new project ("Project B") with zero chats, to restore into.
 
+### Test Data
+The skill with attached files comes from `test-data/backup-restore-skill-files/` in this repo (see its `README.md`); the chat attachment can be any file. **Example:** import `backup-check-skill.zip` (N = 4) and attach `chat-attachment-7477.txt`; the skill line then reads `Skill attachments: 4 total, 0 present, 4 uploaded, 0 missing`, and in step 6 `references/task-management-guidelines.md` shows `Code word: BLUE-FALCON-7477`.
+
 ### Steps
 | # | Action | Expected Result |
 |---|---|---|
