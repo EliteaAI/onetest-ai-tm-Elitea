@@ -1,5 +1,5 @@
 ---
-id: ELITEA-5602
+id: ELITEA-5642
 title: "Compare Versions — Run settings & Schedules step compares the step limit and pairs schedules by name"
 priority: high
 type: functional
@@ -10,7 +10,7 @@ tags: [feat:pipelines, r-2.0.9, epic:7323]
 requirements: [EliteaAI/elitea_issues#7324]
 ---
 
-# ELITEA-5602: Compare Versions — Run settings & Schedules step compares the step limit and pairs schedules by name
+# ELITEA-5642: Compare Versions — Run settings & Schedules step compares the step limit and pairs schedules by name
 
 **Module:** pipelines · **Priority:** high · **Type:** functional
 

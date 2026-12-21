@@ -1,5 +1,5 @@
 ---
-id: ELITEA-5604
+id: ELITEA-5644
 title: "Regression — Invalid YAML blocks saving; save an edit from the pipeline compare and discard an unsaved one"
 priority: high
 type: regression
@@ -10,13 +10,13 @@ tags: [automated:UI:regression, feat:pipelines, r-2.0.9, epic:7323]
 requirements: [EliteaAI/elitea_issues#7324]
 ---
 
-# ELITEA-5604: Regression — Invalid YAML blocks saving; save an edit from the pipeline compare and discard an unsaved one
+# ELITEA-5644: Regression — Invalid YAML blocks saving; save an edit from the pipeline compare and discard an unsaved one
 
 **Module:** pipelines · **Priority:** high · **Type:** regression
 
 **Objective:** Automatable check that compare saves one side and asks before discarding.
 
-Manual source: ELITEA-5598, ELITEA-5599.
+Manual source: ELITEA-5638, ELITEA-5639.
 
 ## Preconditions
 

@@ -1,5 +1,5 @@
 ---
-id: ELITEA-5593
+id: ELITEA-5633
 title: "Compare Versions — Entry shown only for pipelines with 2+ versions and for users who can edit"
 priority: critical
 type: functional
@@ -10,7 +10,7 @@ tags: [feat:pipelines, r-2.0.9, epic:7323]
 requirements: [EliteaAI/elitea_issues#7324]
 ---
 
-# ELITEA-5593: Compare Versions — Entry shown only for pipelines with 2+ versions and for users who can edit
+# ELITEA-5633: Compare Versions — Entry shown only for pipelines with 2+ versions and for users who can edit
 
 **Module:** pipelines · **Priority:** critical · **Type:** functional
 

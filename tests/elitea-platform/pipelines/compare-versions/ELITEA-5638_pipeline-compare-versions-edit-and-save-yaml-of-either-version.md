@@ -1,5 +1,5 @@
 ---
-id: ELITEA-5598
+id: ELITEA-5638
 title: "Compare Versions — Edit and save the YAML of either version from the compare dialog"
 priority: critical
 type: functional
@@ -10,7 +10,7 @@ tags: [feat:pipelines, r-2.0.9, epic:7323]
 requirements: [EliteaAI/elitea_issues#7324]
 ---
 
-# ELITEA-5598: Compare Versions — Edit and save the YAML of either version from the compare dialog
+# ELITEA-5638: Compare Versions — Edit and save the YAML of either version from the compare dialog
 
 **Module:** pipelines · **Priority:** critical · **Type:** functional
 

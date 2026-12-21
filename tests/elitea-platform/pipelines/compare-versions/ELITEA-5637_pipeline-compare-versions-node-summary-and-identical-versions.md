@@ -1,5 +1,5 @@
 ---
-id: ELITEA-5597
+id: ELITEA-5637
 title: "Compare Versions — Node summary counts added, removed and changed nodes by id; identical versions show No differences"
 priority: high
 type: functional
@@ -10,7 +10,7 @@ tags: [feat:pipelines, r-2.0.9, epic:7323]
 requirements: [EliteaAI/elitea_issues#7324]
 ---
 
-# ELITEA-5597: Compare Versions — Node summary counts added, removed and changed nodes by id; identical versions show No differences
+# ELITEA-5637: Compare Versions — Node summary counts added, removed and changed nodes by id; identical versions show No differences
 
 **Module:** pipelines · **Priority:** high · **Type:** functional
 

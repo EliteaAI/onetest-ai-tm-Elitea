@@ -1,5 +1,5 @@
 ---
-id: ELITEA-5595
+id: ELITEA-5635
 title: "Compare Versions — Pipeline compare has the 4 pipeline steps and the stepper navigation works"
 priority: critical
 type: functional
@@ -10,7 +10,7 @@ tags: [feat:pipelines, r-2.0.9, epic:7323]
 requirements: [EliteaAI/elitea_issues#7324]
 ---
 
-# ELITEA-5595: Compare Versions — Pipeline compare has the 4 pipeline steps and the stepper navigation works
+# ELITEA-5635: Compare Versions — Pipeline compare has the 4 pipeline steps and the stepper navigation works
 
 **Module:** pipelines · **Priority:** critical · **Type:** functional
 

@@ -1,5 +1,5 @@
 ---
-id: ELITEA-5605
+id: ELITEA-5645
 title: "Regression — Identical pipeline versions show No differences; no Compare versions for a single-version pipeline or a Viewer"
 priority: medium
 type: regression
@@ -10,13 +10,13 @@ tags: [automated:UI:regression, feat:pipelines, r-2.0.9, epic:7323]
 requirements: [EliteaAI/elitea_issues#7324]
 ---
 
-# ELITEA-5605: Regression — Identical pipeline versions show No differences; no Compare versions for a single-version pipeline or a Viewer
+# ELITEA-5645: Regression — Identical pipeline versions show No differences; no Compare versions for a single-version pipeline or a Viewer
 
 **Module:** pipelines · **Priority:** medium · **Type:** regression
 
 **Objective:** Automatable check of the no-difference and single-version states.
 
-Manual source: ELITEA-5593, ELITEA-5597.
+Manual source: ELITEA-5633, ELITEA-5637.
 
 ## Preconditions
 

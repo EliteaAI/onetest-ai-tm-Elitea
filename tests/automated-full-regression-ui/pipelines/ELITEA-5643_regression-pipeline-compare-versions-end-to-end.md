@@ -1,5 +1,5 @@
 ---
-id: ELITEA-5603
+id: ELITEA-5643
 title: "Regression — Compare two pipeline versions through all 4 steps"
 priority: critical
 type: regression
@@ -10,13 +10,13 @@ tags: [automated:UI:regression, feat:pipelines, r-2.0.9, epic:7323]
 requirements: [EliteaAI/elitea_issues#7324]
 ---
 
-# ELITEA-5603: Regression — Compare two pipeline versions through all 4 steps
+# ELITEA-5643: Regression — Compare two pipeline versions through all 4 steps
 
 **Module:** pipelines · **Priority:** critical · **Type:** regression
 
 **Objective:** Automatable end-to-end check of the pipeline compare dialog.
 
-Manual source: ELITEA-5593, ELITEA-5595, ELITEA-5596, ELITEA-5597, ELITEA-5602.
+Manual source: ELITEA-5633, ELITEA-5635, ELITEA-5636, ELITEA-5637, ELITEA-5642.
 
 ## Preconditions
 

@@ -1,5 +1,5 @@
 ---
-id: ELITEA-5596
+id: ELITEA-5636
 title: "Compare Versions — Pipeline YAML step shows the line diff, word highlights, collapsed unchanged blocks, change navigator and copy"
 priority: critical
 type: functional
@@ -10,7 +10,7 @@ tags: [feat:pipelines, r-2.0.9, epic:7323]
 requirements: [EliteaAI/elitea_issues#7324]
 ---
 
-# ELITEA-5596: Compare Versions — Pipeline YAML step shows the line diff, word highlights, collapsed unchanged blocks, change navigator and copy
+# ELITEA-5636: Compare Versions — Pipeline YAML step shows the line diff, word highlights, collapsed unchanged blocks, change navigator and copy
 
 **Module:** pipelines · **Priority:** critical · **Type:** functional
 

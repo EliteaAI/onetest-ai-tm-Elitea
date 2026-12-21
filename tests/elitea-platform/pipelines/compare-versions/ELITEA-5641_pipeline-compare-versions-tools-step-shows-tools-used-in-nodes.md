@@ -1,5 +1,5 @@
 ---
-id: ELITEA-5601
+id: ELITEA-5641
 title: "Compare Versions — Tools step shows the toolkits, agents and pipelines used by each version's nodes"
 priority: high
 type: functional
@@ -10,7 +10,7 @@ tags: [feat:pipelines, r-2.0.9, epic:7323]
 requirements: [EliteaAI/elitea_issues#7324]
 ---
 
-# ELITEA-5601: Compare Versions — Tools step shows the toolkits, agents and pipelines used by each version's nodes
+# ELITEA-5641: Compare Versions — Tools step shows the toolkits, agents and pipelines used by each version's nodes
 
 **Module:** pipelines · **Priority:** high · **Type:** functional
 

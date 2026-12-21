@@ -1,5 +1,5 @@
 ---
-id: ELITEA-5633
+id: ELITEA-5646
 title: "Regression — Pipeline compare Tools step matches the tools used in nodes and marks one-side-only tools"
 priority: high
 type: regression
@@ -10,13 +10,13 @@ tags: [automated:UI:regression, feat:pipelines, r-2.0.9, epic:7323]
 requirements: [EliteaAI/elitea_issues#7324]
 ---
 
-# ELITEA-5633: Regression — Pipeline compare Tools step matches the tools used in nodes and marks one-side-only tools
+# ELITEA-5646: Regression — Pipeline compare Tools step matches the tools used in nodes and marks one-side-only tools
 
 **Module:** pipelines · **Priority:** high · **Type:** regression
 
 **Objective:** Automatable check that the Tools step is built from each version's nodes, matches shared tools by name and marks tools used by only one version.
 
-Manual source: ELITEA-5601.
+Manual source: ELITEA-5641.
 
 ## Preconditions
 

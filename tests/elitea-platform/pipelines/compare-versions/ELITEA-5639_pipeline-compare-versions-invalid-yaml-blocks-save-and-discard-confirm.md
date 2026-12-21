@@ -1,5 +1,5 @@
 ---
-id: ELITEA-5599
+id: ELITEA-5639
 title: "Compare Versions — Invalid YAML blocks saving and leaving with unsaved edits asks to discard"
 priority: high
 type: functional
@@ -10,7 +10,7 @@ tags: [feat:pipelines, r-2.0.9, epic:7323]
 requirements: [EliteaAI/elitea_issues#7324]
 ---
 
-# ELITEA-5599: Compare Versions — Invalid YAML blocks saving and leaving with unsaved edits asks to discard
+# ELITEA-5639: Compare Versions — Invalid YAML blocks saving and leaving with unsaved edits asks to discard
 
 **Module:** pipelines · **Priority:** high · **Type:** functional
 

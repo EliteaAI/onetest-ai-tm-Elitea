@@ -1,5 +1,5 @@
 ---
-id: ELITEA-5600
+id: ELITEA-5640
 title: "Compare Versions — User Interaction step compares, edits and saves the welcome message and chat starters"
 priority: high
 type: functional
@@ -10,7 +10,7 @@ tags: [feat:pipelines, r-2.0.9, epic:7323]
 requirements: [EliteaAI/elitea_issues#7324]
 ---
 
-# ELITEA-5600: Compare Versions — User Interaction step compares, edits and saves the welcome message and chat starters
+# ELITEA-5640: Compare Versions — User Interaction step compares, edits and saves the welcome message and chat starters
 
 **Module:** pipelines · **Priority:** high · **Type:** functional
 

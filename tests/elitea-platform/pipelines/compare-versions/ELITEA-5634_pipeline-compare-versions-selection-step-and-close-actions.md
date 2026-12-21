@@ -1,5 +1,5 @@
 ---
-id: ELITEA-5594
+id: ELITEA-5634
 title: "Compare Versions — Selection step lists other versions newest first; Cancel, ✕ and Esc close it; load error shown"
 priority: high
 type: functional
@@ -10,7 +10,7 @@ tags: [feat:pipelines, r-2.0.9, epic:7323]
 requirements: [EliteaAI/elitea_issues#7324]
 ---
 
-# ELITEA-5594: Compare Versions — Selection step lists other versions newest first; Cancel, ✕ and Esc close it; load error shown
+# ELITEA-5634: Compare Versions — Selection step lists other versions newest first; Cancel, ✕ and Esc close it; load error shown
 
 **Module:** pipelines · **Priority:** high · **Type:** functional
 
