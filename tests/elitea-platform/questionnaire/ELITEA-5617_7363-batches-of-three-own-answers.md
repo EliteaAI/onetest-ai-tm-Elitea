@@ -1,5 +1,5 @@
 ---
-id: ELITEA-5559
+id: ELITEA-5617
 title: "Questions are answered 2-3 per call, each with its own answer"
 priority: medium
 type: functional
@@ -9,7 +9,7 @@ execution_type: manual
 tags: [feat:questionnaire, feat:answering, issue:7363]
 requirements: [7363]
 ---
-# ELITEA-5559: Questions are answered 2-3 per call, each with its own answer
+# ELITEA-5617: Questions are answered 2-3 per call, each with its own answer
 
 **Module:** Questionnaire (Answering) · **Priority:** Medium · **Type:** Functional · **Story:** EliteaAI/elitea_issues#7363 · **AC:** AC7
 

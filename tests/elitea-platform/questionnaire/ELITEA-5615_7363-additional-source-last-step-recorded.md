@@ -1,5 +1,5 @@
 ---
-id: ELITEA-5557
+id: ELITEA-5615
 title: "Additional sources are used only when the primary sources have no evidence; the step is recorded"
 priority: high
 type: functional
@@ -9,7 +9,7 @@ execution_type: manual
 tags: [feat:questionnaire, feat:answering, issue:7363]
 requirements: [7363]
 ---
-# ELITEA-5557: Additional sources are used only when the primary sources have no evidence; the step is recorded
+# ELITEA-5615: Additional sources are used only when the primary sources have no evidence; the step is recorded
 
 **Module:** Questionnaire (Answering) · **Priority:** High · **Type:** Functional · **Story:** EliteaAI/elitea_issues#7363 · **AC:** AC5 / AC8
 

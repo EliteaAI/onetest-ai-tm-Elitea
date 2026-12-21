@@ -1,5 +1,5 @@
 ---
-id: ELITEA-5556
+id: ELITEA-5614
 title: "An IT security question is not answered from a physical-security policy"
 priority: high
 type: functional
@@ -9,7 +9,7 @@ execution_type: manual
 tags: [feat:questionnaire, feat:answering, issue:7363]
 requirements: [7363]
 ---
-# ELITEA-5556: An IT security question is not answered from a physical-security policy
+# ELITEA-5614: An IT security question is not answered from a physical-security policy
 
 **Module:** Questionnaire (Answering) · **Priority:** High · **Type:** Functional · **Story:** EliteaAI/elitea_issues#7363 · **AC:** AC4
 

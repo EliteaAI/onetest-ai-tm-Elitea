@@ -1,5 +1,5 @@
 ---
-id: ELITEA-5554
+id: ELITEA-5612
 title: "An excluded document is never searched or cited, even for the question it answers best"
 priority: high
 type: functional
@@ -9,7 +9,7 @@ execution_type: manual
 tags: [feat:questionnaire, feat:answering, issue:7363]
 requirements: [7363]
 ---
-# ELITEA-5554: An excluded document is never searched or cited, even for the question it answers best
+# ELITEA-5612: An excluded document is never searched or cited, even for the question it answers best
 
 **Module:** Questionnaire (Answering) · **Priority:** High · **Type:** Functional · **Story:** EliteaAI/elitea_issues#7363 · **AC:** AC2
 

@@ -1,6 +1,6 @@
 # Questionnaire answering test data (#7363)
 
-The answering cases (ELITEA-5553..5560) use two small synthetic questionnaires. Build them again with `python make_td32.py` (needs `openpyxl`).
+The answering cases (ELITEA-5611..5560) use two small synthetic questionnaires. Build them again with `python make_td32.py` (needs `openpyxl`).
 
 | File | Rows | Used by |
 |---|---|---|

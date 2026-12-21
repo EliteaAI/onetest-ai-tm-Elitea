@@ -1,6 +1,6 @@
 ---
-id: ELITEA-5560
-title: "Not found has a short reason; a non-English question is searched in English"
+id: ELITEA-5613
+title: "Answers avoid negative wording; otherwise they are reworded or flagged"
 priority: medium
 type: functional
 module: questionnaire
@@ -9,16 +9,17 @@ execution_type: manual
 tags: [feat:questionnaire, feat:answering, issue:7363]
 requirements: [7363]
 ---
-# ELITEA-5560: Not found has a short reason; a non-English question is searched in English
+# ELITEA-5613: Answers avoid negative wording; otherwise they are reworded or flagged
 
-**Module:** Questionnaire (Answering) · **Priority:** Medium · **Type:** Functional · **Story:** EliteaAI/elitea_issues#7363 · **AC:** §3.1 / §3.4
+**Module:** Questionnaire (Answering) · **Priority:** Medium · **Type:** Functional · **Story:** EliteaAI/elitea_issues#7363 · **AC:** AC3
 
-**Objective:** Verify the Not found status and the translation for the search.
+**Objective:** Verify the positive-wording rule: no "not", "however", "but" unless it can't be avoided, then a flag.
 
 **Coverage:**
-- Nothing relevant → Not found, short reason, 0 references
-- Hungarian question → English queries, English evidence
-- Statuses: Answered = stated directly; Suggested = partly or indirectly
+- Answered/Suggested text has no negative words
+- A negative first wording is rewritten once (flag `reworded`)
+- Still negative → flag `negative_wording`
+- A "no information" phrase about a document is not counted
 
 ## Preconditions
 
@@ -28,12 +29,13 @@ requirements: [7363]
 - A small uploaded-files source (primary) with about 10 security and HR policy documents (see the test-data README), one of them about patch management; an additional Jira source with issues about deploying Elitea in a Kubernetes playground
 - Config **QA-Answering**: that primary source, then the additional Jira source; exclusion: the patch management document; Max references 3
 - A finished run of `TD-32_answering_security.xlsx` with config QA-Answering (Confirm in review with no change)
+- A finished run of `TD-32b_answering_product.xlsx` on a Jira source with stub issues (summary only)
 
 ## Test Data
 
 | Field | Value |
 |-------|-------|
-| Questions | A-7 (CCTV on the Moon); A-8 (Hungarian: incident handling) |
+| Runs | TD-32 and TD-32b |
 
 See `test-data/questionnaire-answering/README.md`.
 
@@ -41,19 +43,17 @@ See `test-data/questionnaire-answering/README.md`.
 
 | # | Action | Expected Result |
 |---|--------|-----------------|
-| 1 | Open A-7. | Not found with a short reason; 0 references. |
-| 2 | Open A-8 queries and answer. | English queries (e.g. "information security incident management procedure"); answered in English from the incident-handling document. |
-| 3 | Compare A-1 (Suggested) with A-2 (Answered). | A-1's cited text covers the requirement only indirectly; A-2's states it directly. |
+| 1 | Read every Answered or Suggested answer of the TD-32 run. | No negative words, or a flag. |
+| 2 | Read the TD-32b answers (stub issues). | e.g. "leaves open whether …" with flag `reworded`, or "provides no details" with flag `negative_wording`. |
 
 ## Expected Final State
 
-Users see why a question has no answer.
+Answers read positively, and the exceptions are visible.
 
 ## Pass/Fail Criteria
 
 **Pass:**
-- Reason shown; English search for A-8
+- No unflagged negative wording
 
 **Fail:**
-- Not found with no reason
-- Hungarian queries only
+- "not" / "however" / "but" with no flag

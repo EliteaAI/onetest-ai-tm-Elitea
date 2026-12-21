@@ -1,5 +1,5 @@
 ---
-id: ELITEA-5553
+id: ELITEA-5611
 title: "Answered and Suggested answers have 1-3 references with the page or section"
 priority: high
 type: functional
@@ -9,7 +9,7 @@ execution_type: manual
 tags: [feat:questionnaire, feat:answering, issue:7363]
 requirements: [7363]
 ---
-# ELITEA-5553: Answered and Suggested answers have 1-3 references with the page or section
+# ELITEA-5611: Answered and Suggested answers have 1-3 references with the page or section
 
 **Module:** Questionnaire (Answering) · **Priority:** High · **Type:** Functional · **Story:** EliteaAI/elitea_issues#7363 · **AC:** AC1
 
