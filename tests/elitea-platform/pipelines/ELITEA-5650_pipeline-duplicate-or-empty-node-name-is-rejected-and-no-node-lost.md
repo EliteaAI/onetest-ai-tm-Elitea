@@ -1,5 +1,5 @@
 ---
-id: ELITEA-5609
+id: ELITEA-5650
 title: "Pipeline — A duplicate or empty node name is rejected with a message, and no node is lost"
 priority: high
 type: functional
@@ -10,7 +10,7 @@ tags: [feat:pipelines, feat:pipeline_nodes, r-2.0.9]
 requirements: [EliteaAI/elitea_issues#7408]
 ---
 
-# ELITEA-5609: Pipeline — A duplicate or empty node name is rejected with a message, and no node is lost
+# ELITEA-5650: Pipeline — A duplicate or empty node name is rejected with a message, and no node is lost
 
 **Module:** pipelines · **Priority:** high · **Type:** functional
 

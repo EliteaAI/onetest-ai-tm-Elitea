@@ -1,5 +1,5 @@
 ---
-id: ELITEA-5608
+id: ELITEA-5649
 title: "Pipeline — Renaming a node id in the main pipeline Yaml view updates references and keeps the entry point"
 priority: high
 type: functional
@@ -10,7 +10,7 @@ tags: [feat:pipelines, feat:pipeline_nodes, r-2.0.9]
 requirements: [EliteaAI/elitea_issues#7408]
 ---
 
-# ELITEA-5608: Pipeline — Renaming a node id in the main pipeline Yaml view updates references and keeps the entry point
+# ELITEA-5649: Pipeline — Renaming a node id in the main pipeline Yaml view updates references and keeps the entry point
 
 **Module:** pipelines · **Priority:** high · **Type:** functional
 

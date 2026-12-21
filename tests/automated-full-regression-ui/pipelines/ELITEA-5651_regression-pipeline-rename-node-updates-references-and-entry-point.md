@@ -1,5 +1,5 @@
 ---
-id: ELITEA-5610
+id: ELITEA-5651
 title: "Regression — Renaming a referenced node updates its references and the entry point"
 priority: critical
 type: regression
@@ -10,13 +10,13 @@ tags: [automated:UI:regression, feat:pipelines, feat:pipeline_nodes, r-2.0.9]
 requirements: [EliteaAI/elitea_issues#7408]
 ---
 
-# ELITEA-5610: Regression — Renaming a referenced node updates its references and the entry point
+# ELITEA-5651: Regression — Renaming a referenced node updates its references and the entry point
 
 **Module:** pipelines · **Priority:** critical · **Type:** regression
 
 **Objective:** Automatable check of the #7408 rename reference updates.
 
-Manual source: ELITEA-5606, ELITEA-5607.
+Manual source: ELITEA-5647, ELITEA-5648.
 
 ## Preconditions
 

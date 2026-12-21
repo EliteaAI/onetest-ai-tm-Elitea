@@ -1,5 +1,5 @@
 ---
-id: ELITEA-5606
+id: ELITEA-5647
 title: "Pipeline — Renaming a node in the Name field updates every reference to it"
 priority: critical
 type: functional
@@ -10,7 +10,7 @@ tags: [feat:pipelines, feat:pipeline_nodes, r-2.0.9]
 requirements: [EliteaAI/elitea_issues#7408]
 ---
 
-# ELITEA-5606: Pipeline — Renaming a node in the Name field updates every reference to it
+# ELITEA-5647: Pipeline — Renaming a node in the Name field updates every reference to it
 
 **Module:** pipelines · **Priority:** critical · **Type:** functional
 

@@ -1,5 +1,5 @@
 ---
-id: ELITEA-5607
+id: ELITEA-5648
 title: "Pipeline — Renaming the entry-point node keeps the entry point (Name field and node YAML)"
 priority: critical
 type: functional
@@ -10,7 +10,7 @@ tags: [feat:pipelines, feat:pipeline_nodes, r-2.0.9]
 requirements: [EliteaAI/elitea_issues#7408]
 ---
 
-# ELITEA-5607: Pipeline — Renaming the entry-point node keeps the entry point (Name field and node YAML)
+# ELITEA-5648: Pipeline — Renaming the entry-point node keeps the entry point (Name field and node YAML)
 
 **Module:** pipelines · **Priority:** critical · **Type:** functional
 
