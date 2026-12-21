@@ -2931,6 +2931,26 @@
       "path": "tests/automated-full-regression-ui/pipelines/ELITEA-5072_pipeline-run-details-failed-code-node-labeled-by-name-with-error.md"
     },
     {
+      "id": "ELITEA-5643",
+      "priority": "critical",
+      "path": "tests/automated-full-regression-ui/pipelines/ELITEA-5643_regression-pipeline-compare-versions-end-to-end.md"
+    },
+    {
+      "id": "ELITEA-5644",
+      "priority": "high",
+      "path": "tests/automated-full-regression-ui/pipelines/ELITEA-5644_regression-pipeline-compare-versions-edit-save-and-discard.md"
+    },
+    {
+      "id": "ELITEA-5645",
+      "priority": "medium",
+      "path": "tests/automated-full-regression-ui/pipelines/ELITEA-5645_regression-pipeline-compare-versions-identical-versions-and-single-version.md"
+    },
+    {
+      "id": "ELITEA-5646",
+      "priority": "high",
+      "path": "tests/automated-full-regression-ui/pipelines/ELITEA-5646_regression-pipeline-compare-versions-tools-step-matches-tools-used-in-nodes.md"
+    },
+    {
       "id": "ELITEA-5651",
       "priority": "critical",
       "path": "tests/automated-full-regression-ui/pipelines/ELITEA-5651_regression-pipeline-rename-node-updates-references-and-entry-point.md"
