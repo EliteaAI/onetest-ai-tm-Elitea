@@ -13827,6 +13827,31 @@
       "path": "tests/automated-full-regression-ui/pipelines/ELITEA-5072_pipeline-run-details-failed-code-node-labeled-by-name-with-error.md"
     },
     {
+      "id": "ELITEA-5651",
+      "title": "Regression — Renaming a referenced node updates its references and the entry point",
+      "status": "draft",
+      "execution_type": "manual",
+      "type": "regression",
+      "priority": "critical",
+      "size": "",
+      "module": "pipelines",
+      "owner": "",
+      "tags": [
+        "automated:UI:regression",
+        "feat:pipelines",
+        "feat:pipeline_nodes",
+        "r-2.0.9"
+      ],
+      "requirements": [
+        "EliteaAI/elitea_issues#7408"
+      ],
+      "automation_test_id": [],
+      "targets": [],
+      "dependencies": [],
+      "known_issues": [],
+      "path": "tests/automated-full-regression-ui/pipelines/ELITEA-5651_regression-pipeline-rename-node-updates-references-and-entry-point.md"
+    },
+    {
       "id": "ELITEA-4464",
       "title": "Schedules — Missing Credential Is a Notice Under Pause and Ask Me and Blocks Save Under Run Without Asking",
       "status": "draft",

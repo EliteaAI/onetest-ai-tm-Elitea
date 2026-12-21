@@ -2931,6 +2931,11 @@
       "path": "tests/automated-full-regression-ui/pipelines/ELITEA-5072_pipeline-run-details-failed-code-node-labeled-by-name-with-error.md"
     },
     {
+      "id": "ELITEA-5651",
+      "priority": "critical",
+      "path": "tests/automated-full-regression-ui/pipelines/ELITEA-5651_regression-pipeline-rename-node-updates-references-and-entry-point.md"
+    },
+    {
       "id": "ELITEA-4464",
       "priority": "critical",
       "path": "tests/automated-full-regression-ui/schedules/ELITEA-4464_save-rules-per-approval-rule-for-missing-credential.md"
