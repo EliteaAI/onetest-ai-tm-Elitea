@@ -13827,6 +13827,106 @@
       "path": "tests/automated-full-regression-ui/pipelines/ELITEA-5072_pipeline-run-details-failed-code-node-labeled-by-name-with-error.md"
     },
     {
+      "id": "ELITEA-5643",
+      "title": "Regression — Compare two pipeline versions through all 4 steps",
+      "status": "draft",
+      "execution_type": "manual",
+      "type": "regression",
+      "priority": "critical",
+      "size": "",
+      "module": "pipelines",
+      "owner": "",
+      "tags": [
+        "automated:UI:regression",
+        "feat:pipelines",
+        "r-2.0.9",
+        "epic:7323"
+      ],
+      "requirements": [
+        "EliteaAI/elitea_issues#7324"
+      ],
+      "automation_test_id": [],
+      "targets": [],
+      "dependencies": [],
+      "known_issues": [],
+      "path": "tests/automated-full-regression-ui/pipelines/ELITEA-5643_regression-pipeline-compare-versions-end-to-end.md"
+    },
+    {
+      "id": "ELITEA-5644",
+      "title": "Regression — Invalid YAML blocks saving; save an edit from the pipeline compare and discard an unsaved one",
+      "status": "draft",
+      "execution_type": "manual",
+      "type": "regression",
+      "priority": "high",
+      "size": "",
+      "module": "pipelines",
+      "owner": "",
+      "tags": [
+        "automated:UI:regression",
+        "feat:pipelines",
+        "r-2.0.9",
+        "epic:7323"
+      ],
+      "requirements": [
+        "EliteaAI/elitea_issues#7324"
+      ],
+      "automation_test_id": [],
+      "targets": [],
+      "dependencies": [],
+      "known_issues": [],
+      "path": "tests/automated-full-regression-ui/pipelines/ELITEA-5644_regression-pipeline-compare-versions-edit-save-and-discard.md"
+    },
+    {
+      "id": "ELITEA-5645",
+      "title": "Regression — Identical pipeline versions show No differences; no Compare versions for a single-version pipeline or a Viewer",
+      "status": "draft",
+      "execution_type": "manual",
+      "type": "regression",
+      "priority": "medium",
+      "size": "",
+      "module": "pipelines",
+      "owner": "",
+      "tags": [
+        "automated:UI:regression",
+        "feat:pipelines",
+        "r-2.0.9",
+        "epic:7323"
+      ],
+      "requirements": [
+        "EliteaAI/elitea_issues#7324"
+      ],
+      "automation_test_id": [],
+      "targets": [],
+      "dependencies": [],
+      "known_issues": [],
+      "path": "tests/automated-full-regression-ui/pipelines/ELITEA-5645_regression-pipeline-compare-versions-identical-versions-and-single-version.md"
+    },
+    {
+      "id": "ELITEA-5646",
+      "title": "Regression — Pipeline compare Tools step matches the tools used in nodes and marks one-side-only tools",
+      "status": "draft",
+      "execution_type": "manual",
+      "type": "regression",
+      "priority": "high",
+      "size": "",
+      "module": "pipelines",
+      "owner": "",
+      "tags": [
+        "automated:UI:regression",
+        "feat:pipelines",
+        "r-2.0.9",
+        "epic:7323"
+      ],
+      "requirements": [
+        "EliteaAI/elitea_issues#7324"
+      ],
+      "automation_test_id": [],
+      "targets": [],
+      "dependencies": [],
+      "known_issues": [],
+      "path": "tests/automated-full-regression-ui/pipelines/ELITEA-5646_regression-pipeline-compare-versions-tools-step-matches-tools-used-in-nodes.md"
+    },
+    {
       "id": "ELITEA-5651",
       "title": "Regression — Renaming a referenced node updates its references and the entry point",
       "status": "draft",
