@@ -1,0 +1,18 @@
+state:
+  input:
+    type: str
+  messages:
+    type: list
+entry_point: Ping
+nodes:
+  - id: Ping
+    type: code
+    code:
+      type: fixed
+      value: |-
+        {"messages": [{"role": "assistant", "content": "Scheduled run."}]}
+    input: []
+    output:
+      - messages
+    structured_output: true
+    transition: END

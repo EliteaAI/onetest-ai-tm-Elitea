@@ -1,0 +1,99 @@
+state:
+  category:
+    type: str
+  counter:
+    type: int
+    value: 0
+  input:
+    type: str
+  messages:
+    type: list
+entry_point: Classify
+nodes:
+  - id: Classify
+    type: llm
+    input:
+      - input
+    input_mapping:
+      chat_history:
+        type: fixed
+        value: []
+      system:
+        type: fixed
+        value: You are a request classifier. Answer with one word only.
+      task:
+        type: fstring
+        value: 'Classify the user request into one category: summary or translate. Request: {input}'
+    output:
+      - category
+    structured_output: false
+    transition: Route
+  - id: Route
+    type: router
+    condition: |
+      {% if 'summary' in category|lower %}
+      Summarize
+      {% elif 'translate' in category|lower %}
+      Translate
+      {% else %}
+      Done
+      {% endif %}
+    default_output: Done
+    input:
+      - category
+    routes:
+      - Summarize
+      - Translate
+      - Done
+  - id: Summarize
+    type: llm
+    input:
+      - input
+    input_mapping:
+      chat_history:
+        type: fixed
+        value: []
+      system:
+        type: fixed
+        value: You are a helpful assistant that writes clear and short summaries.
+      task:
+        type: fstring
+        value: 'Summarize the following text in 3 bullet points: {input}'
+    output:
+      - messages
+    structured_output: false
+    transition: Counter
+  - id: Translate
+    type: llm
+    input:
+      - input
+    input_mapping:
+      chat_history:
+        type: fixed
+        value: []
+      system:
+        type: fixed
+        value: You are a professional translator.
+      task:
+        type: fstring
+        value: 'Translate the following text to French: {input}'
+    output:
+      - messages
+    structured_output: false
+    transition: Counter
+  - id: Counter
+    type: state_modifier
+    input:
+      - counter
+    output:
+      - counter
+    template: '{{ counter + 1 }}'
+    transition: Done
+    variables_to_clean: []
+  - id: Done
+    type: printer
+    input_mapping:
+      printer:
+        type: fixed
+        value: All done. Thank you for testing version 1.
+    transition: END
