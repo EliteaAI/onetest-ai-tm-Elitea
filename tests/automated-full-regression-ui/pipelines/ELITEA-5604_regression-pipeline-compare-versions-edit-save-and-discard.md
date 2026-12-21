@@ -1,6 +1,6 @@
 ---
 id: ELITEA-5604
-title: "Regression — Save an edit from the pipeline compare and discard an unsaved one"
+title: "Regression — Invalid YAML blocks saving; save an edit from the pipeline compare and discard an unsaved one"
 priority: high
 type: regression
 module: pipelines
@@ -10,7 +10,7 @@ tags: [automated:UI:regression, feat:pipelines, r-2.0.9, epic:7323]
 requirements: [EliteaAI/elitea_issues#7324]
 ---
 
-# ELITEA-5604: Regression — Save an edit from the pipeline compare and discard an unsaved one
+# ELITEA-5604: Regression — Invalid YAML blocks saving; save an edit from the pipeline compare and discard an unsaved one
 
 **Module:** pipelines · **Priority:** high · **Type:** regression
 
@@ -30,16 +30,19 @@ Any data that meets the Preconditions works. The values in *Example* come from t
 | Field | Requirement | Example |
 |-------|-------------|---------|
 | Edit | a small text change | Done text `version 1` → `version 1 edited` |
+| Invalid edit | any YAML syntax error | delete the colon after `entry_point` |
 
 ## Steps
 
 | # | Action | Expected Result |
 |---|--------|-----------------|
 | 1 | Compare the two versions | Both Save buttons are disabled |
-| 2 | Make the edit on the left → left **Save** | Toast "Version '<name>' has been updated" |
-| 3 | Edit any text on the right → **✕** | A confirm with **Discard and continue** |
-| 4 | **Discard and continue** | The dialog closes |
-| 5 | Open both versions in the **Yaml** view | The left version has the edit; the right version is unchanged |
+| 2 | Make the invalid edit on the left | "YAML is not valid. Check line N." is shown and the left Save is disabled |
+| 3 | Undo the invalid edit | The error clears |
+| 4 | Make the edit on the left → left **Save** | Toast "Version '<name>' has been updated" |
+| 5 | Edit any text on the right → **✕** | A confirm with **Discard and continue** |
+| 6 | **Discard and continue** | The dialog closes |
+| 7 | Open both versions in the **Yaml** view | The left version has the edit; the right version is unchanged |
 
 ## Expected Final State
 

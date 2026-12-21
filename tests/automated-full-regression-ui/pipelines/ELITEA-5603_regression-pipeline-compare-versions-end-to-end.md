@@ -21,7 +21,7 @@ Manual source: ELITEA-5593, ELITEA-5595, ELITEA-5596, ELITEA-5597, ELITEA-5602.
 ## Preconditions
 
 - User is logged in to `{{base_url}}` with the Editor role
-- The test creates a pipeline with two different versions and different step limits, and deletes it after. Example: [qa-cv-compare.base.yaml](../../../test-data/pipeline-compare-versions/qa-cv-compare.base.yaml) as `base` (step limit 25) and [qa-cv-compare.v2.yaml](../../../test-data/pipeline-compare-versions/qa-cv-compare.v2.yaml) as `v2` (step limit 50)
+- The test creates a pipeline with two different versions, with different welcome messages and step limits, and deletes it after. Example: [qa-cv-compare.base.yaml](../../../test-data/pipeline-compare-versions/qa-cv-compare.base.yaml) as `base` and [qa-cv-compare.v2.yaml](../../../test-data/pipeline-compare-versions/qa-cv-compare.v2.yaml) as `v2`; welcome message and step limit set in each version's Configuration
 
 ## Test Data
 
@@ -30,7 +30,8 @@ Any data that meets the Preconditions works. The values in *Example* come from t
 | Field | Requirement | Example |
 |-------|-------------|---------|
 | Expected diff | the counts of the created data | base vs v2: +14 −12 lines, 10 changes; nodes 2 added (Review, StepCounter), 2 removed (Translate, Counter), 4 changed (Classify, Route, Summarize, Done) |
-| Step limits | different | 25 vs 50 |
+| Welcome messages | different per version | base `Hello! I can summarize or translate your text.`; v2 `Hello! I can summarize or review your text.` |
+| Step limits | different per version | base 25; v2 50 |
 
 ## Steps
 
@@ -39,8 +40,10 @@ Any data that meets the Preconditions works. The values in *Example* come from t
 | 1 | Open the first version → **Compare versions** | Base version = the open version; Compare with = the other version |
 | 2 | **Compare** | Step 1 with 4 steps in the stepper |
 | 3 | Read the counts and the node summary | They match the expected diff |
-| 4 | **Next** to each step | User Interaction, Tools and Run settings load; the step limits are shown as changed |
-| 5 | Close the dialog | It closes; the header Save isn't active |
+| 4 | **Next** → User Interaction | The two welcome messages are side by side and the changed words are highlighted (e.g. translate / review) |
+| 5 | **Next** → Tools | The step loads without an error |
+| 6 | **Next** → Run settings & Schedules | The step limits are shown and highlighted as changed (e.g. 25 vs 50) |
+| 7 | Close the dialog | It closes; the header Save isn't active |
 
 ## Expected Final State
 
