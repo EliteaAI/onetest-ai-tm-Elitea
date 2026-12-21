@@ -11,7 +11,7 @@ requirements: [EliteaAI/elitea_issues#7157, EliteaAI/elitea_issues#7158]
 ---
 # ELITEA-0844: Verify pipeline node renaming shows proper error messages on failure
 
-> **Updated for Pipelines 2.0:** Renaming is done in the node panel's Name field (cards are view-only, #7157) or via `id` in the node YAML (#7158), using the actual error texts. Other nodes' references are not updated after a rename (enhancement #7408), so connection checks only cover the renamed node's own edges.
+> **Updated for Pipelines 2.0:** Renaming is done in the node panel's Name field (cards are view-only, #7157) or via `id` in the node YAML (#7158), using the actual error texts. Since R-2.0.9 other nodes' references are updated after a rename (#7408); step 9 checks that the incoming edges are kept too.
 
 **Module:** Pipelines · **Priority:** High · **Type:** Functional
 
@@ -42,7 +42,7 @@ A pipeline exists with at least two nodes (e.g., two LLM nodes: 'LLM 1' and 'LLM
 | 6 | Try renaming the node with special characters that may be invalid (e.g., '/', '\', or excessively long names) | Appropriate error messages are shown for invalid characters or length violations, or the name is accepted — record actual behavior. Messages are clear and actionable |
 | 7 | Repeat steps 3–4 in the node's **YAML** tab by editing `id` | Same errors ("Name is required" / "The name has been used by other nodes, please input a new name!") are shown below the YAML editor and Save is disabled |
 | 8 | Successfully rename the node to a valid, unique name (e.g., 'My LLM Node') in the Name field | Node is renamed. No errors displayed. The card title updates |
-| 9 | Verify the renamed node's own outgoing connection is preserved | The edge from the renamed node is intact. (Incoming references from other nodes are not auto-updated — enhancement #7408, out of scope) |
+| 9 | Verify the renamed node's connections are preserved | The edge from the renamed node is intact, and edges from other nodes into it are kept with the new name (#7408) |
 | 10 | Rename the node back to its original name ('LLM 1') | Node accepts the original name without duplicate error. Roundtrip rename works correctly |
 | 11 | Save the pipeline after renaming, then refresh the page and verify the renamed node persists with its new name | After page refresh, the node retains its renamed value |
 | 12 | Switch to the page Yaml view and verify the renamed node name is correctly reflected | YAML shows the renamed node `id` |
