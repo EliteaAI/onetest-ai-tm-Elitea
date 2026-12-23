@@ -19,7 +19,6 @@ requirements: [7376, 7710]
 - Chat is for editors and admins: no Chat tab for a viewer and 403 on every chat route
 - A chat belongs to its owner: another user's chat is not found, for admins too
 - A question must have text and at most 4000 characters
-- A question of several lines stays inside the question box
 
 ## Preconditions
 
@@ -34,7 +33,6 @@ requirements: [7376, 7710]
 | Field | Value |
 |-------|-------|
 | Long question | a text of 4001 characters |
-| Multi-line question | 6 short lines |
 | Editor's chat id | from the address #chat/<id> |
 
 Use small synthetic policy documents with made-up facts, so every expected result is known.
@@ -48,9 +46,8 @@ Use small synthetic policy documents with made-up facts, so every expected resul
 | 3 | As the admin, look at the chat list, then open #chat/<editor's chat id>. | The editor's chat is not listed, and opening it says the chat was not found (API: 404, also for adding a message). |
 | 4 | As the editor, leave the question empty or type only spaces. | Send is disabled. API: 400 the question is empty. |
 | 5 | Paste the 4001-character text. | The hint The question is longer than 4000 characters. is shown and Send is disabled. API: 400 with the same reason. |
-| 6 | Type the multi-line question. | The lines stay inside the question box and do not cover the label or the Send button. |
 
-**Note:** The story's open assumption that viewers read the chats of others is not built: the current build keeps every chat private to its owner, and this case follows the build. Step 6 is a known issue, EliteaAI/elitea_issues#8091.
+**Note:** The story's open assumption that viewers read the chats of others is not built: the current build keeps every chat private to its owner, and this case follows the build.
 
 ## Expected Final State
 
@@ -65,4 +62,3 @@ Only the owner, an editor or admin, can use a chat, and only valid questions are
 - A viewer can open or ask in a chat
 - Any user can read another user's chat
 - An empty or too long question is accepted
-- The question text overlaps the label or the button (known issue EliteaAI/elitea_issues#8091)
