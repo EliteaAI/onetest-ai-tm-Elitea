@@ -10,7 +10,7 @@ tags: [automated:UI:regression, feat:agent-hub]
 requirements: []
 automation_test_id:
   - tests.ui.agent_hub.test_agent_hub_filter_single_category.TestAgentHubFilterSingleCategory.test_agent_hub_filter_by_single_category
-automation_pr: https://github.com/EliteaAI/elitea-testing-public/pull/1214
+automation_pr: https://github.com/EliteaAI/elitea-testing-public/commit/c3d11de2ab5ca83a9c0e2d0b12a218ffcb91ed23
 ---
 
 # ELITEA-2352: Agents Discover — filter agents by single category
