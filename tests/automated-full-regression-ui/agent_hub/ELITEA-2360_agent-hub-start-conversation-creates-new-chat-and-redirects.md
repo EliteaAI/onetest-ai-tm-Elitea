@@ -10,7 +10,7 @@ tags: [automated:UI:regression, feat:agent-hub]
 requirements: []
 automation_test_id:
   - tests.ui.agent_hub.test_agent_hub_start_conversation_creates_new_chat.TestAgentHubStartConversationCreatesNewChat.test_agent_hub_start_conversation_creates_new_chat
-automation_pr: https://github.com/EliteaAI/elitea-testing-public/commit/1ae384be3b93d52907f452e7d01ff3458c5f0609
+automation_pr: https://github.com/EliteaAI/elitea-testing-public/commit/af4f21a172ddf54d41afcb34f2a086ff506c7899
 ---
 
 # ELITEA-2360: Agents Discover — start conversation creates new chat and redirects to Chat page
