@@ -3916,7 +3916,7 @@
     },
     {
       "id": "ELITEA-2092",
-      "title": "Create New Conversation via Catalog — Start Conversation (No Conversation Starters)",
+      "title": "Create New Conversation via Agents Discover — Start Conversation (No Conversation Starters)",
       "status": "ready",
       "execution_type": "automated",
       "type": "functional",
