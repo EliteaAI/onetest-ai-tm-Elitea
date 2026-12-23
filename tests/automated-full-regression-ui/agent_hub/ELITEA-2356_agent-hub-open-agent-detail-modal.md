@@ -42,7 +42,7 @@ automation_pr: https://github.com/EliteaAI/elitea-testing-public/commit/1ae384be
 |---|--------|-----------------|
 | 1 | Hover over Explore in the left sidebar and select Agents | The Agents page opens with the Yours / Discover tabs. |
 | 2 | Click the Discover tab | The Discover page is shown with the search bar and the filter icon. |
-| 3 | Click on any agent card (e.g., "Prompt creator engineer") | Control responds; expected next state is shown. |
+| 3 | Open the first met agent (click the first agent card found on the page) | Control responds; expected next state is shown. |
 | 4 | Verify the agent detail modal opens as an overlay | Condition holds as described. |
 | 5 | Verify the modal displays agent icon, agent name, owner name, liked status, copy link icon, "x" button and description | Condition holds as described. |
 | 6 | Verify the modal shows a "CHAT STARTERS" section | Condition holds as described. |
