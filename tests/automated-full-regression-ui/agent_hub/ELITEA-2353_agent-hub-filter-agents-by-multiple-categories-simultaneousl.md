@@ -10,7 +10,7 @@ tags: [automated:UI:regression, feat:agent-hub]
 requirements: []
 automation_test_id:
   - tests.ui.agent_hub.test_agent_hub_filter_multiple_categories.TestAgentHubFilterMultipleCategories.test_agent_hub_filter_by_multiple_categories
-automation_pr: https://github.com/EliteaAI/elitea-testing-public/pull/1439
+automation_pr: https://github.com/EliteaAI/elitea-testing-public/commit/e250ef42
 ---
 
 # ELITEA-2353: Agents Discover — filter agents by multiple categories simultaneously
