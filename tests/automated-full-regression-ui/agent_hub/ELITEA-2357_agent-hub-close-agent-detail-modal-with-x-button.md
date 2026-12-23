@@ -10,7 +10,7 @@ tags: [automated:UI:regression, feat:agent-hub]
 requirements: []
 automation_test_id:
   - tests.ui.agent_hub.test_agent_hub_close_agent_detail_modal.TestAgentHubCloseAgentDetailModal.test_agent_hub_close_agent_detail_modal
-automation_pr: https://github.com/EliteaAI/elitea-testing-public/commit/1ae384be3b93d52907f452e7d01ff3458c5f0609
+automation_pr: https://github.com/EliteaAI/elitea-testing-public/commit/0c54107f82960a00b2b2d29bbe2d552e66604203
 ---
 
 # ELITEA-2357: Agents Discover — close agent detail modal with X button
