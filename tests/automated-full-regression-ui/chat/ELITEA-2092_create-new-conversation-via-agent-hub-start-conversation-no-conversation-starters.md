@@ -1,6 +1,6 @@
 ---
 id: ELITEA-2092
-title: "Create New Conversation via Catalog — Start Conversation (No Conversation Starters)"
+title: "Create New Conversation via Agents Discover — Start Conversation (No Conversation Starters)"
 priority: high
 type: functional
 module: chat-interface
@@ -13,11 +13,11 @@ tags: [automated:UI:regression, feat:chat]
 requirements: []
 ---
 
-# ELITEA-2092: Create New Conversation via Catalog — Start Conversation (No Conversation Starters)
+# ELITEA-2092: Create New Conversation via Agents Discover — Start Conversation (No Conversation Starters)
 
 **Module:** chat-interface · **Priority:** high · **Type:** functional
 
-**Objective:** Verify that starting a conversation from Catalog with an agent that has no conversation starters opens the chat with the agent pre-loaded and the agent responds correctly.
+**Objective:** Verify that starting a conversation from Agents Discover with an agent that has no conversation starters opens the chat with the agent pre-loaded and the agent responds correctly.
 
 ---
 
@@ -41,19 +41,20 @@ requirements: []
 
 | # | Action | Expected Result |
 |---|--------|--------------------|
-| 1 | Navigate to Catalog from the left sidebar | Catalog page opens |
-| 2 | Click on an agent card with no conversation starters (e.g. "Business Analyst") | Detail modal opens with agent info |
-| 3 | Verify the CONVERSATION STARTERS section displays "No predefined conversation starters — just type your request to begin" | No starter buttons shown |
-| 4 | Click the "Start conversation" button | Modal closes; Chat opens with agent pre-loaded |
-| 5 | Verify the input bar displays the Agent name and version (e.g. "Business Analyst v2.1") and an × button | Agent chip shown |
-| 6 | Type "hi" and click Send | Agent processes and responds; agent name shown as respondent |
-| 7 | Verify a new entry appears in Today with "Naming…" placeholder that resolves to auto-generated title | Conversation auto-named |
+| 1 | Hover over Explore in the left sidebar and select Agents | The Agents page opens with the Yours / Discover tabs |
+| 2 | Click the Discover tab | The Discover page is shown with the search bar and the filter icon |
+| 3 | Click on an agent card with no conversation starters (e.g. "Business Analyst") | Detail modal opens with agent info |
+| 4 | Verify the CONVERSATION STARTERS section displays "No predefined conversation starters — just type your request to begin" | No starter buttons shown |
+| 5 | Click the "Start conversation" button | Modal closes; Chat opens with agent pre-loaded |
+| 6 | Verify the input bar displays the Agent name and version (e.g. "Business Analyst v2.1") and an × button | Agent chip shown |
+| 7 | Type "hi" and click Send | Agent processes and responds; agent name shown as respondent |
+| 8 | Verify a new entry appears in Today with "Naming…" placeholder that resolves to auto-generated title | Conversation auto-named |
 
 ---
 
 ## Expected Final State
 
-Conversation started from Catalog with agent pre-loaded; agent responds; conversation auto-named.
+Conversation started from Agents Discover with agent pre-loaded; agent responds; conversation auto-named.
 
 ---
 
