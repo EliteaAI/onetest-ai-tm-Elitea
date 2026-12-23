@@ -42,7 +42,7 @@ automation_pr: https://github.com/EliteaAI/elitea-testing-public/commit/1ae384be
 |---|--------|-----------------|
 | 1 | Hover over Explore in the left sidebar and select Agents | The Agents page opens with the Yours / Discover tabs. |
 | 2 | Click the Discover tab | The Discover page is shown with the search bar and the filter icon. |
-| 3 | Click on an agent card (e.g., "Prompt creator engineer") to open the detail modal | Control responds; expected next state is shown. |
+| 3 | Open the first met agent (click the first agent card found on the page) to open the detail modal | Control responds; expected next state is shown. |
 | 4 | Click the "Start conversation" button | Control responds; expected next state is shown. |
 | 5 | Verify a new chat conversation is created | Condition holds as described. |
 | 6 | Verify the user is redirected to the Chat interface | Condition holds as described. |
