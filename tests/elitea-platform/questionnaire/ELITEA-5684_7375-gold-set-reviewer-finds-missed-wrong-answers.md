@@ -13,12 +13,16 @@ requirements: [7375]
 
 **Module:** Questionnaire (AI reviewer) · **Priority:** Medium · **Type:** Functional · **Story:** EliteaAI/elitea_issues#7375 · **AC:** AC3
 
-**Objective:** Verify the value of the reviewer by comparing evaluations of the same questions with the switch off and on.
+**Objective:** Verify the value of the reviewer on a gold set: it flags wrong answers that the simple checks miss, and it does not flag most correct answers.
 
 **Coverage:**
 - Gold set evaluation (Evaluation menu, admin) of two runs of the same questions and config, switch off and on
 - Comparison of the two evaluations
 - Wrong answers with no flag without the reviewer are flagged Weak evidence with it
+- Precision: how many answers that the judge grades Correct get Weak evidence (a flag on nearly every answer gives the reviewer no guidance)
+- Correct answers moved from Answered to Suggested by a Not supported verdict
+
+**Last run (dev, 2026-12-23):** 30 policy questions, library off, gold set with judge. Of 12 answers graded Wrong or Partly correct, the reviewer flagged 11 and the simple checks 9; 2 wrong answers were flagged by the reviewer only. But it also flagged all 13 answers graded Correct (Weak evidence on 28 of 29 reviewed answers), and moved 2 correct answers to Suggested. Step 4 failed on precision; tracked as an enhancement (reviewer sees only short excerpts). Reviewer cost was about 11% of the run cost.
 
 ## Preconditions
 
@@ -32,7 +36,8 @@ requirements: [7375]
 
 | Field | Value |
 |-------|-------|
-| Gold set | 10-20 questions with approved answers |
+| Gold set | 20-30 questions with approved answers (judge on), including a few the answering step gets wrong |
+| Config | the library off, so every answer comes from the search |
 
 Use small synthetic policy documents and a context with made-up facts, so every expected verdict is known.
 
@@ -42,17 +47,21 @@ Use small synthetic policy documents and a context with made-up facts, so every 
 |---|--------|-----------------|
 | 1 | With the AI reviewer switch off, run the question file and evaluate the run against the gold set. | Evaluation with the flag rate and, if chosen, AI judge grades. |
 | 2 | Turn the switch on, run the same file with the same config version and evaluate it against the same gold set. | A second evaluation; answers now have AI reviewer verdicts. |
-| 3 | Compare the two evaluations and check the wrong answers of the second run. | Some wrong answers that had no flag without the reviewer carry Weak evidence; note how many correct answers were flagged too. |
-| 4 | Turn the switch off again. | Saved; the switch is off. |
+| 3 | List the answers graded Wrong or Partly correct in the second evaluation and check their flags. | Most carry Weak evidence; at least one of them has no other flag (only the reviewer caught it). Record both numbers. |
+| 4 | List the answers graded Correct and check their flags and status. | Most have no Weak evidence and keep their status; record how many are flagged and how many moved from Answered to Suggested. |
+| 5 | Note the Reviewer cost against the run cost. | Shown apart; record the share. |
+| 6 | Turn the switch off again. | Saved; the switch is off. |
 
 ## Expected Final State
 
-The reviewer adds flags on wrong answers that the simple checks missed.
+The reviewer adds flags on wrong answers that the simple checks missed, without flagging most correct answers.
 
 ## Pass/Fail Criteria
 
 **Pass:**
-- At least one missed wrong answer is flagged, or there is no wrong unflagged answer to find (record this)
+- At least one wrong answer that no other check flagged gets Weak evidence (or there is none to find: record this)
+- Fewer than half of the answers graded Correct get Weak evidence
 
 **Fail:**
 - Wrong unflagged answers exist and the reviewer calls all of them Supported
+- Most answers graded Correct get Weak evidence, or correct Answered answers drop to Suggested because the excerpt is short

@@ -47,7 +47,7 @@ Use small synthetic policy documents and a context with made-up facts, so every 
 | 1 | Start a run with questions on both context facts, the library question and the unanswerable question. | The run finishes. |
 | 2 | Open the answer that is only partly backed by its excerpts. | Partly supported with a reason, and Better wording when given; flag Weak evidence (medium priority); the answer text is not changed. |
 | 3 | Open the context-only answer. | Not supported, reason No evidence excerpts to check.; flags context_only and Weak evidence; no model call is spent on it. |
-| 4 | If an Answered answer is judged Not supported, open it. | Its status is Suggested, the text is kept, and the reason is in the not-found reason if that was empty. |
+| 4 | Open an answer that cites a document about another subject (e.g. a question on account lockout answered from a passwordless-login excerpt), which the answering step marked Answered. | Not supported with a reason such as "The excerpt discusses … not account lockout thresholds."; status Suggested, the text is kept, and the reason is in the not-found reason. |
 | 5 | Open the library answer and the Not found answer. | Neither has an AI reviewer section or a Weak evidence flag from the reviewer. |
 
 ## Expected Final State
