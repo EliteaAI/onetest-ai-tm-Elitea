@@ -7,8 +7,8 @@ module: chat-interface
 status: ready
 execution_type: automated
 automation_test_id:
-  - tests.ui.agent_hub.test_agent_hub_start_chat_no_starters_agent_reply_autoname.TestAgentHubStartChatNoStartersAgent.test_catalog_start_chat_no_starters_agent_preloaded_reply_autoname
-automation_pr: https://github.com/EliteaAI/elitea-testing-public/commit/6d58d64cf34d0c337fcff785b50be347c3d3def9
+  - tests.ui.agent_hub.test_agent_hub_start_chat_no_starters_agent_reply_autoname.TestAgentHubStartChatNoStartersAgent.test_start_chat_no_starters_agent_preloaded_reply_autoname
+automation_pr: https://github.com/EliteaAI/elitea-testing-public/commit/7f16091aacf44ae55f8f059bbd0211e73e2bddb8
 tags: [automated:UI:regression, feat:chat]
 requirements: []
 ---
