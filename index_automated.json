@@ -7924,6 +7924,139 @@
       "path": "tests/automated-full-regression-ui/chat/chat-runs-continue-in-background/ELITEA-4957_two-chats-run-at-once-and-stop-in-one-leaves-the-other-runni.md"
     },
     {
+      "id": "ELITEA-5713",
+      "title": "Regression — Discovery runs a matching agent and toolkit in an empty chat, and is not used when an agent is attached",
+      "status": "draft",
+      "execution_type": "manual",
+      "type": "regression",
+      "priority": "critical",
+      "size": "",
+      "module": "discoverability",
+      "owner": "",
+      "tags": [
+        "automated:UI:regression",
+        "feat:chat",
+        "feat:indexer",
+        "feat:roles-permissions",
+        "r-2.1.0"
+      ],
+      "requirements": [
+        "EliteaAI/elitea_issues#6748"
+      ],
+      "automation_test_id": [],
+      "targets": [],
+      "dependencies": [],
+      "known_issues": [],
+      "path": "tests/automated-full-regression-ui/chat/discoverability/ELITEA-5713_regression-discovery-runs-entities-in-empty-chat-and-not-in-attached-chat.md"
+    },
+    {
+      "id": "ELITEA-5714",
+      "title": "Regression — Platform, project and entity Auto-discovery switches control discovery",
+      "status": "draft",
+      "execution_type": "manual",
+      "type": "regression",
+      "priority": "critical",
+      "size": "",
+      "module": "discoverability",
+      "owner": "",
+      "tags": [
+        "automated:UI:regression",
+        "feat:chat",
+        "feat:indexer",
+        "feat:roles-permissions",
+        "r-2.1.0"
+      ],
+      "requirements": [
+        "EliteaAI/elitea_issues#6748",
+        "EliteaAI/elitea_issues#8019"
+      ],
+      "automation_test_id": [],
+      "targets": [],
+      "dependencies": [],
+      "known_issues": [],
+      "path": "tests/automated-full-regression-ui/chat/discoverability/ELITEA-5714_regression-platform-project-and-entity-switches-control-discovery.md"
+    },
+    {
+      "id": "ELITEA-5715",
+      "title": "Regression — Discovery never lists, finds or runs entities the user cannot access",
+      "status": "draft",
+      "execution_type": "manual",
+      "type": "regression",
+      "priority": "critical",
+      "size": "",
+      "module": "discoverability",
+      "owner": "",
+      "tags": [
+        "automated:UI:regression",
+        "feat:chat",
+        "feat:indexer",
+        "feat:roles-permissions",
+        "r-2.1.0"
+      ],
+      "requirements": [
+        "EliteaAI/elitea_issues#6748"
+      ],
+      "automation_test_id": [],
+      "targets": [],
+      "dependencies": [],
+      "known_issues": [],
+      "path": "tests/automated-full-regression-ui/chat/discoverability/ELITEA-5715_regression-discovery-never-exposes-entities-the-user-cannot-access.md"
+    },
+    {
+      "id": "ELITEA-5716",
+      "title": "Regression — The reply never claims an agent ran without a matching agent call in the steps",
+      "status": "draft",
+      "execution_type": "manual",
+      "type": "regression",
+      "priority": "critical",
+      "size": "",
+      "module": "discoverability",
+      "owner": "",
+      "tags": [
+        "automated:UI:regression",
+        "feat:chat",
+        "feat:indexer",
+        "feat:roles-permissions",
+        "r-2.1.0"
+      ],
+      "requirements": [
+        "EliteaAI/elitea_issues#6748",
+        "EliteaAI/elitea_issues#8076"
+      ],
+      "automation_test_id": [],
+      "targets": [],
+      "dependencies": [],
+      "known_issues": [],
+      "path": "tests/automated-full-regression-ui/chat/discoverability/ELITEA-5716_regression-reply-never-claims-an-agent-ran-without-a-matching-agent-call.md"
+    },
+    {
+      "id": "ELITEA-5717",
+      "title": "Regression — The output of a discovered agent is shown in the final reply, not only inside a collapsed step",
+      "status": "draft",
+      "execution_type": "manual",
+      "type": "regression",
+      "priority": "high",
+      "size": "",
+      "module": "discoverability",
+      "owner": "",
+      "tags": [
+        "automated:UI:regression",
+        "feat:chat",
+        "feat:indexer",
+        "feat:roles-permissions",
+        "r-2.1.0"
+      ],
+      "requirements": [
+        "EliteaAI/elitea_issues#6748",
+        "EliteaAI/elitea_issues#8075"
+      ],
+      "automation_test_id": [],
+      "targets": [],
+      "dependencies": [],
+      "known_issues": [],
+      "path": "tests/automated-full-regression-ui/chat/discoverability/ELITEA-5717_regression-output-of-discovered-agent-is-shown-in-final-reply.md"
+    },
+    {
       "id": "ELITEA-5209",
       "title": "Elitea Builder module: single row, tooltip and toggle persistence in all module lists",
       "status": "ready",

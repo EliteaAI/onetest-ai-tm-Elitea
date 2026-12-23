@@ -1676,6 +1676,31 @@
       "path": "tests/automated-full-regression-ui/chat/chat-runs-continue-in-background/ELITEA-4957_two-chats-run-at-once-and-stop-in-one-leaves-the-other-runni.md"
     },
     {
+      "id": "ELITEA-5713",
+      "priority": "critical",
+      "path": "tests/automated-full-regression-ui/chat/discoverability/ELITEA-5713_regression-discovery-runs-entities-in-empty-chat-and-not-in-attached-chat.md"
+    },
+    {
+      "id": "ELITEA-5714",
+      "priority": "critical",
+      "path": "tests/automated-full-regression-ui/chat/discoverability/ELITEA-5714_regression-platform-project-and-entity-switches-control-discovery.md"
+    },
+    {
+      "id": "ELITEA-5715",
+      "priority": "critical",
+      "path": "tests/automated-full-regression-ui/chat/discoverability/ELITEA-5715_regression-discovery-never-exposes-entities-the-user-cannot-access.md"
+    },
+    {
+      "id": "ELITEA-5716",
+      "priority": "critical",
+      "path": "tests/automated-full-regression-ui/chat/discoverability/ELITEA-5716_regression-reply-never-claims-an-agent-ran-without-a-matching-agent-call.md"
+    },
+    {
+      "id": "ELITEA-5717",
+      "priority": "high",
+      "path": "tests/automated-full-regression-ui/chat/discoverability/ELITEA-5717_regression-output-of-discovered-agent-is-shown-in-final-reply.md"
+    },
+    {
       "id": "ELITEA-5209",
       "priority": "critical",
       "path": "tests/automated-full-regression-ui/chat/elitea-builder/ELITEA-5209_elitea-builder-module-ui-and-toggle.md"
