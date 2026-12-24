@@ -8057,6 +8057,78 @@
       "path": "tests/automated-full-regression-ui/chat/discoverability/ELITEA-5717_regression-output-of-discovered-agent-is-shown-in-final-reply.md"
     },
     {
+      "id": "ELITEA-5724",
+      "title": "Regression — An agent switched OFF mid-conversation is refused on the next turn",
+      "status": "draft",
+      "execution_type": "manual",
+      "type": "regression",
+      "priority": "critical",
+      "size": "",
+      "module": "discoverability",
+      "owner": "",
+      "tags": [
+        "automated:UI:regression",
+        "feat:chat",
+        "r-2.1.0"
+      ],
+      "requirements": [
+        "EliteaAI/elitea_issues#8019"
+      ],
+      "automation_test_id": [],
+      "targets": [],
+      "dependencies": [],
+      "known_issues": [],
+      "path": "tests/automated-full-regression-ui/chat/discoverability/ELITEA-5724_regression-entity-switched-off-mid-conversation-is-refused.md"
+    },
+    {
+      "id": "ELITEA-5725",
+      "title": "Regression — Only the default version's Auto-discovery switch controls discovery",
+      "status": "draft",
+      "execution_type": "manual",
+      "type": "regression",
+      "priority": "high",
+      "size": "",
+      "module": "discoverability",
+      "owner": "",
+      "tags": [
+        "automated:UI:regression",
+        "feat:chat",
+        "r-2.1.0"
+      ],
+      "requirements": [
+        "EliteaAI/elitea_issues#8019"
+      ],
+      "automation_test_id": [],
+      "targets": [],
+      "dependencies": [],
+      "known_issues": [],
+      "path": "tests/automated-full-regression-ui/chat/discoverability/ELITEA-5725_regression-only-default-version-switch-controls-discovery.md"
+    },
+    {
+      "id": "ELITEA-5726",
+      "title": "Regression — Discoverability page Auto-discovery column, and a stale form save keeps the switch",
+      "status": "draft",
+      "execution_type": "manual",
+      "type": "regression",
+      "priority": "high",
+      "size": "",
+      "module": "discoverability",
+      "owner": "",
+      "tags": [
+        "automated:UI:regression",
+        "feat:chat",
+        "r-2.1.0"
+      ],
+      "requirements": [
+        "EliteaAI/elitea_issues#8019"
+      ],
+      "automation_test_id": [],
+      "targets": [],
+      "dependencies": [],
+      "known_issues": [],
+      "path": "tests/automated-full-regression-ui/chat/discoverability/ELITEA-5726_regression-discoverability-column-and-stale-save-keeps-switch.md"
+    },
+    {
       "id": "ELITEA-5209",
       "title": "Elitea Builder module: single row, tooltip and toggle persistence in all module lists",
       "status": "ready",

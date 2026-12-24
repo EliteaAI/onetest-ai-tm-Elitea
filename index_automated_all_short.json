@@ -1701,6 +1701,21 @@
       "path": "tests/automated-full-regression-ui/chat/discoverability/ELITEA-5717_regression-output-of-discovered-agent-is-shown-in-final-reply.md"
     },
     {
+      "id": "ELITEA-5724",
+      "priority": "critical",
+      "path": "tests/automated-full-regression-ui/chat/discoverability/ELITEA-5724_regression-entity-switched-off-mid-conversation-is-refused.md"
+    },
+    {
+      "id": "ELITEA-5725",
+      "priority": "high",
+      "path": "tests/automated-full-regression-ui/chat/discoverability/ELITEA-5725_regression-only-default-version-switch-controls-discovery.md"
+    },
+    {
+      "id": "ELITEA-5726",
+      "priority": "high",
+      "path": "tests/automated-full-regression-ui/chat/discoverability/ELITEA-5726_regression-discoverability-column-and-stale-save-keeps-switch.md"
+    },
+    {
       "id": "ELITEA-5209",
       "priority": "critical",
       "path": "tests/automated-full-regression-ui/chat/elitea-builder/ELITEA-5209_elitea-builder-module-ui-and-toggle.md"
