@@ -44,7 +44,7 @@ Use synthetic test data only.
 | # | Action | Expected Result |
 |---|--------|-----------------|
 | 1 | Open the config of the finished run, set Answer length to Short: 1 to 2 sentences and Max policies cited to 1, and save. | A new config version is saved. The version page names Max policies cited: 1 and Answer length: short. |
-| 2 | Open the finished run, select all answers, choose to re-run them and pick Latest version. Choose Re-run. | A new run holds the selected questions and starts. |
+| 2 | Open the finished run, tick Select all rows on this page (or Select all <n> filtered), choose Re-run selected, pick Latest version and choose Re-run. | A new run holds the selected questions and starts. |
 | 3 | Wait until it finishes, choose Show events and find the line that starts the answering. | The line names the rule: answer length short, at most 1 document. |
 | 4 | Open every answered and suggested row. Count the sentences of each answer and the different documents in its references. Several passages or pages of one document count as one document. | Each answer has at most 2 sentences and cites exactly 1 document. |
 | 5 | Compare the answers with those of the first run. | The answers are shorter or of the same length, none is longer than 2 sentences, and the rows that cited 2 documents now cite 1. |
