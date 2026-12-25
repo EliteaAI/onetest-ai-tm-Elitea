@@ -26,7 +26,6 @@ requirements: [7973]
 - Questionnaire app opened from ELITEA → Applications (e.g. `{{base_url}}/app/apps/all/<app_id>?name=<app>`), never by the ui_host address
 - For API checks: base `{{base_url}}/app/ui_host/questionnaire/api/<project_id>/`, header `X-Application-Id: <app_id>`, the signed-in browser session
 - A config with synced knowledge sources that hold generic policy documents on information security and quality management, and no column template for the header of the test file
-- The column roles of this run are confirmed on the New run page (the step Column roles is shown for the file)
 
 ## Test Data
 
